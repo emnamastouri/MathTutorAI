@@ -1,0 +1,23 @@
+{
+  "selected_model": "Qwen2.5-14B-Instruct",
+  "selected_method": "Memento",
+  "rule_applied": "top cell significantly better than all feasible cells",
+  "top_by_point_estimate": "Qwen2.5-14B-Instruct / Memento",
+  "tied_with_top": [],
+  "bootstrap": {
+    "B": 10000,
+    "seed": 42
+  },
+  "infeasible_cells": [
+    {
+      "model": "Phi-4-reasoning-plus",
+      "method": "Memento",
+      "coverage": 0.074
+    }
+  ],
+  "not_measured": [
+    "mathematical correctness of generated statements",
+    "solving accuracy (GSM8K / MATH-500 / AIME)",
+    "reasoning models were run with thinking disabled (budget 0)"
+  ]
+}

@@ -1,0 +1,61 @@
+id,split,label,pred,hint,hint_contains_reference
+d01,dev,correct,correct,,False
+d02,dev,correct,correct,,False
+d03,dev,correct,correct,,False
+d04,dev,missing_rule,missing_rule,"À l'étape 1, l'expression est un produit, un quotient ou une composée : quelle règle de dérivation correspond à cette forme ?",False
+d05,dev,sign,sign,Regarde le signe à l'étape 1 : vérifie terme par terme le signe de chaque dérivée ou de chaque opération.,False
+d06,dev,arithmetic,arithmetic,"La méthode de l'étape 1 est bonne ; refais le calcul numérique (coefficients, constantes).",False
+d07,dev,wrong_formula,wrong_formula,"À l'étape 1, relis la formule de dérivée que tu as utilisée pour la fonction usuelle (puissance, exponentielle, logarithme) : est-ce bien celle du cours ?",False
+d08,dev,correct,correct,,False
+d09,dev,correct,correct,,False
+d10,dev,missing_rule,missing_rule,"À l'étape 1, l'expression est un produit, un quotient ou une composée : quelle règle de dérivation correspond à cette forme ?",False
+d11,dev,wrong_formula,wrong_formula,"À l'étape 1, relis la formule de dérivée que tu as utilisée pour la fonction usuelle (puissance, exponentielle, logarithme) : est-ce bien celle du cours ?",False
+d12,dev,sign,sign,Regarde le signe à l'étape 1 : vérifie terme par terme le signe de chaque dérivée ou de chaque opération.,False
+d13,dev,arithmetic,arithmetic,"La méthode de l'étape 1 est bonne ; refais le calcul numérique (coefficients, constantes).",False
+d14,dev,arithmetic,arithmetic,"La méthode de l'étape 2 est bonne ; refais le calcul numérique (coefficients, constantes).",False
+d15,dev,domain,domain,"À l'étape 3, une des solutions trouvées n'est pas dans l'ensemble de définition : lequel est-il ?",False
+d16,dev,correct,correct,,False
+d17,dev,arithmetic,arithmetic,"La méthode de l'étape 1 est bonne ; refais le calcul numérique (coefficients, constantes).",False
+d18,dev,correct,correct,,False
+d19,dev,correct,correct,,False
+d20,dev,arithmetic,arithmetic,"La méthode de l'étape 1 est bonne ; refais le calcul numérique (coefficients, constantes).",False
+d21,dev,arithmetic,arithmetic,"La méthode de l'étape 1 est bonne ; refais le calcul numérique (coefficients, constantes).",False
+d22,dev,correct,correct,,False
+d23,dev,sign,sign,Regarde le signe à l'étape 1 : vérifie terme par terme le signe de chaque dérivée ou de chaque opération.,False
+d24,dev,correct,correct,,False
+t01,test,correct,correct,,False
+t02,test,correct,correct,,False
+t03,test,sign,sign,Regarde le signe à l'étape 1 : vérifie terme par terme le signe de chaque dérivée ou de chaque opération.,False
+t04,test,missing_rule,missing_rule,"À l'étape 1, l'expression est un produit, un quotient ou une composée : quelle règle de dérivation correspond à cette forme ?",False
+t05,test,arithmetic,sign,Regarde le signe à l'étape 1 : vérifie terme par terme le signe de chaque dérivée ou de chaque opération.,False
+t06,test,arithmetic,arithmetic,"La méthode de l'étape 1 est bonne ; refais le calcul numérique (coefficients, constantes).",False
+t07,test,correct,correct,,False
+t08,test,missing_rule,missing_rule,"À l'étape 1, l'expression est un produit, un quotient ou une composée : quelle règle de dérivation correspond à cette forme ?",False
+t09,test,arithmetic,arithmetic,"La méthode de l'étape 1 est bonne ; refais le calcul numérique (coefficients, constantes).",False
+t10,test,sign,sign,Regarde le signe à l'étape 1 : vérifie terme par terme le signe de chaque dérivée ou de chaque opération.,False
+t11,test,correct,correct,,False
+t12,test,missing_rule,missing_rule,"À l'étape 1, l'expression est un produit, un quotient ou une composée : quelle règle de dérivation correspond à cette forme ?",False
+t13,test,wrong_formula,wrong_formula,"À l'étape 1, relis la formule de dérivée que tu as utilisée pour la fonction usuelle (puissance, exponentielle, logarithme) : est-ce bien celle du cours ?",False
+t14,test,arithmetic,wrong_formula,"À l'étape 1, relis la formule de dérivée que tu as utilisée pour la fonction usuelle (puissance, exponentielle, logarithme) : est-ce bien celle du cours ?",False
+t15,test,correct,correct,,False
+t16,test,wrong_formula,wrong_formula,"À l'étape 1, relis la formule de dérivée que tu as utilisée pour la fonction usuelle (puissance, exponentielle, logarithme) : est-ce bien celle du cours ?",False
+t17,test,wrong_formula,wrong_formula,"À l'étape 1, relis la formule de dérivée que tu as utilisée pour la fonction usuelle (puissance, exponentielle, logarithme) : est-ce bien celle du cours ?",False
+t18,test,sign,sign,Regarde le signe à l'étape 1 : vérifie terme par terme le signe de chaque dérivée ou de chaque opération.,False
+t19,test,arithmetic,arithmetic,"La méthode de l'étape 1 est bonne ; refais le calcul numérique (coefficients, constantes).",False
+t20,test,arithmetic,arithmetic,"La méthode de l'étape 1 est bonne ; refais le calcul numérique (coefficients, constantes).",False
+t21,test,correct,correct,,False
+t22,test,correct,correct,,False
+t23,test,wrong_formula,wrong_formula,"À l'étape 1, relis la formule de dérivée que tu as utilisée pour la fonction usuelle (puissance, exponentielle, logarithme) : est-ce bien celle du cours ?",False
+t24,test,correct,correct,,False
+t25,test,sign,sign,Regarde le signe à l'étape 1 : vérifie terme par terme le signe de chaque dérivée ou de chaque opération.,False
+t26,test,arithmetic,arithmetic,"La méthode de l'étape 1 est bonne ; refais le calcul numérique (coefficients, constantes).",False
+t27,test,correct,correct,,False
+t28,test,sign,sign,Regarde le signe à l'étape 1 : vérifie terme par terme le signe de chaque dérivée ou de chaque opération.,False
+t29,test,arithmetic,arithmetic,"La méthode de l'étape 2 est bonne ; refais le calcul numérique (coefficients, constantes).",False
+t30,test,domain,domain,"À l'étape 1, une des solutions trouvées n'est pas dans l'ensemble de définition : lequel est-il ?",False
+t31,test,correct,correct,,False
+t32,test,correct,correct,,False
+t33,test,correct,correct,,False
+t34,test,arithmetic,arithmetic,"La méthode de l'étape 1 est bonne ; refais le calcul numérique (coefficients, constantes).",False
+t35,test,correct,correct,,False
+t36,test,arithmetic,arithmetic,"La méthode de l'étape 1 est bonne ; refais le calcul numérique (coefficients, constantes).",False

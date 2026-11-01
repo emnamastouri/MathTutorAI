@@ -1,0 +1,33 @@
+{
+  "created_at": "2026-10-28T16:46:13.984058Z",
+  "model_id": "unsloth/Phi-4-reasoning-plus-bnb-4bit",
+  "method": "Memento-style non-parametric case retrieval with frozen Phi-4-reasoning-plus",
+  "dataset_records": 601,
+  "requested_section_topic_pairs": 94,
+  "generated_records": 11,
+  "accepted_records": 0,
+  "acceptance_rate": 0.0,
+  "possible_copy_count": 0,
+  "possible_duplicate_generated_count": 4,
+  "solution_leakage_count": 0,
+  "low_alignment_count": 1,
+  "coverage_ok_pairs": 4,
+  "coverage_total_pairs": 94,
+  "case_bank_records": 532,
+  "split_fingerprint": "bf00485e7485",
+  "latex_safe_json_parsing": true,
+  "model": "Phi-4-reasoning-plus",
+  "thinking": {
+    "enabled": false,
+    "budget": 0,
+    "mean_reasoning_tokens": 0.0
+  },
+  "decoding": {
+    "temperature": 0.65,
+    "top_p": 0.9,
+    "top_k": 20,
+    "repetition_penalty": 1.08,
+    "max_new_tokens_per_call": 1400
+  },
+  "generation_time_minutes": 167.07
+}

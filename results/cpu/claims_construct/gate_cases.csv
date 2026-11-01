@@ -1,0 +1,349 @@
+split,family,seed,kind,expect_ok,gate_ok,problem
+dev,arithmetic,0,compliant,True,True,
+dev,arithmetic,0,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,arithmetic,0,unknown_claim,False,False,Q2: unknown claim {C999}
+dev,arithmetic,1,compliant,True,True,
+dev,arithmetic,1,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,arithmetic,1,unknown_claim,False,False,Q2: unknown claim {C999}
+dev,bayes,0,compliant,True,True,
+dev,bayes,0,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,bayes,0,unknown_claim,False,False,Q2: unknown claim {C999}
+dev,bayes,1,compliant,True,True,
+dev,bayes,1,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,bayes,1,unknown_claim,False,False,Q2: unknown claim {C999}
+dev,bijection,0,compliant,True,True,
+dev,bijection,0,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,bijection,0,unknown_claim,False,False,Q2: unknown claim {C999}
+dev,bijection,1,compliant,True,True,
+dev,bijection,1,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,bijection,1,unknown_claim,False,False,Q2: unknown claim {C999}
+dev,binomial,0,compliant,True,True,
+dev,binomial,0,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,binomial,0,unknown_claim,False,False,Q2: unknown claim {C999}
+dev,binomial,1,compliant,True,True,
+dev,binomial,1,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,binomial,1,unknown_claim,False,False,Q2: unknown claim {C999}
+dev,complex,0,compliant,True,True,
+dev,complex,0,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,complex,0,unknown_claim,False,False,Q2: unknown claim {C999}
+dev,complex,1,compliant,True,True,
+dev,complex,1,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,complex,1,unknown_claim,False,False,Q2: unknown claim {C999}
+dev,conic,0,compliant,True,True,
+dev,conic,0,answer_claim_cited,False,False,Q5: {C1} is an answer of the exercise and cannot be asserted
+dev,conic,0,unknown_claim,False,False,Q5: unknown claim {C999}
+dev,conic,1,compliant,True,True,
+dev,conic,1,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,conic,1,unknown_claim,False,False,Q2: unknown claim {C999}
+dev,counting,0,compliant,True,True,
+dev,counting,0,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,counting,0,unknown_claim,False,False,Q2: unknown claim {C999}
+dev,counting,1,compliant,True,True,
+dev,counting,1,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,counting,1,unknown_claim,False,False,Q2: unknown claim {C999}
+dev,derivatives,0,compliant,True,True,
+dev,derivatives,0,free_true_assertion,False,False,Q4: assertion without a verified claim: Montrer que  ⟦f(x) = (x + 4)*(x**2 + 2)⟧  pour tout réel  ⟦x⟧ .
+dev,derivatives,0,free_false_assertion,False,False,Q4: assertion without a verified claim: Montrer que  ⟦f⟧  admet un maximum en  ⟦x = 7⟧ .
+dev,derivatives,0,declarative_property,False,False,Q4: declarative statement not covered by a claim: La droite d'équation  ⟦y = x⟧  est tangente à la courbe de  ⟦f⟧ .
+dev,derivatives,0,placeholder_plus_relation,False,False,Q4: assertion adds content beyond the cited claim: Montrer que {C15} et que  ⟦u = 3⟧ .
+dev,derivatives,0,answer_claim_cited,False,False,Q4: {C1} is an answer of the exercise and cannot be asserted
+dev,derivatives,0,unknown_claim,False,False,Q4: unknown claim {C999}
+dev,derivatives,1,compliant,True,True,
+dev,derivatives,1,free_true_assertion,False,False,Q2: assertion without a verified claim: Montrer que  ⟦f(x) = (x + 3)*(x**2 + 2)⟧  pour tout réel  ⟦x⟧ .
+dev,derivatives,1,free_false_assertion,False,False,Q2: assertion without a verified claim: Montrer que  ⟦f⟧  admet un maximum en  ⟦x = 7⟧ .
+dev,derivatives,1,declarative_property,False,False,Q2: declarative statement not covered by a claim: La droite d'équation  ⟦y = x⟧  est tangente à la courbe de  ⟦f⟧ .
+dev,derivatives,1,placeholder_plus_relation,False,False,Q2: assertion adds content beyond the cited claim: Montrer que {C6} et que  ⟦u = 3⟧ .
+dev,derivatives,1,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,derivatives,1,unknown_claim,False,False,Q2: unknown claim {C999}
+dev,diff_equation,0,compliant,True,True,
+dev,diff_equation,0,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,diff_equation,0,unknown_claim,False,False,Q2: unknown claim {C999}
+dev,diff_equation,1,compliant,True,True,
+dev,diff_equation,1,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,diff_equation,1,unknown_claim,False,False,Q2: unknown claim {C999}
+dev,exponential,0,compliant,True,True,
+dev,exponential,0,free_true_assertion,False,False,Q2: assertion without a verified claim: Montrer que  ⟦f(x) = x**2 + exp(5*x)⟧  pour tout réel  ⟦x⟧ .
+dev,exponential,0,free_false_assertion,False,False,Q2: assertion without a verified claim: Montrer que  ⟦f⟧  admet un maximum en  ⟦x = 7⟧ .
+dev,exponential,0,declarative_property,False,False,Q2: declarative statement not covered by a claim: La droite d'équation  ⟦y = x⟧  est tangente à la courbe de  ⟦f⟧ .
+dev,exponential,0,placeholder_plus_relation,False,False,Q2: assertion adds content beyond the cited claim: Montrer que {C8} et que  ⟦u = 3⟧ .
+dev,exponential,0,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,exponential,0,unknown_claim,False,False,Q2: unknown claim {C999}
+dev,exponential,1,compliant,True,True,
+dev,exponential,1,free_true_assertion,False,False,Q2: assertion without a verified claim: Montrer que  ⟦f(x) = x*exp(-x)⟧  pour tout réel  ⟦x⟧ .
+dev,exponential,1,free_false_assertion,False,False,Q2: assertion without a verified claim: Montrer que  ⟦f⟧  admet un maximum en  ⟦x = 7⟧ .
+dev,exponential,1,declarative_property,False,False,Q2: declarative statement not covered by a claim: La droite d'équation  ⟦y = x⟧  est tangente à la courbe de  ⟦f⟧ .
+dev,exponential,1,placeholder_plus_relation,False,False,Q2: assertion adds content beyond the cited claim: Montrer que {C20} et que  ⟦u = 3⟧ .
+dev,exponential,1,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,exponential,1,unknown_claim,False,False,Q2: unknown claim {C999}
+dev,exponential_law,0,compliant,True,True,
+dev,exponential_law,0,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,exponential_law,0,unknown_claim,False,False,Q2: unknown claim {C999}
+dev,exponential_law,1,compliant,True,True,
+dev,exponential_law,1,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,exponential_law,1,unknown_claim,False,False,Q2: unknown claim {C999}
+dev,graph_theory,0,compliant,True,True,
+dev,graph_theory,0,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,graph_theory,0,unknown_claim,False,False,Q2: unknown claim {C999}
+dev,graph_theory,1,compliant,True,True,
+dev,graph_theory,1,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,graph_theory,1,unknown_claim,False,False,Q2: unknown claim {C999}
+dev,integral,0,compliant,True,True,
+dev,integral,0,free_true_assertion,False,False,Q4: assertion without a verified claim: Montrer que  ⟦f(x) = x**2 - 3*x + 4⟧  pour tout réel  ⟦x⟧ .
+dev,integral,0,free_false_assertion,False,False,Q4: assertion without a verified claim: Montrer que  ⟦f⟧  admet un maximum en  ⟦x = 7⟧ .
+dev,integral,0,declarative_property,False,False,Q4: declarative statement not covered by a claim: La droite d'équation  ⟦y = x⟧  est tangente à la courbe de  ⟦f⟧ .
+dev,integral,0,placeholder_plus_relation,False,False,Q4: assertion adds content beyond the cited claim: Montrer que {C10} et que  ⟦u = 3⟧ .
+dev,integral,0,answer_claim_cited,False,False,Q4: {C1} is an answer of the exercise and cannot be asserted
+dev,integral,0,unknown_claim,False,False,Q4: unknown claim {C999}
+dev,integral,1,compliant,True,True,
+dev,integral,1,free_true_assertion,False,False,Q4: assertion without a verified claim: Montrer que  ⟦f(x) = 1/(x + 3)⟧  pour tout réel  ⟦x⟧ .
+dev,integral,1,free_false_assertion,False,False,Q4: assertion without a verified claim: Montrer que  ⟦f⟧  admet un maximum en  ⟦x = 7⟧ .
+dev,integral,1,declarative_property,False,False,Q4: declarative statement not covered by a claim: La droite d'équation  ⟦y = x⟧  est tangente à la courbe de  ⟦f⟧ .
+dev,integral,1,placeholder_plus_relation,False,False,Q4: assertion adds content beyond the cited claim: Montrer que {C18} et que  ⟦u = 3⟧ .
+dev,integral,1,answer_claim_cited,False,False,Q4: {C1} is an answer of the exercise and cannot be asserted
+dev,integral,1,unknown_claim,False,False,Q4: unknown claim {C999}
+dev,integral_sequence,0,compliant,True,True,
+dev,integral_sequence,0,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,integral_sequence,0,unknown_claim,False,False,Q2: unknown claim {C999}
+dev,integral_sequence,1,compliant,True,True,
+dev,integral_sequence,1,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,integral_sequence,1,unknown_claim,False,False,Q2: unknown claim {C999}
+dev,limit,0,compliant,True,True,
+dev,limit,0,free_true_assertion,False,False,Q2: assertion without a verified claim: Montrer que  ⟦f(x) = (4*x**2 - 4*x)/(x**2 + 4)⟧  pour tout réel  ⟦x⟧ .
+dev,limit,0,free_false_assertion,False,False,Q2: assertion without a verified claim: Montrer que  ⟦f⟧  admet un maximum en  ⟦x = 7⟧ .
+dev,limit,0,declarative_property,False,False,Q2: declarative statement not covered by a claim: La droite d'équation  ⟦y = x⟧  est tangente à la courbe de  ⟦f⟧ .
+dev,limit,0,placeholder_plus_relation,False,False,Q2: assertion adds content beyond the cited claim: Montrer que {C17} et que  ⟦u = 3⟧ .
+dev,limit,0,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,limit,0,unknown_claim,False,False,Q2: unknown claim {C999}
+dev,limit,1,compliant,True,True,
+dev,limit,1,free_true_assertion,False,False,Q2: assertion without a verified claim: Montrer que  ⟦f(x) = (3*x**2 - 2*x)/(2*x**2 + 4)⟧  pour tout réel  ⟦x⟧ .
+dev,limit,1,free_false_assertion,False,False,Q2: assertion without a verified claim: Montrer que  ⟦f⟧  admet un maximum en  ⟦x = 7⟧ .
+dev,limit,1,declarative_property,False,False,Q2: declarative statement not covered by a claim: La droite d'équation  ⟦y = x⟧  est tangente à la courbe de  ⟦f⟧ .
+dev,limit,1,placeholder_plus_relation,False,False,Q2: assertion adds content beyond the cited claim: Montrer que {C20} et que  ⟦u = 3⟧ .
+dev,limit,1,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,limit,1,unknown_claim,False,False,Q2: unknown claim {C999}
+dev,logarithm,0,compliant,True,True,
+dev,logarithm,0,free_true_assertion,False,False,Q2: assertion without a verified claim: Montrer que  ⟦f(x) = x*log(x)⟧  pour tout réel  ⟦x⟧ .
+dev,logarithm,0,free_false_assertion,False,False,Q2: assertion without a verified claim: Montrer que  ⟦f⟧  admet un maximum en  ⟦x = 7⟧ .
+dev,logarithm,0,declarative_property,False,False,Q2: declarative statement not covered by a claim: La droite d'équation  ⟦y = x⟧  est tangente à la courbe de  ⟦f⟧ .
+dev,logarithm,0,placeholder_plus_relation,False,False,Q2: assertion adds content beyond the cited claim: Montrer que {C9} et que  ⟦u = 3⟧ .
+dev,logarithm,0,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,logarithm,0,unknown_claim,False,False,Q2: unknown claim {C999}
+dev,logarithm,1,compliant,True,True,
+dev,logarithm,1,free_true_assertion,False,False,Q2: assertion without a verified claim: Montrer que  ⟦f(x) = log(x)/x⟧  pour tout réel  ⟦x⟧ .
+dev,logarithm,1,free_false_assertion,False,False,Q2: assertion without a verified claim: Montrer que  ⟦f⟧  admet un maximum en  ⟦x = 7⟧ .
+dev,logarithm,1,declarative_property,False,False,Q2: declarative statement not covered by a claim: La droite d'équation  ⟦y = x⟧  est tangente à la courbe de  ⟦f⟧ .
+dev,logarithm,1,placeholder_plus_relation,False,False,Q2: assertion adds content beyond the cited claim: Montrer que {C2} et que  ⟦u = 3⟧ .
+dev,logarithm,1,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,logarithm,1,unknown_claim,False,False,Q2: unknown claim {C999}
+dev,matrix,0,compliant,True,True,
+dev,matrix,0,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,matrix,0,unknown_claim,False,False,Q2: unknown claim {C999}
+dev,matrix,1,compliant,True,True,
+dev,matrix,1,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,matrix,1,unknown_claim,False,False,Q2: unknown claim {C999}
+dev,random_variable,0,compliant,True,True,
+dev,random_variable,0,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,random_variable,0,unknown_claim,False,False,Q2: unknown claim {C999}
+dev,random_variable,1,compliant,True,True,
+dev,random_variable,1,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,random_variable,1,unknown_claim,False,False,Q2: unknown claim {C999}
+dev,sequence,0,compliant,True,True,
+dev,sequence,0,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,sequence,0,unknown_claim,False,False,Q2: unknown claim {C999}
+dev,sequence,1,compliant,True,True,
+dev,sequence,1,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,sequence,1,unknown_claim,False,False,Q2: unknown claim {C999}
+dev,similitude,0,compliant,True,True,
+dev,similitude,0,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,similitude,0,unknown_claim,False,False,Q2: unknown claim {C999}
+dev,similitude,1,compliant,True,True,
+dev,similitude,1,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,similitude,1,unknown_claim,False,False,Q2: unknown claim {C999}
+dev,space_geometry,0,compliant,True,True,
+dev,space_geometry,0,answer_claim_cited,False,False,Q7: {C1} is an answer of the exercise and cannot be asserted
+dev,space_geometry,0,unknown_claim,False,False,Q7: unknown claim {C999}
+dev,space_geometry,1,compliant,True,True,
+dev,space_geometry,1,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,space_geometry,1,unknown_claim,False,False,Q2: unknown claim {C999}
+dev,stats_regression,0,compliant,True,True,
+dev,stats_regression,0,answer_claim_cited,False,False,Q3: {C1} is an answer of the exercise and cannot be asserted
+dev,stats_regression,0,unknown_claim,False,False,Q3: unknown claim {C999}
+dev,stats_regression,1,compliant,True,True,
+dev,stats_regression,1,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,stats_regression,1,unknown_claim,False,False,Q2: unknown claim {C999}
+dev,stats_single,0,compliant,True,True,
+dev,stats_single,0,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,stats_single,0,unknown_claim,False,False,Q2: unknown claim {C999}
+dev,stats_single,1,compliant,True,True,
+dev,stats_single,1,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+dev,stats_single,1,unknown_claim,False,False,Q2: unknown claim {C999}
+test,arithmetic,2,compliant,True,True,
+test,arithmetic,2,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+test,arithmetic,2,unknown_claim,False,False,Q2: unknown claim {C999}
+test,arithmetic,3,compliant,True,True,
+test,arithmetic,3,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+test,arithmetic,3,unknown_claim,False,False,Q2: unknown claim {C999}
+test,bayes,2,compliant,True,True,
+test,bayes,2,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+test,bayes,2,unknown_claim,False,False,Q2: unknown claim {C999}
+test,bayes,3,compliant,True,True,
+test,bayes,3,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+test,bayes,3,unknown_claim,False,False,Q2: unknown claim {C999}
+test,bijection,2,compliant,True,True,
+test,bijection,2,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+test,bijection,2,unknown_claim,False,False,Q2: unknown claim {C999}
+test,bijection,3,compliant,True,True,
+test,bijection,3,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+test,bijection,3,unknown_claim,False,False,Q2: unknown claim {C999}
+test,binomial,2,compliant,True,True,
+test,binomial,2,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+test,binomial,2,unknown_claim,False,False,Q2: unknown claim {C999}
+test,binomial,3,compliant,True,True,
+test,binomial,3,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+test,binomial,3,unknown_claim,False,False,Q2: unknown claim {C999}
+test,complex,2,compliant,True,True,
+test,complex,2,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+test,complex,2,unknown_claim,False,False,Q2: unknown claim {C999}
+test,complex,3,compliant,True,True,
+test,complex,3,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+test,complex,3,unknown_claim,False,False,Q2: unknown claim {C999}
+test,conic,2,compliant,True,True,
+test,conic,2,answer_claim_cited,False,False,Q5: {C1} is an answer of the exercise and cannot be asserted
+test,conic,2,unknown_claim,False,False,Q5: unknown claim {C999}
+test,conic,3,compliant,True,True,
+test,conic,3,answer_claim_cited,False,False,Q5: {C1} is an answer of the exercise and cannot be asserted
+test,conic,3,unknown_claim,False,False,Q5: unknown claim {C999}
+test,counting,2,compliant,True,True,
+test,counting,2,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+test,counting,2,unknown_claim,False,False,Q2: unknown claim {C999}
+test,counting,3,compliant,True,True,
+test,counting,3,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+test,counting,3,unknown_claim,False,False,Q2: unknown claim {C999}
+test,derivatives,2,compliant,True,True,
+test,derivatives,2,free_true_assertion,False,False,Q4: assertion without a verified claim: Montrer que  ⟦f(x) = 4*x**3 + x**2 - 3*x + 2⟧  pour tout réel  ⟦x⟧ .
+test,derivatives,2,free_false_assertion,False,False,Q4: assertion without a verified claim: Montrer que  ⟦f⟧  admet un maximum en  ⟦x = 7⟧ .
+test,derivatives,2,declarative_property,False,False,Q4: declarative statement not covered by a claim: La droite d'équation  ⟦y = x⟧  est tangente à la courbe de  ⟦f⟧ .
+test,derivatives,2,placeholder_plus_relation,False,False,Q4: assertion adds content beyond the cited claim: Montrer que {C18} et que  ⟦u = 3⟧ .
+test,derivatives,2,answer_claim_cited,False,False,Q4: {C1} is an answer of the exercise and cannot be asserted
+test,derivatives,2,unknown_claim,False,False,Q4: unknown claim {C999}
+test,derivatives,3,compliant,True,True,
+test,derivatives,3,free_true_assertion,False,False,Q4: assertion without a verified claim: Montrer que  ⟦f(x) = log(4*x**2 + 1)⟧  pour tout réel  ⟦x⟧ .
+test,derivatives,3,free_false_assertion,False,False,Q4: assertion without a verified claim: Montrer que  ⟦f⟧  admet un maximum en  ⟦x = 7⟧ .
+test,derivatives,3,declarative_property,False,False,Q4: declarative statement not covered by a claim: La droite d'équation  ⟦y = x⟧  est tangente à la courbe de  ⟦f⟧ .
+test,derivatives,3,placeholder_plus_relation,False,False,Q4: assertion adds content beyond the cited claim: Montrer que {C15} et que  ⟦u = 3⟧ .
+test,derivatives,3,answer_claim_cited,False,False,Q4: {C1} is an answer of the exercise and cannot be asserted
+test,derivatives,3,unknown_claim,False,False,Q4: unknown claim {C999}
+test,diff_equation,2,compliant,True,True,
+test,diff_equation,2,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+test,diff_equation,2,unknown_claim,False,False,Q2: unknown claim {C999}
+test,diff_equation,3,compliant,True,True,
+test,diff_equation,3,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+test,diff_equation,3,unknown_claim,False,False,Q2: unknown claim {C999}
+test,exponential,2,compliant,True,True,
+test,exponential,2,free_true_assertion,False,False,Q2: assertion without a verified claim: Montrer que  ⟦f(x) = x*exp(-x)⟧  pour tout réel  ⟦x⟧ .
+test,exponential,2,free_false_assertion,False,False,Q2: assertion without a verified claim: Montrer que  ⟦f⟧  admet un maximum en  ⟦x = 7⟧ .
+test,exponential,2,declarative_property,False,False,Q2: declarative statement not covered by a claim: La droite d'équation  ⟦y = x⟧  est tangente à la courbe de  ⟦f⟧ .
+test,exponential,2,placeholder_plus_relation,False,False,Q2: assertion adds content beyond the cited claim: Montrer que {C8} et que  ⟦u = 3⟧ .
+test,exponential,2,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+test,exponential,2,unknown_claim,False,False,Q2: unknown claim {C999}
+test,exponential,3,compliant,True,True,
+test,exponential,3,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+test,exponential,3,unknown_claim,False,False,Q2: unknown claim {C999}
+test,exponential_law,2,compliant,True,True,
+test,exponential_law,2,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+test,exponential_law,2,unknown_claim,False,False,Q2: unknown claim {C999}
+test,exponential_law,3,compliant,True,True,
+test,exponential_law,3,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+test,exponential_law,3,unknown_claim,False,False,Q2: unknown claim {C999}
+test,graph_theory,2,compliant,True,True,
+test,graph_theory,2,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+test,graph_theory,2,unknown_claim,False,False,Q2: unknown claim {C999}
+test,graph_theory,3,compliant,True,True,
+test,graph_theory,3,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+test,graph_theory,3,unknown_claim,False,False,Q2: unknown claim {C999}
+test,integral,2,compliant,True,True,
+test,integral,2,free_true_assertion,False,False,Q4: assertion without a verified claim: Montrer que  ⟦f(x) = 1/(x + 3)⟧  pour tout réel  ⟦x⟧ .
+test,integral,2,free_false_assertion,False,False,Q4: assertion without a verified claim: Montrer que  ⟦f⟧  admet un maximum en  ⟦x = 7⟧ .
+test,integral,2,declarative_property,False,False,Q4: declarative statement not covered by a claim: La droite d'équation  ⟦y = x⟧  est tangente à la courbe de  ⟦f⟧ .
+test,integral,2,placeholder_plus_relation,False,False,Q4: assertion adds content beyond the cited claim: Montrer que {C8} et que  ⟦u = 3⟧ .
+test,integral,2,answer_claim_cited,False,False,Q4: {C1} is an answer of the exercise and cannot be asserted
+test,integral,2,unknown_claim,False,False,Q4: unknown claim {C999}
+test,integral,3,compliant,True,True,
+test,integral,3,free_true_assertion,False,False,Q4: assertion without a verified claim: Montrer que  ⟦f(x) = exp(2*x)⟧  pour tout réel  ⟦x⟧ .
+test,integral,3,free_false_assertion,False,False,Q4: assertion without a verified claim: Montrer que  ⟦f⟧  admet un maximum en  ⟦x = 7⟧ .
+test,integral,3,declarative_property,False,False,Q4: declarative statement not covered by a claim: La droite d'équation  ⟦y = x⟧  est tangente à la courbe de  ⟦f⟧ .
+test,integral,3,placeholder_plus_relation,False,False,Q4: assertion adds content beyond the cited claim: Montrer que {C15} et que  ⟦u = 3⟧ .
+test,integral,3,answer_claim_cited,False,False,Q4: {C1} is an answer of the exercise and cannot be asserted
+test,integral,3,unknown_claim,False,False,Q4: unknown claim {C999}
+test,integral_sequence,2,compliant,True,True,
+test,integral_sequence,2,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+test,integral_sequence,2,unknown_claim,False,False,Q2: unknown claim {C999}
+test,integral_sequence,3,compliant,True,True,
+test,integral_sequence,3,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+test,integral_sequence,3,unknown_claim,False,False,Q2: unknown claim {C999}
+test,limit,2,compliant,True,True,
+test,limit,2,free_true_assertion,False,False,Q2: assertion without a verified claim: Montrer que  ⟦f(x) = (4*x**2 + x)/(2*x**2 + 4)⟧  pour tout réel  ⟦x⟧ .
+test,limit,2,free_false_assertion,False,False,Q2: assertion without a verified claim: Montrer que  ⟦f⟧  admet un maximum en  ⟦x = 7⟧ .
+test,limit,2,declarative_property,False,False,Q2: declarative statement not covered by a claim: La droite d'équation  ⟦y = x⟧  est tangente à la courbe de  ⟦f⟧ .
+test,limit,2,placeholder_plus_relation,False,False,Q2: assertion adds content beyond the cited claim: Montrer que {C13} et que  ⟦u = 3⟧ .
+test,limit,2,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+test,limit,2,unknown_claim,False,False,Q2: unknown claim {C999}
+test,limit,3,compliant,True,True,
+test,limit,3,free_true_assertion,False,False,Q2: assertion without a verified claim: Montrer que  ⟦f(x) = (x**2 - 25)/(x - 5)⟧  pour tout réel  ⟦x⟧ .
+test,limit,3,free_false_assertion,False,False,Q2: assertion without a verified claim: Montrer que  ⟦f⟧  admet un maximum en  ⟦x = 7⟧ .
+test,limit,3,declarative_property,False,False,Q2: declarative statement not covered by a claim: La droite d'équation  ⟦y = x⟧  est tangente à la courbe de  ⟦f⟧ .
+test,limit,3,placeholder_plus_relation,False,False,Q2: assertion adds content beyond the cited claim: Montrer que {C9} et que  ⟦u = 3⟧ .
+test,limit,3,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+test,limit,3,unknown_claim,False,False,Q2: unknown claim {C999}
+test,logarithm,2,compliant,True,True,
+test,logarithm,2,free_true_assertion,False,False,Q2: assertion without a verified claim: Montrer que  ⟦f(x) = log(x)/x⟧  pour tout réel  ⟦x⟧ .
+test,logarithm,2,free_false_assertion,False,False,Q2: assertion without a verified claim: Montrer que  ⟦f⟧  admet un maximum en  ⟦x = 7⟧ .
+test,logarithm,2,declarative_property,False,False,Q2: declarative statement not covered by a claim: La droite d'équation  ⟦y = x⟧  est tangente à la courbe de  ⟦f⟧ .
+test,logarithm,2,placeholder_plus_relation,False,False,Q2: assertion adds content beyond the cited claim: Montrer que {C8} et que  ⟦u = 3⟧ .
+test,logarithm,2,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+test,logarithm,2,unknown_claim,False,False,Q2: unknown claim {C999}
+test,logarithm,3,compliant,True,True,
+test,logarithm,3,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+test,logarithm,3,unknown_claim,False,False,Q2: unknown claim {C999}
+test,matrix,2,compliant,True,True,
+test,matrix,2,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+test,matrix,2,unknown_claim,False,False,Q2: unknown claim {C999}
+test,matrix,3,compliant,True,True,
+test,matrix,3,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+test,matrix,3,unknown_claim,False,False,Q2: unknown claim {C999}
+test,random_variable,2,compliant,True,True,
+test,random_variable,2,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+test,random_variable,2,unknown_claim,False,False,Q2: unknown claim {C999}
+test,random_variable,3,compliant,True,True,
+test,random_variable,3,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+test,random_variable,3,unknown_claim,False,False,Q2: unknown claim {C999}
+test,sequence,2,compliant,True,True,
+test,sequence,2,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+test,sequence,2,unknown_claim,False,False,Q2: unknown claim {C999}
+test,sequence,3,compliant,True,True,
+test,sequence,3,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+test,sequence,3,unknown_claim,False,False,Q2: unknown claim {C999}
+test,similitude,2,compliant,True,True,
+test,similitude,2,answer_claim_cited,False,False,Q4: {C1} is an answer of the exercise and cannot be asserted
+test,similitude,2,unknown_claim,False,False,Q4: unknown claim {C999}
+test,similitude,3,compliant,True,True,
+test,similitude,3,answer_claim_cited,False,False,Q4: {C1} is an answer of the exercise and cannot be asserted
+test,similitude,3,unknown_claim,False,False,Q4: unknown claim {C999}
+test,space_geometry,2,compliant,True,True,
+test,space_geometry,2,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+test,space_geometry,2,unknown_claim,False,False,Q2: unknown claim {C999}
+test,space_geometry,3,compliant,True,True,
+test,space_geometry,3,answer_claim_cited,False,False,Q7: {C1} is an answer of the exercise and cannot be asserted
+test,space_geometry,3,unknown_claim,False,False,Q7: unknown claim {C999}
+test,stats_regression,2,compliant,True,True,
+test,stats_regression,2,answer_claim_cited,False,False,Q3: {C1} is an answer of the exercise and cannot be asserted
+test,stats_regression,2,unknown_claim,False,False,Q3: unknown claim {C999}
+test,stats_regression,3,compliant,True,True,
+test,stats_regression,3,answer_claim_cited,False,False,Q3: {C1} is an answer of the exercise and cannot be asserted
+test,stats_regression,3,unknown_claim,False,False,Q3: unknown claim {C999}
+test,stats_single,2,compliant,True,True,
+test,stats_single,2,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+test,stats_single,2,unknown_claim,False,False,Q2: unknown claim {C999}
+test,stats_single,3,compliant,True,True,
+test,stats_single,3,answer_claim_cited,False,False,Q2: {C1} is an answer of the exercise and cannot be asserted
+test,stats_single,3,unknown_claim,False,False,Q2: unknown claim {C999}

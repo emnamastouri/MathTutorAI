@@ -1,0 +1,74 @@
+{
+  "commit": "049b7b7",
+  "dirty": false,
+  "python": "3.14.2",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "packages": {
+    "sympy": "1.14.0",
+    "numpy": "2.4.1",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.0",
+    "streamlit": "1.53.1",
+    "antlr4-python3-runtime": "4.11.0"
+  },
+  "seed_note": "scripts use their fixed seeds",
+  "env": {
+    "MTAI_OFFLINE": "1",
+    "PYTHONHASHSEED": "0"
+  },
+  "scripts": {
+    "corpus_audit": {
+      "exit": 0,
+      "seconds": 15.7
+    },
+    "claims_validation": {
+      "exit": 0,
+      "seconds": 24.4
+    },
+    "verifier_injection": {
+      "exit": 0,
+      "seconds": 259.5
+    },
+    "component_benchmark": {
+      "exit": 0,
+      "seconds": 1154.5
+    },
+    "select_model": {
+      "exit": 0,
+      "seconds": 1.7
+    },
+    "replay_check": {
+      "exit": 0,
+      "seconds": 6.5
+    },
+    "claims_construct_eval": {
+      "exit": 0,
+      "seconds": 78.3
+    },
+    "gate_fix_report": {
+      "exit": 0,
+      "seconds": 478.2
+    },
+    "figures_eval": {
+      "exit": 0,
+      "seconds": 662.5
+    },
+    "steps_eval": {
+      "exit": 0,
+      "seconds": 9.6
+    },
+    "bank_latency": {
+      "exit": 0,
+      "seconds": 25.2
+    },
+    "learner_sim": {
+      "exit": 0,
+      "seconds": 25.7
+    },
+    "export_check": {
+      "exit": 0,
+      "seconds": 49.3
+    }
+  }
+}

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "MathTutorAI: verified exercise generation and guided Socratic tutoring for Tunisian Baccalaureate mathematics"
+authors:
+  - family-names: Lassoued
+    given-names: Imen
+  - family-names: Mastouri
+    given-names: Emna
+  - family-names: Zouaghia
+    given-names: Zakia
+date-released: "2026-11-01"
+keywords:
+  - mathematics education
+  - intelligent tutoring
+  - symbolic verification
+  - large language models
+  - Tunisian Baccalaureate

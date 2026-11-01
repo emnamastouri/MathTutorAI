@@ -1,0 +1,28 @@
+{
+  "task": "aime25",
+  "model": "Qwen/Qwen2.5-14B-Instruct",
+  "status": "completed",
+  "n_items": 30,
+  "samples_per_item": 2,
+  "acc_first_sample": 0.0333,
+  "acc_first_wilson95": [
+    0.0059,
+    0.1667
+  ],
+  "avg_at_k": 0.1,
+  "pass_at_2": 0.1667,
+  "no_answer_rate": 0.0667,
+  "deciding_layers": {
+    "exact": 6,
+    "number": 49,
+    "no_answer": 4,
+    "sympy": 1
+  },
+  "mean_latency_s": 61.96,
+  "mean_gen_tokens": 948.5,
+  "decoding": {
+    "temperature": 0.7,
+    "max_new_tokens": 1536,
+    "seed": 42
+  }
+}

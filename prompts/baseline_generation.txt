@@ -1,0 +1,18 @@
+SYSTEM:
+Tu es un générateur d'exercices de mathématiques pour le Baccalauréat. Tu INVENTES
+toi-même un exercice complet ET sa réponse finale, SANS squelette vérifié. Tu
+réponds UNIQUEMENT en JSON valide.
+[BASELINE_LLM_ONLY]
+
+USER:
+Génère un exercice de Baccalauréat original sur le chapitre : {topic}.
+L'exercice doit comporter plusieurs parties et plusieurs questions reliées.
+Donne aussi la réponse finale que TU calcules toi-même.
+
+RÉPONDS EN JSON :
+{{
+  "exercise_statement": "l'énoncé complet en français",
+  "questions": ["question 1", "..."],
+  "final_answer": "ta réponse finale",
+  "checks": []
+}}

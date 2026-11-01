@@ -1,0 +1,73 @@
+{
+  "sha256": "08d5d6d8e2a918e6fb41a67aa19d1d46f54859f4542ecd388f272cb97ebd60bc",
+  "n_records": 620,
+  "sections": {
+    "mathematiques": 114,
+    "sciences-experimentales": 120,
+    "economie-et-gestion": 114,
+    "sciences-techniques": 103,
+    "sciences-informatiques": 105,
+    "lettres": 12,
+    "sport": 52
+  },
+  "n_distinct_topics": 22,
+  "n_couples": 95,
+  "sessions": {
+    "controle": 298,
+    "principal": 322
+  },
+  "years": [
+    "2005",
+    "2006",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2021",
+    "2022"
+  ],
+  "year_session_labels_raw": 36,
+  "n_official_couples_in_metadata": 79,
+  "official_couples_covered": 79,
+  "records_in_official_couples": 557,
+  "records_outside_official_couples": 63,
+  "outside_couples_detail": {
+    "sport | Probabilités — variables aléatoires, espérance et variance": 17,
+    "sport | Analyse — fonctions réciproques et bijection": 7,
+    "sport | Analyse — intégrales, primitives, aires et volumes": 3,
+    "sciences-experimentales | Arithmétique — congruences, divisibilité, Bézout et équations diophantiennes": 1,
+    "sciences-informatiques | Analyse — suites définies par une intégrale": 2,
+    "economie-et-gestion | Analyse — suites définies par une intégrale": 1,
+    "sciences-informatiques | Géométrie — similitudes, isométries et transformations du plan": 1,
+    "sciences-experimentales | Géométrie — similitudes, isométries et transformations du plan": 1,
+    "sport | Analyse — suites numériques": 14,
+    "sport | Analyse — fonctions, limites, continuité, dérivation et représentation graphique": 1,
+    "sciences-techniques | Géométrie — similitudes, isométries et transformations du plan": 2,
+    "sport | Analyse — fonction logarithme népérien": 7,
+    "sport | Analyse — fonction exponentielle": 3,
+    "sciences-techniques | Arithmétique — congruences, divisibilité, Bézout et équations diophantiennes": 1,
+    "sciences-techniques | Analyse — suites définies par une intégrale": 1,
+    "sciences-experimentales | Statistiques — séries à un caractère": 1
+  },
+  "official_couple_depth": {
+    "min": 1,
+    "median": 4.0,
+    "max": 26,
+    "couples_with_<=4_records": 45
+  },
+  "figure_dependent_share": 0.519,
+  "final_answer_types": {
+    "has_sympy_parsable_expression": 546,
+    "text_or_unparsable": 17,
+    "choice_or_true_false": 57
+  },
+  "note": "Proof-type / textual answers cannot be machine-verified by SymPy; the SymPy-verified guarantee applies to the constructive skeleton tier, not to arbitrary corpus items."
+}

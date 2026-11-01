@@ -1,0 +1,513 @@
+{
+  "dev": {
+    "skeletons": 46,
+    "skeletons_with_function_claims": 43,
+    "assertable_claims_per_skeleton_mean": 3.07,
+    "families_with_assertable_claims": [
+      "derivatives",
+      "exponential",
+      "integral",
+      "limit",
+      "logarithm"
+    ],
+    "claims_dropped_by_double_check": 1,
+    "catalogue_precision_independent": {
+      "k": 173,
+      "n": 173,
+      "rate": 1.0,
+      "wilson95": [
+        0.9783,
+        1.0
+      ]
+    },
+    "by_type": {
+      "convexity": {
+        "k": 12,
+        "n": 12,
+        "rate": 1.0,
+        "wilson95": [
+          0.7575,
+          1.0
+        ]
+      },
+      "derivative": {
+        "k": 10,
+        "n": 10,
+        "rate": 1.0,
+        "wilson95": [
+          0.7225,
+          1.0
+        ]
+      },
+      "differentiable": {
+        "k": 10,
+        "n": 10,
+        "rate": 1.0,
+        "wilson95": [
+          0.7225,
+          1.0
+        ]
+      },
+      "extremum": {
+        "k": 12,
+        "n": 12,
+        "rate": 1.0,
+        "wilson95": [
+          0.7575,
+          1.0
+        ]
+      },
+      "horizontal_asymptote": {
+        "k": 7,
+        "n": 7,
+        "rate": 1.0,
+        "wilson95": [
+          0.6457,
+          1.0
+        ]
+      },
+      "integral": {
+        "k": 8,
+        "n": 8,
+        "rate": 1.0,
+        "wilson95": [
+          0.6756,
+          1.0
+        ]
+      },
+      "limit": {
+        "k": 19,
+        "n": 19,
+        "rate": 1.0,
+        "wilson95": [
+          0.8318,
+          1.0
+        ]
+      },
+      "monotonic": {
+        "k": 21,
+        "n": 21,
+        "rate": 1.0,
+        "wilson95": [
+          0.8454,
+          1.0
+        ]
+      },
+      "primitive": {
+        "k": 10,
+        "n": 10,
+        "rate": 1.0,
+        "wilson95": [
+          0.7225,
+          1.0
+        ]
+      },
+      "sign": {
+        "k": 19,
+        "n": 19,
+        "rate": 1.0,
+        "wilson95": [
+          0.8318,
+          1.0
+        ]
+      },
+      "tangent": {
+        "k": 18,
+        "n": 18,
+        "rate": 1.0,
+        "wilson95": [
+          0.8241,
+          1.0
+        ]
+      },
+      "value": {
+        "k": 18,
+        "n": 18,
+        "rate": 1.0,
+        "wilson95": [
+          0.8241,
+          1.0
+        ]
+      },
+      "vertical_asymptote": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "wilson95": [
+          0.3424,
+          1.0
+        ]
+      },
+      "zeros": {
+        "k": 7,
+        "n": 7,
+        "rate": 1.0,
+        "wilson95": [
+          0.6457,
+          1.0
+        ]
+      }
+    },
+    "gate_compliant_passed": {
+      "k": 46,
+      "n": 46,
+      "rate": 1.0,
+      "wilson95": [
+        0.9229,
+        1.0
+      ]
+    },
+    "gate_violations_rejected": {
+      "answer_claim_cited": {
+        "k": 46,
+        "n": 46,
+        "rate": 1.0,
+        "wilson95": [
+          0.9229,
+          1.0
+        ]
+      },
+      "declarative_property": {
+        "k": 10,
+        "n": 10,
+        "rate": 1.0,
+        "wilson95": [
+          0.7225,
+          1.0
+        ]
+      },
+      "free_false_assertion": {
+        "k": 10,
+        "n": 10,
+        "rate": 1.0,
+        "wilson95": [
+          0.7225,
+          1.0
+        ]
+      },
+      "free_true_assertion": {
+        "k": 10,
+        "n": 10,
+        "rate": 1.0,
+        "wilson95": [
+          0.7225,
+          1.0
+        ]
+      },
+      "placeholder_plus_relation": {
+        "k": 10,
+        "n": 10,
+        "rate": 1.0,
+        "wilson95": [
+          0.7225,
+          1.0
+        ]
+      },
+      "unknown_claim": {
+        "k": 46,
+        "n": 46,
+        "rate": 1.0,
+        "wilson95": [
+          0.9229,
+          1.0
+        ]
+      }
+    }
+  },
+  "test": {
+    "skeletons": 46,
+    "skeletons_with_function_claims": 39,
+    "assertable_claims_per_skeleton_mean": 2.2,
+    "families_with_assertable_claims": [
+      "derivatives",
+      "exponential",
+      "integral",
+      "limit",
+      "logarithm"
+    ],
+    "claims_dropped_by_double_check": 3,
+    "catalogue_precision_independent": {
+      "k": 136,
+      "n": 136,
+      "rate": 1.0,
+      "wilson95": [
+        0.9725,
+        1.0
+      ]
+    },
+    "by_type": {
+      "convexity": {
+        "k": 11,
+        "n": 11,
+        "rate": 1.0,
+        "wilson95": [
+          0.7412,
+          1.0
+        ]
+      },
+      "derivative": {
+        "k": 8,
+        "n": 8,
+        "rate": 1.0,
+        "wilson95": [
+          0.6756,
+          1.0
+        ]
+      },
+      "differentiable": {
+        "k": 8,
+        "n": 8,
+        "rate": 1.0,
+        "wilson95": [
+          0.6756,
+          1.0
+        ]
+      },
+      "extremum": {
+        "k": 7,
+        "n": 7,
+        "rate": 1.0,
+        "wilson95": [
+          0.6457,
+          1.0
+        ]
+      },
+      "horizontal_asymptote": {
+        "k": 6,
+        "n": 6,
+        "rate": 1.0,
+        "wilson95": [
+          0.6097,
+          1.0
+        ]
+      },
+      "integral": {
+        "k": 7,
+        "n": 7,
+        "rate": 1.0,
+        "wilson95": [
+          0.6457,
+          1.0
+        ]
+      },
+      "limit": {
+        "k": 13,
+        "n": 13,
+        "rate": 1.0,
+        "wilson95": [
+          0.7719,
+          1.0
+        ]
+      },
+      "monotonic": {
+        "k": 15,
+        "n": 15,
+        "rate": 1.0,
+        "wilson95": [
+          0.7961,
+          1.0
+        ]
+      },
+      "primitive": {
+        "k": 8,
+        "n": 8,
+        "rate": 1.0,
+        "wilson95": [
+          0.6756,
+          1.0
+        ]
+      },
+      "sign": {
+        "k": 15,
+        "n": 15,
+        "rate": 1.0,
+        "wilson95": [
+          0.7961,
+          1.0
+        ]
+      },
+      "tangent": {
+        "k": 15,
+        "n": 15,
+        "rate": 1.0,
+        "wilson95": [
+          0.7961,
+          1.0
+        ]
+      },
+      "value": {
+        "k": 15,
+        "n": 15,
+        "rate": 1.0,
+        "wilson95": [
+          0.7961,
+          1.0
+        ]
+      },
+      "vertical_asymptote": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "wilson95": [
+          0.3424,
+          1.0
+        ]
+      },
+      "zeros": {
+        "k": 6,
+        "n": 6,
+        "rate": 1.0,
+        "wilson95": [
+          0.6097,
+          1.0
+        ]
+      }
+    },
+    "gate_compliant_passed": {
+      "k": 46,
+      "n": 46,
+      "rate": 1.0,
+      "wilson95": [
+        0.9229,
+        1.0
+      ]
+    },
+    "gate_violations_rejected": {
+      "answer_claim_cited": {
+        "k": 46,
+        "n": 46,
+        "rate": 1.0,
+        "wilson95": [
+          0.9229,
+          1.0
+        ]
+      },
+      "declarative_property": {
+        "k": 8,
+        "n": 8,
+        "rate": 1.0,
+        "wilson95": [
+          0.6756,
+          1.0
+        ]
+      },
+      "free_false_assertion": {
+        "k": 8,
+        "n": 8,
+        "rate": 1.0,
+        "wilson95": [
+          0.6756,
+          1.0
+        ]
+      },
+      "free_true_assertion": {
+        "k": 8,
+        "n": 8,
+        "rate": 1.0,
+        "wilson95": [
+          0.6756,
+          1.0
+        ]
+      },
+      "placeholder_plus_relation": {
+        "k": 8,
+        "n": 8,
+        "rate": 1.0,
+        "wilson95": [
+          0.6756,
+          1.0
+        ]
+      },
+      "unknown_claim": {
+        "k": 46,
+        "n": 46,
+        "rate": 1.0,
+        "wilson95": [
+          0.9229,
+          1.0
+        ]
+      }
+    }
+  },
+  "C_gpu_run_exercises": {
+    "n": 15,
+    "with_uncited_assertion": 15,
+    "rows": [
+      {
+        "couple": 0,
+        "arm": "full",
+        "uncited_assertions": 1
+      },
+      {
+        "couple": 1,
+        "arm": "baseline",
+        "uncited_assertions": 3
+      },
+      {
+        "couple": 1,
+        "arm": "full",
+        "uncited_assertions": 2
+      },
+      {
+        "couple": 3,
+        "arm": "baseline",
+        "uncited_assertions": 5
+      },
+      {
+        "couple": 3,
+        "arm": "full",
+        "uncited_assertions": 3
+      },
+      {
+        "couple": 4,
+        "arm": "baseline",
+        "uncited_assertions": 2
+      },
+      {
+        "couple": 4,
+        "arm": "full",
+        "uncited_assertions": 2
+      },
+      {
+        "couple": 5,
+        "arm": "full",
+        "uncited_assertions": 2
+      },
+      {
+        "couple": 6,
+        "arm": "full",
+        "uncited_assertions": 5
+      },
+      {
+        "couple": 8,
+        "arm": "baseline",
+        "uncited_assertions": 3
+      },
+      {
+        "couple": 8,
+        "arm": "full",
+        "uncited_assertions": 1
+      },
+      {
+        "couple": 9,
+        "arm": "full",
+        "uncited_assertions": 4
+      },
+      {
+        "couple": 10,
+        "arm": "full",
+        "uncited_assertions": 3
+      },
+      {
+        "couple": 11,
+        "arm": "baseline",
+        "uncited_assertions": 5
+      },
+      {
+        "couple": 11,
+        "arm": "full",
+        "uncited_assertions": 2
+      }
+    ]
+  }
+}

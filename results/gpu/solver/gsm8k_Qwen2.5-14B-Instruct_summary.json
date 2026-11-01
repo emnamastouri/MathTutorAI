@@ -1,0 +1,26 @@
+{
+  "task": "gsm8k",
+  "model": "Qwen/Qwen2.5-14B-Instruct",
+  "status": "completed",
+  "n_items": 250,
+  "samples_per_item": 1,
+  "acc_first_sample": 0.964,
+  "acc_first_wilson95": [
+    0.933,
+    0.9809
+  ],
+  "avg_at_k": 0.964,
+  "pass_at_1": 0.964,
+  "no_answer_rate": 0.0,
+  "deciding_layers": {
+    "number": 9,
+    "exact": 241
+  },
+  "mean_latency_s": 13.61,
+  "mean_gen_tokens": 309.1,
+  "decoding": {
+    "temperature": 0.0,
+    "max_new_tokens": 1536,
+    "seed": 42
+  }
+}

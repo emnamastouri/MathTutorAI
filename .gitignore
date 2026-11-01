@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Secrets
+.streamlit/secrets.toml
+.env
+
+# Dataset (gated on the Hugging Face Hub: python scripts/fetch_dataset.py)
+data/MASTOURI-TUN-BAC-MATH.json
+data/data-set_validated.json
+data/.cache/
+
+# Runtime state written by the app
+state/
+cache/
+outputs/
+data/bank/
+*.mongita/
+
+# Evaluation scratch files
+results/cpu/**/_tmp/
+evaluation/offline_validation_report.json
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

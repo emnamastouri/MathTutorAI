@@ -1,0 +1,994 @@
+{
+ "arms": {
+  "baseline": {
+   "jobs": 237,
+   "errors": 0,
+   "accepted": {
+    "k": 132,
+    "n": 237,
+    "rate": 0.557,
+    "wilson95": [
+     0.4933,
+     0.6188
+    ]
+   },
+   "servable": {
+    "k": 132,
+    "n": 237,
+    "rate": 0.557,
+    "wilson95": [
+     0.4933,
+     0.6188
+    ]
+   },
+   "status_tier": {
+    "ACCEPTED/skeleton_verified": 132,
+    "REJECTED/None": 105
+   },
+   "median_seconds": 313.3,
+   "audit_pool": 132,
+   "with_claims_gate_problem": {
+    "k": 0,
+    "n": 132,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0283
+    ]
+   },
+   "with_unverified_assertion": {
+    "k": 88,
+    "n": 132,
+    "rate": 0.6667,
+    "wilson95": [
+     0.5825,
+     0.7414
+    ]
+   },
+   "unverified_assertions_per_exercise": 1.28,
+   "examples_unverified": [
+    "intro: assertion without a verified claim: Montrer que l'objet marqué peut être obtenu soit seul, soit avec deux autres objets non marqués.",
+    "intro: assertion without a verified claim: Montrer que  ⟦a⟧  et  ⟦b⟧  sont des nombres premiers entre eux.",
+    "intro: assertion without a verified claim: En déduire que  ⟦a⟧  et  ⟦b⟧  sont bien des nombres premiers entre eux.",
+    "intro: declarative statement not covered by a claim: Considérons l'équation diophantienne  ⟦21x + 56y = 7⟧ .",
+    "intro: assertion without a verified claim: a) Montrer que cette équation admet des solutions entières.",
+    "intro: declarative statement not covered by a claim: b) Trouver une solution particulière de cette équation.",
+    "intro: declarative statement not covered by a claim: Considérons maintenant l'équation diophantienne  ⟦21x + 56y = 14⟧ .",
+    "intro: assertion without a verified claim: a) Montrer que la conique  ⟦(C)⟧  est une hyperbole et préciser ses paramètres  ⟦a⟧  et  ⟦b⟧ ."
+   ],
+   "solution_with_claims_gate_problem": {
+    "k": 1,
+    "n": 132,
+    "rate": 0.0076,
+    "wilson95": [
+     0.0013,
+     0.0417
+    ]
+   },
+   "statement_defines_function_not_in_skeleton": {
+    "k": 10,
+    "n": 132,
+    "rate": 0.0758,
+    "wilson95": [
+     0.0417,
+     0.1338
+    ]
+   },
+   "mean_questions_beyond_skeleton": 6.29,
+   "questions_per_servable": 7.62,
+   "chars_per_servable": 1123,
+   "accepted_after_prune": 0,
+   "mean_questions_dropped_by_prune": null,
+   "json_parse_failures": 0
+  },
+  "full": {
+   "jobs": 237,
+   "errors": 0,
+   "accepted": {
+    "k": 194,
+    "n": 237,
+    "rate": 0.8186,
+    "wilson95": [
+     0.7645,
+     0.8624
+    ]
+   },
+   "servable": {
+    "k": 194,
+    "n": 237,
+    "rate": 0.8186,
+    "wilson95": [
+     0.7645,
+     0.8624
+    ]
+   },
+   "status_tier": {
+    "ACCEPTED/claims_covered": 194,
+    "REJECTED/None": 43
+   },
+   "median_seconds": 840.1,
+   "audit_pool": 194,
+   "with_claims_gate_problem": {
+    "k": 0,
+    "n": 194,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0194
+    ]
+   },
+   "with_unverified_assertion": {
+    "k": 0,
+    "n": 194,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0194
+    ]
+   },
+   "unverified_assertions_per_exercise": 0,
+   "examples_unverified": [],
+   "solution_with_claims_gate_problem": {
+    "k": 7,
+    "n": 194,
+    "rate": 0.0361,
+    "wilson95": [
+     0.0176,
+     0.0726
+    ]
+   },
+   "statement_defines_function_not_in_skeleton": {
+    "k": 15,
+    "n": 194,
+    "rate": 0.0773,
+    "wilson95": [
+     0.0474,
+     0.1236
+    ]
+   },
+   "mean_questions_beyond_skeleton": 5.79,
+   "questions_per_servable": 7.24,
+   "chars_per_servable": 1075,
+   "accepted_after_prune": 127,
+   "mean_questions_dropped_by_prune": 2.89,
+   "json_parse_failures": 0
+  },
+  "no_claims": {
+   "jobs": 79,
+   "errors": 0,
+   "accepted": {
+    "k": 55,
+    "n": 79,
+    "rate": 0.6962,
+    "wilson95": [
+     0.5877,
+     0.7866
+    ]
+   },
+   "servable": {
+    "k": 0,
+    "n": 79,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0464
+    ]
+   },
+   "status_tier": {
+    "ACCEPTED/skeleton_verified": 55,
+    "REJECTED/None": 24
+   },
+   "median_seconds": 311.1,
+   "audit_pool": 55,
+   "with_claims_gate_problem": {
+    "k": 0,
+    "n": 55,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0653
+    ]
+   },
+   "with_unverified_assertion": {
+    "k": 37,
+    "n": 55,
+    "rate": 0.6727,
+    "wilson95": [
+     0.541,
+     0.7819
+    ]
+   },
+   "unverified_assertions_per_exercise": 1.382,
+   "examples_unverified": [
+    "intro: declarative statement not covered by a claim: En utilisant le graphique, estimer le coût de production pour  ⟦x = 3⟧  peluches.",
+    "intro: assertion without a verified claim: Montrer que le module de  ⟦z⟧  est égal à  ⟦2⟧ .",
+    "intro: assertion without a verified claim: a) Montrer que la matrice  ⟦A⟧  permet de représenter le coût total des timbres utilisés chaque jour.",
+    "intro: assertion without a verified claim: Montrer que la suite  ⟦(u_n)⟧  est croissante.",
+    "intro: assertion without a verified claim: Montrer que pour tout entier naturel  ⟦ n \\geq 2 ⟧ , on a  ⟦ I_n < \\frac{1}{n+1} ⟧ .",
+    "intro: assertion without a verified claim: Montrer que la suite  ⟦ (I_n) ⟧  est décroissante à partir de  ⟦ n = 2 ⟧ .",
+    "intro: assertion without a verified claim: En déduire que la suite  ⟦ (I_n) ⟧  converge vers un réel  ⟦ L ⟧ .",
+    "intro: declarative statement not covered by a claim: \\item On suppose que la fonction  ⟦g(x) = x^2 + 4⟧  représente le nombre de composants produits."
+   ],
+   "solution_with_claims_gate_problem": {
+    "k": 1,
+    "n": 55,
+    "rate": 0.0182,
+    "wilson95": [
+     0.0032,
+     0.0961
+    ]
+   },
+   "statement_defines_function_not_in_skeleton": {
+    "k": 2,
+    "n": 55,
+    "rate": 0.0364,
+    "wilson95": [
+     0.01,
+     0.1232
+    ]
+   },
+   "mean_questions_beyond_skeleton": 6.18,
+   "json_parse_failures": 0
+  },
+  "no_repair": {
+   "jobs": 79,
+   "errors": 0,
+   "accepted": {
+    "k": 49,
+    "n": 79,
+    "rate": 0.6203,
+    "wilson95": [
+     0.51,
+     0.7193
+    ]
+   },
+   "servable": {
+    "k": 49,
+    "n": 79,
+    "rate": 0.6203,
+    "wilson95": [
+     0.51,
+     0.7193
+    ]
+   },
+   "status_tier": {
+    "REJECTED/None": 30,
+    "ACCEPTED/claims_covered": 49
+   },
+   "median_seconds": 613.7,
+   "audit_pool": 49,
+   "with_claims_gate_problem": {
+    "k": 0,
+    "n": 49,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0727
+    ]
+   },
+   "with_unverified_assertion": {
+    "k": 0,
+    "n": 49,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0727
+    ]
+   },
+   "unverified_assertions_per_exercise": 0,
+   "examples_unverified": [],
+   "solution_with_claims_gate_problem": {
+    "k": 2,
+    "n": 49,
+    "rate": 0.0408,
+    "wilson95": [
+     0.0113,
+     0.1371
+    ]
+   },
+   "statement_defines_function_not_in_skeleton": {
+    "k": 3,
+    "n": 49,
+    "rate": 0.0612,
+    "wilson95": [
+     0.021,
+     0.1652
+    ]
+   },
+   "mean_questions_beyond_skeleton": 5.98,
+   "questions_per_servable": 7.37,
+   "chars_per_servable": 1057,
+   "accepted_after_prune": 29,
+   "mean_questions_dropped_by_prune": 3.52,
+   "json_parse_failures": 0
+  },
+  "strong_prompt": {
+   "jobs": 237,
+   "errors": 0,
+   "accepted": {
+    "k": 0,
+    "n": 237,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.016
+    ]
+   },
+   "servable": {
+    "k": 0,
+    "n": 237,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.016
+    ]
+   },
+   "status_tier": {
+    "PARSE_FAILED/None": 88,
+    "GENERATED/None": 149
+   },
+   "median_seconds": 286.7,
+   "audit_pool": 149,
+   "with_claims_gate_problem": {
+    "k": 18,
+    "n": 149,
+    "rate": 0.1208,
+    "wilson95": [
+     0.0778,
+     0.1829
+    ]
+   },
+   "with_unverified_assertion": {
+    "k": 93,
+    "n": 149,
+    "rate": 0.6242,
+    "wilson95": [
+     0.5442,
+     0.6979
+    ]
+   },
+   "unverified_assertions_per_exercise": 1.631,
+   "examples_unverified": [
+    "intro: assertion without a verified claim: Montrer que ce graphe est connexe.",
+    "intro: assertion without a verified claim: a) Montrer que pour tout  ⟦x \\in \\mathbb{R}⟧ ,  ⟦f'(x) = \\frac{1}{x + 1}⟧ .",
+    "intro: assertion without a verified claim: a) Montrer que  ⟦f⟧  réalise une bijection de  ⟦\\mathbb{R}⟧  sur un intervalle  ⟦J⟧  que vous préciserez.",
+    "intro: declarative statement not covered by a claim: Une fonction  ⟦f⟧  est donnée comme solution de cette équation différentielle.",
+    "intro: declarative statement not covered by a claim: On sait que  ⟦f(0)=3⟧  et  ⟦f(1)=2⟧ .",
+    "Q2: assertion without a verified claim: Montrer que la fonction  ⟦f⟧  peut être exprimée sous la forme  ⟦f(x)=Ce^{ax}+D⟧  où  ⟦C⟧  et  ⟦D⟧  sont des constantes ",
+    "Q2: assertion without a verified claim: b) Montrer que la droite  ⟦y = x + 1⟧  est asymptote à la courbe  ⟦(C)⟧  au voisinage de  ⟦+\\infty⟧ .",
+    "Q2: assertion without a verified claim: Montrer que le point moyen de cette série est  ⟦G(21;72.5)⟧ ."
+   ],
+   "solution_with_claims_gate_problem": {
+    "k": 8,
+    "n": 149,
+    "rate": 0.0537,
+    "wilson95": [
+     0.0275,
+     0.1024
+    ]
+   },
+   "statement_defines_function_not_in_skeleton": {
+    "k": 45,
+    "n": 149,
+    "rate": 0.302,
+    "wilson95": [
+     0.234,
+     0.3799
+    ]
+   },
+   "mean_questions_beyond_skeleton": 5.23,
+   "strong_prompt_self_audit": {
+    "bac_structure_ok": 18,
+    "claims_checked": 29,
+    "claims_problems": 18,
+    "length_ok": 36,
+    "missing_figure_reference": 6
+   },
+   "json_parse_failures": 0
+  }
+ },
+ "paired": {
+  "baseline_vs_full": {
+   "pairs": 237,
+   "accepted": {
+    "only_baseline": 26,
+    "only_full": 88,
+    "mcnemar_exact_p": 4.59e-09
+   },
+   "servable": {
+    "only_baseline": 26,
+    "only_full": 88,
+    "mcnemar_exact_p": 4.59e-09
+   }
+  },
+  "baseline_vs_no_claims": {
+   "pairs": 79,
+   "accepted": {
+    "only_baseline": 2,
+    "only_no_claims": 20,
+    "mcnemar_exact_p": 0.000121
+   },
+   "servable": {
+    "only_baseline": 37,
+    "only_no_claims": 0,
+    "mcnemar_exact_p": 1.46e-11
+   }
+  },
+  "baseline_vs_no_repair": {
+   "pairs": 79,
+   "accepted": {
+    "only_baseline": 13,
+    "only_no_repair": 25,
+    "mcnemar_exact_p": 0.073
+   },
+   "servable": {
+    "only_baseline": 13,
+    "only_no_repair": 25,
+    "mcnemar_exact_p": 0.073
+   }
+  },
+  "baseline_vs_strong_prompt": {
+   "pairs": 237,
+   "accepted": {
+    "only_baseline": 132,
+    "only_strong_prompt": 0,
+    "mcnemar_exact_p": 3.67e-40
+   },
+   "servable": {
+    "only_baseline": 132,
+    "only_strong_prompt": 0,
+    "mcnemar_exact_p": 3.67e-40
+   }
+  },
+  "full_vs_no_claims": {
+   "pairs": 79,
+   "accepted": {
+    "only_full": 22,
+    "only_no_claims": 14,
+    "mcnemar_exact_p": 0.243
+   },
+   "servable": {
+    "only_full": 63,
+    "only_no_claims": 0,
+    "mcnemar_exact_p": 2.17e-19
+   }
+  },
+  "full_vs_no_repair": {
+   "pairs": 79,
+   "accepted": {
+    "only_full": 16,
+    "only_no_repair": 2,
+    "mcnemar_exact_p": 0.00131
+   },
+   "servable": {
+    "only_full": 16,
+    "only_no_repair": 2,
+    "mcnemar_exact_p": 0.00131
+   }
+  },
+  "full_vs_strong_prompt": {
+   "pairs": 237,
+   "accepted": {
+    "only_full": 194,
+    "only_strong_prompt": 0,
+    "mcnemar_exact_p": 7.97e-59
+   },
+   "servable": {
+    "only_full": 194,
+    "only_strong_prompt": 0,
+    "mcnemar_exact_p": 7.97e-59
+   }
+  },
+  "no_claims_vs_no_repair": {
+   "pairs": 79,
+   "accepted": {
+    "only_no_claims": 25,
+    "only_no_repair": 19,
+    "mcnemar_exact_p": 0.451
+   },
+   "servable": {
+    "only_no_claims": 0,
+    "only_no_repair": 49,
+    "mcnemar_exact_p": 3.55e-15
+   }
+  },
+  "no_claims_vs_strong_prompt": {
+   "pairs": 79,
+   "accepted": {
+    "only_no_claims": 55,
+    "only_strong_prompt": 0,
+    "mcnemar_exact_p": 5.55e-17
+   },
+   "servable": {
+    "only_no_claims": 0,
+    "only_strong_prompt": 0,
+    "mcnemar_exact_p": 1.0
+   }
+  },
+  "no_repair_vs_strong_prompt": {
+   "pairs": 79,
+   "accepted": {
+    "only_no_repair": 49,
+    "only_strong_prompt": 0,
+    "mcnemar_exact_p": 3.55e-15
+   },
+   "servable": {
+    "only_no_repair": 49,
+    "only_strong_prompt": 0,
+    "mcnemar_exact_p": 3.55e-15
+   }
+  }
+ },
+ "families": {
+  "baseline": {
+   "arithmetic": {
+    "jobs": 6,
+    "servable": 6
+   },
+   "bayes": {
+    "jobs": 15,
+    "servable": 6
+   },
+   "bijection": {
+    "jobs": 15,
+    "servable": 15
+   },
+   "binomial": {
+    "jobs": 12,
+    "servable": 3
+   },
+   "complex": {
+    "jobs": 15,
+    "servable": 15
+   },
+   "conic": {
+    "jobs": 3,
+    "servable": 3
+   },
+   "counting": {
+    "jobs": 15,
+    "servable": 1
+   },
+   "derivatives": {
+    "jobs": 6,
+    "servable": 6
+   },
+   "diff_equation": {
+    "jobs": 6,
+    "servable": 4
+   },
+   "exponential": {
+    "jobs": 18,
+    "servable": 18
+   },
+   "exponential_law": {
+    "jobs": 9,
+    "servable": 6
+   },
+   "graph_theory": {
+    "jobs": 3,
+    "servable": 3
+   },
+   "integral": {
+    "jobs": 12,
+    "servable": 10
+   },
+   "integral_sequence": {
+    "jobs": 6,
+    "servable": 4
+   },
+   "limit": {
+    "jobs": 3,
+    "servable": 0
+   },
+   "logarithm": {
+    "jobs": 18,
+    "servable": 8
+   },
+   "matrix": {
+    "jobs": 6,
+    "servable": 6
+   },
+   "random_variable": {
+    "jobs": 15,
+    "servable": 0
+   },
+   "sequence": {
+    "jobs": 18,
+    "servable": 6
+   },
+   "similitude": {
+    "jobs": 3,
+    "servable": 3
+   },
+   "space_geometry": {
+    "jobs": 12,
+    "servable": 8
+   },
+   "stats_regression": {
+    "jobs": 18,
+    "servable": 0
+   },
+   "stats_single": {
+    "jobs": 3,
+    "servable": 1
+   }
+  },
+  "full": {
+   "arithmetic": {
+    "jobs": 6,
+    "servable": 2
+   },
+   "bayes": {
+    "jobs": 15,
+    "servable": 15
+   },
+   "bijection": {
+    "jobs": 15,
+    "servable": 5
+   },
+   "binomial": {
+    "jobs": 12,
+    "servable": 11
+   },
+   "complex": {
+    "jobs": 15,
+    "servable": 15
+   },
+   "conic": {
+    "jobs": 3,
+    "servable": 3
+   },
+   "counting": {
+    "jobs": 15,
+    "servable": 14
+   },
+   "derivatives": {
+    "jobs": 6,
+    "servable": 6
+   },
+   "diff_equation": {
+    "jobs": 6,
+    "servable": 5
+   },
+   "exponential": {
+    "jobs": 18,
+    "servable": 17
+   },
+   "exponential_law": {
+    "jobs": 9,
+    "servable": 5
+   },
+   "graph_theory": {
+    "jobs": 3,
+    "servable": 3
+   },
+   "integral": {
+    "jobs": 12,
+    "servable": 12
+   },
+   "integral_sequence": {
+    "jobs": 6,
+    "servable": 1
+   },
+   "limit": {
+    "jobs": 3,
+    "servable": 1
+   },
+   "logarithm": {
+    "jobs": 18,
+    "servable": 17
+   },
+   "matrix": {
+    "jobs": 6,
+    "servable": 5
+   },
+   "random_variable": {
+    "jobs": 15,
+    "servable": 14
+   },
+   "sequence": {
+    "jobs": 18,
+    "servable": 11
+   },
+   "similitude": {
+    "jobs": 3,
+    "servable": 3
+   },
+   "space_geometry": {
+    "jobs": 12,
+    "servable": 8
+   },
+   "stats_regression": {
+    "jobs": 18,
+    "servable": 18
+   },
+   "stats_single": {
+    "jobs": 3,
+    "servable": 3
+   }
+  },
+  "no_claims": {
+   "arithmetic": {
+    "jobs": 2,
+    "servable": 0
+   },
+   "bayes": {
+    "jobs": 5,
+    "servable": 0
+   },
+   "bijection": {
+    "jobs": 5,
+    "servable": 0
+   },
+   "binomial": {
+    "jobs": 4,
+    "servable": 0
+   },
+   "complex": {
+    "jobs": 5,
+    "servable": 0
+   },
+   "conic": {
+    "jobs": 1,
+    "servable": 0
+   },
+   "counting": {
+    "jobs": 5,
+    "servable": 0
+   },
+   "derivatives": {
+    "jobs": 2,
+    "servable": 0
+   },
+   "diff_equation": {
+    "jobs": 2,
+    "servable": 0
+   },
+   "exponential": {
+    "jobs": 6,
+    "servable": 0
+   },
+   "exponential_law": {
+    "jobs": 3,
+    "servable": 0
+   },
+   "graph_theory": {
+    "jobs": 1,
+    "servable": 0
+   },
+   "integral": {
+    "jobs": 4,
+    "servable": 0
+   },
+   "integral_sequence": {
+    "jobs": 2,
+    "servable": 0
+   },
+   "limit": {
+    "jobs": 1,
+    "servable": 0
+   },
+   "logarithm": {
+    "jobs": 6,
+    "servable": 0
+   },
+   "matrix": {
+    "jobs": 2,
+    "servable": 0
+   },
+   "random_variable": {
+    "jobs": 5,
+    "servable": 0
+   },
+   "sequence": {
+    "jobs": 6,
+    "servable": 0
+   },
+   "similitude": {
+    "jobs": 1,
+    "servable": 0
+   },
+   "space_geometry": {
+    "jobs": 4,
+    "servable": 0
+   },
+   "stats_regression": {
+    "jobs": 6,
+    "servable": 0
+   },
+   "stats_single": {
+    "jobs": 1,
+    "servable": 0
+   }
+  },
+  "no_repair": {
+   "arithmetic": {
+    "jobs": 2,
+    "servable": 0
+   },
+   "bayes": {
+    "jobs": 5,
+    "servable": 0
+   },
+   "bijection": {
+    "jobs": 5,
+    "servable": 2
+   },
+   "binomial": {
+    "jobs": 4,
+    "servable": 4
+   },
+   "complex": {
+    "jobs": 5,
+    "servable": 4
+   },
+   "conic": {
+    "jobs": 1,
+    "servable": 1
+   },
+   "counting": {
+    "jobs": 5,
+    "servable": 4
+   },
+   "derivatives": {
+    "jobs": 2,
+    "servable": 2
+   },
+   "diff_equation": {
+    "jobs": 2,
+    "servable": 2
+   },
+   "exponential": {
+    "jobs": 6,
+    "servable": 5
+   },
+   "exponential_law": {
+    "jobs": 3,
+    "servable": 1
+   },
+   "graph_theory": {
+    "jobs": 1,
+    "servable": 1
+   },
+   "integral": {
+    "jobs": 4,
+    "servable": 3
+   },
+   "integral_sequence": {
+    "jobs": 2,
+    "servable": 0
+   },
+   "limit": {
+    "jobs": 1,
+    "servable": 1
+   },
+   "logarithm": {
+    "jobs": 6,
+    "servable": 4
+   },
+   "matrix": {
+    "jobs": 2,
+    "servable": 2
+   },
+   "random_variable": {
+    "jobs": 5,
+    "servable": 3
+   },
+   "sequence": {
+    "jobs": 6,
+    "servable": 1
+   },
+   "similitude": {
+    "jobs": 1,
+    "servable": 1
+   },
+   "space_geometry": {
+    "jobs": 4,
+    "servable": 1
+   },
+   "stats_regression": {
+    "jobs": 6,
+    "servable": 6
+   },
+   "stats_single": {
+    "jobs": 1,
+    "servable": 1
+   }
+  },
+  "strong_prompt": {
+   "arithmetic": {
+    "jobs": 6,
+    "servable": 0
+   },
+   "bayes": {
+    "jobs": 15,
+    "servable": 0
+   },
+   "bijection": {
+    "jobs": 15,
+    "servable": 0
+   },
+   "binomial": {
+    "jobs": 12,
+    "servable": 0
+   },
+   "complex": {
+    "jobs": 15,
+    "servable": 0
+   },
+   "conic": {
+    "jobs": 3,
+    "servable": 0
+   },
+   "counting": {
+    "jobs": 15,
+    "servable": 0
+   },
+   "derivatives": {
+    "jobs": 6,
+    "servable": 0
+   },
+   "diff_equation": {
+    "jobs": 6,
+    "servable": 0
+   },
+   "exponential": {
+    "jobs": 18,
+    "servable": 0
+   },
+   "exponential_law": {
+    "jobs": 9,
+    "servable": 0
+   },
+   "graph_theory": {
+    "jobs": 3,
+    "servable": 0
+   },
+   "integral": {
+    "jobs": 12,
+    "servable": 0
+   },
+   "integral_sequence": {
+    "jobs": 6,
+    "servable": 0
+   },
+   "limit": {
+    "jobs": 3,
+    "servable": 0
+   },
+   "logarithm": {
+    "jobs": 18,
+    "servable": 0
+   },
+   "matrix": {
+    "jobs": 6,
+    "servable": 0
+   },
+   "random_variable": {
+    "jobs": 15,
+    "servable": 0
+   },
+   "sequence": {
+    "jobs": 18,
+    "servable": 0
+   },
+   "similitude": {
+    "jobs": 3,
+    "servable": 0
+   },
+   "space_geometry": {
+    "jobs": 12,
+    "servable": 0
+   },
+   "stats_regression": {
+    "jobs": 18,
+    "servable": 0
+   },
+   "stats_single": {
+    "jobs": 3,
+    "servable": 0
+   }
+  }
+ }
+}

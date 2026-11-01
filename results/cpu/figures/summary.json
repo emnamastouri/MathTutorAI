@@ -1,0 +1,138 @@
+{
+  "dev": {
+    "data_family_skeletons": 8,
+    "data_block_present": {
+      "k": 8,
+      "n": 8,
+      "rate": 1.0,
+      "wilson95": [
+        0.6756,
+        1.0
+      ]
+    },
+    "data_figure_png": {
+      "k": 8,
+      "n": 8,
+      "rate": 1.0,
+      "wilson95": [
+        0.6756,
+        1.0
+      ]
+    },
+    "function_skeletons_with_artifacts": 10,
+    "plot_png": {
+      "k": 10,
+      "n": 10,
+      "rate": 1.0,
+      "wilson95": [
+        0.7225,
+        1.0
+      ]
+    },
+    "variation_tables": 9,
+    "variation_table_numeric_agreement": {
+      "k": 9,
+      "n": 9,
+      "rate": 1.0,
+      "wilson95": [
+        0.7008,
+        1.0
+      ]
+    },
+    "sign_tables": 10,
+    "sign_table_numeric_agreement": {
+      "k": 10,
+      "n": 10,
+      "rate": 1.0,
+      "wilson95": [
+        0.7225,
+        1.0
+      ]
+    },
+    "graph_questions": 16,
+    "graph_answers_confirmed_numerically": {
+      "k": 16,
+      "n": 16,
+      "rate": 1.0,
+      "wilson95": [
+        0.8064,
+        1.0
+      ]
+    },
+    "families_with_function_artifacts": [
+      "derivatives",
+      "exponential",
+      "integral",
+      "limit",
+      "logarithm"
+    ]
+  },
+  "test": {
+    "data_family_skeletons": 8,
+    "data_block_present": {
+      "k": 8,
+      "n": 8,
+      "rate": 1.0,
+      "wilson95": [
+        0.6756,
+        1.0
+      ]
+    },
+    "data_figure_png": {
+      "k": 8,
+      "n": 8,
+      "rate": 1.0,
+      "wilson95": [
+        0.6756,
+        1.0
+      ]
+    },
+    "function_skeletons_with_artifacts": 8,
+    "plot_png": {
+      "k": 8,
+      "n": 8,
+      "rate": 1.0,
+      "wilson95": [
+        0.6756,
+        1.0
+      ]
+    },
+    "variation_tables": 8,
+    "variation_table_numeric_agreement": {
+      "k": 8,
+      "n": 8,
+      "rate": 1.0,
+      "wilson95": [
+        0.6756,
+        1.0
+      ]
+    },
+    "sign_tables": 8,
+    "sign_table_numeric_agreement": {
+      "k": 8,
+      "n": 8,
+      "rate": 1.0,
+      "wilson95": [
+        0.6756,
+        1.0
+      ]
+    },
+    "graph_questions": 13,
+    "graph_answers_confirmed_numerically": {
+      "k": 13,
+      "n": 13,
+      "rate": 1.0,
+      "wilson95": [
+        0.7719,
+        1.0
+      ]
+    },
+    "families_with_function_artifacts": [
+      "derivatives",
+      "exponential",
+      "integral",
+      "limit",
+      "logarithm"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "backend": "unsloth",
+  "model_id": "unsloth/Qwen2.5-14B-Instruct-bnb-4bit",
+  "gpu": "Tesla T4",
+  "n_train_examples": 532,
+  "n_eval_examples": 69,
+  "n_truncated_examples": 0,
+  "max_seq_length": 2624,
+  "num_train_epochs": 2,
+  "global_steps": 68,
+  "effective_batch_size": 16,
+  "learning_rate": 0.0001,
+  "lora": {
+    "r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ]
+  },
+  "trainable_parameters": 68812800,
+  "total_parameters": 8232817664,
+  "training_time_minutes": 184.23,
+  "train_loss": 0.6246618944055894,
+  "final_eval_loss": 0.5581600069999695,
+  "adapter_size_mb": 262.59,
+  "versions": {
+    "torch": "2.11.0+cu128",
+    "transformers": "5.16.1",
+    "unsloth": "2026.10.8"
+  }
+}

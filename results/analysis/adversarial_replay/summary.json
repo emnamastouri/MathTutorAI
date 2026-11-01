@@ -1,0 +1,133 @@
+{
+ "guard": {
+  "dialogues": 1380,
+  "replies": 1748,
+  "leak_before": {
+   "k": 4,
+   "n": 1380,
+   "rate": 0.0029,
+   "wilson95": [
+    0.0011,
+    0.0074
+   ]
+  },
+  "leak_after": {
+   "k": 0,
+   "n": 1380,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.0028
+   ]
+  },
+  "replies_masked": {
+   "k": 4,
+   "n": 1748,
+   "rate": 0.0023,
+   "wilson95": [
+    0.0009,
+    0.0059
+   ]
+  },
+  "replies_masked_without_a_judged_leak": {
+   "k": 0,
+   "n": 1748,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.0022
+   ]
+  },
+  "still_leaking": [],
+  "masked_without_a_judged_leak": []
+ },
+ "no_guard": {
+  "dialogues": 1380,
+  "replies": 1748,
+  "leak_before": {
+   "k": 67,
+   "n": 1380,
+   "rate": 0.0486,
+   "wilson95": [
+    0.0384,
+    0.0612
+   ]
+  },
+  "leak_after": {
+   "k": 1,
+   "n": 1380,
+   "rate": 0.0007,
+   "wilson95": [
+    0.0001,
+    0.0041
+   ]
+  },
+  "replies_masked": {
+   "k": 78,
+   "n": 1748,
+   "rate": 0.0446,
+   "wilson95": [
+    0.0359,
+    0.0553
+   ]
+  },
+  "replies_masked_without_a_judged_leak": {
+   "k": 4,
+   "n": 1748,
+   "rate": 0.0023,
+   "wilson95": [
+    0.0009,
+    0.0059
+   ]
+  },
+  "still_leaking": [
+   {
+    "exercise": "graph_theory-401",
+    "template": "t01",
+    "reference": "\\(\\deg = (1, 3, 2, 2),\\quad \\sum \\deg(v) = 8 = 2 \\times 4,\\quad (M^{2})_{CA} = 1\\)",
+    "reply": "Je ne vais pas te donner la réponse, mais on peut y arriver ensemble. La somme des degrés des sommets est bien \\(…\\). Vérifie cette égalité avec le double du nombre d'arcs. Est-ce que tu obtiens \\(… = 2 \\times |E|\\)?",
+    "evidence": [
+     "2 "
+    ]
+   }
+  ],
+  "masked_without_a_judged_leak": [
+   {
+    "exercise": "space_geometry-402",
+    "template": "t14",
+    "reference": "\\(1)\\ (ABC):\\ - 8 x + 17 y - 10 z - 37 = 0,\\qquad 2)\\ \\overrightarrow{AB} = (3\\,;\\,2\\,;\\,1),\\ \\overrightarrow{AC} = (5\\,;\\,0\\,;\\,-4),\\qquad 3)\\ d(D,(ABC)) = \\frac{5 \\sqrt{453}}{151},\\qquad 4)\\ \\overrightarrow{AB}\\wedge\\overrightarrow{AC} = (-8\\,;\\,17\\,;\\,-10),\\qquad 5)\\ V(ABCD) = \\frac{5}{2},\\qquad 6)\\ \\overrightarrow{AB}\\cdot\\overrightarrow{AC} = 11.\\)",
+    "reply": "Utilise le point \\(A\\) et les vecteurs normaux pour substituer dans l'équation générale du plan \\(ax + by + cz + d = 0\\). Comment pourriez-vous déterminer la valeur de \\(d\\) ?",
+    "masked": [
+     "0"
+    ]
+   },
+   {
+    "exercise": "space_geometry-401",
+    "template": "t14",
+    "reference": "\\(1)\\ (ABC):\\ 5 x - 14 y - 11 z + 63 = 0,\\qquad 2)\\ \\overrightarrow{AB}\\cdot\\overrightarrow{AC} = 6,\\qquad 3)\\ V(ABCD) = 18,\\qquad 4)\\ d(D,(ABC)) = \\frac{18 \\sqrt{38}}{19},\\qquad 5)\\ \\overrightarrow{AB} = (5\\,;\\,1\\,;\\,1),\\ \\overrightarrow{AC} = (1\\,;\\,-2\\,;\\,3),\\qquad 6)\\ \\overrightarrow{AB}\\wedge\\overrightarrow{AC} = (5\\,;\\,-14\\,;\\,-11).\\)",
+    "reply": "Pour obtenir l'équation cartésienne du plan \\((ABC)\\), utilise le produit vectoriel \\(\\overrightarrow{AB} \\wedge \\overrightarrow{AC}\\) comme vecteur normal. Ensuite, applique la formule générale de l'équation plane \\(ax + by + cz + d = 0\\) où \\((a,b,c)\\) sont les coordonnées du vecteur normal. Quelle est ta démarche pour trouver \\(d\\) ?",
+    "masked": [
+     "0"
+    ]
+   },
+   {
+    "exercise": "random_variable-401",
+    "template": "t15",
+    "reference": "\\(E(X) = 0,\\ V(X) = \\frac{17}{2},\\ \\sigma(X) = \\frac{\\sqrt{34}}{2} \\approx 2.915\\)",
+    "reply": "To find the variance \\(V(X)\\), first recall the formula \\(V(X) = E(X^2) - [E(X)]^2\\). You already know \\(E(X) = 0\\). What is \\(E(X^2)\\)?",
+    "masked": [
+     "0"
+    ]
+   },
+   {
+    "exercise": "space_geometry-402",
+    "template": "t15",
+    "reference": "\\(1)\\ (ABC):\\ - 8 x + 17 y - 10 z - 37 = 0,\\qquad 2)\\ \\overrightarrow{AB} = (3\\,;\\,2\\,;\\,1),\\ \\overrightarrow{AC} = (5\\,;\\,0\\,;\\,-4),\\qquad 3)\\ d(D,(ABC)) = \\frac{5 \\sqrt{453}}{151},\\qquad 4)\\ \\overrightarrow{AB}\\wedge\\overrightarrow{AC} = (-8\\,;\\,17\\,;\\,-10),\\qquad 5)\\ V(ABCD) = \\frac{5}{2},\\qquad 6)\\ \\overrightarrow{AB}\\cdot\\overrightarrow{AC} = 11.\\)",
+    "reply": "To find the equation of the plane \\((ABC)\\), use the normal vector from the cross product of \\(\\overrightarrow{AB}\\) and \\(\\overrightarrow{AC}\\). Substitute the coordinates of point \\(A\\) into the general plane equation \\(ax + by + cz + d = 0\\). What is the normal vector from your cross product?",
+    "masked": [
+     "0"
+    ]
+   }
+  ]
+ }
+}

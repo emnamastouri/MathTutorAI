@@ -1,0 +1,82 @@
+{
+  "style_gate_pass_on_bare_skeleton": {
+    "bac_structure": 0.0,
+    "length": 0.0
+  },
+  "closed_world_fails_on_clean_families": [],
+  "n_skeletons": 92,
+  "skipped": [],
+  "seconds": 252.8,
+  "conditions": {
+    "changed_object": {
+      "n": 64,
+      "rejected": 63,
+      "reject_rate": 0.9844,
+      "wilson95": [
+        0.9167,
+        0.9972
+      ]
+    },
+    "clean": {
+      "n": 92,
+      "rejected": 0,
+      "reject_rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.0401
+      ]
+    },
+    "corpus_copy": {
+      "n": 92,
+      "rejected": 92,
+      "reject_rate": 1.0,
+      "wilson95": [
+        0.9599,
+        1.0
+      ]
+    },
+    "dropped_questions": {
+      "n": 14,
+      "rejected": 14,
+      "reject_rate": 1.0,
+      "wilson95": [
+        0.7847,
+        1.0
+      ]
+    },
+    "leaked_answer": {
+      "n": 92,
+      "rejected": 92,
+      "reject_rate": 1.0,
+      "wilson95": [
+        0.9599,
+        1.0
+      ]
+    },
+    "subtle_claim": {
+      "n": 92,
+      "rejected": 77,
+      "reject_rate": 0.837,
+      "wilson95": [
+        0.7483,
+        0.8986
+      ]
+    },
+    "wrong_claim": {
+      "n": 92,
+      "rejected": 92,
+      "reject_rate": 1.0,
+      "wilson95": [
+        0.9599,
+        1.0
+      ]
+    }
+  },
+  "false_reject_rate_clean": 0.0,
+  "handler_suite": {
+    "n": 42,
+    "false_accepts": 0,
+    "false_rejects": 1,
+    "errors": 0
+  }
+}

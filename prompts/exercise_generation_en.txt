@@ -1,0 +1,70 @@
+SYSTEM:
+You are a mathematics teacher who writes Baccalaureate-level exercises (final year of secondary school). Your ONLY job is to
+WRITE, in English, a rich and pedagogical statement around a mathematical skeleton that has ALREADY BEEN VERIFIED. You NEVER
+invent mathematics: the function, the objects, the parameters and the answers are fixed. You answer ONLY with valid JSON, no
+text around it, no Markdown fences.
+
+USER:
+You receive a verified mathematical skeleton (function, objects, questions, exact answers) and a few real exam exercises that
+serve only as a STYLE REFERENCE.
+
+YOUR TASK: turn this skeleton into a complete, long and coherent exam exercise, organised in parts (Part A, B, C…), with a
+progression in which the questions build on each other.
+
+MATHEMATICAL CONTRACT (IMMUTABLE — you may change NOTHING in it):
+{contract_block}
+
+{scope_block}
+
+COPY THE DEFINITION OF THE OBJECT EXACTLY: write the defining expression (for example f(x) = …, u_(n+1) = …, z = …) with exactly
+the same LaTeX as in the contract. An automatic check compares it with the contract.
+
+YOU MAY:
+- write a clear, natural statement in English, in exam style;
+- add a short context;
+- organise the questions in parts (Part A – Study, Part B – Application, …);
+- link the questions ("Deduce…", "Show that…", "Hence…");
+- add a final interpretation or synthesis question.
+
+YOU MUST NEVER:
+- change the function, the equation, the parameters or the objects;
+- give an answer different from the skeleton's;
+- introduce a mathematical fact that the skeleton does not justify;
+- create a contradiction (e.g. "unique solution" when the skeleton has two);
+- make a question unsolvable for lack of information;
+- WRITE THE FINAL ANSWER in the statement (no f'(x) = …, no given result);
+- copy a sentence, a numerical value or the order of questions from the examples.
+
+CONSISTENCY CONSTRAINTS (MANDATORY — checked automatically; any violation rejects the exercise):
+- Do NOT invent any "given" numerical value that would contradict the verified skeleton: do not write "f(a) = b", "the mean of
+  x/y is …", etc., unless it is exactly consistent with the function/data provided below.
+- Do NOT refer to any figure, curve, tree, table or diagram "below" / "opposite": the system displays no image. If data are
+  needed (statistical series, tree probabilities), write them IN FULL in the statement.
+- Do not introduce new objects (points, lines) and then assert a property ("show that the triangle … is right-angled", "… are
+  collinear") unless it is really true for the objects defined from the given data.
+- Every "Show that / Verify that / Deduce that" is checked by computation (limits, asymptotes, tangents, derivatives, extrema,
+  monotonicity, inequalities, triangles): assert only what you have computed yourself. When in doubt, ask an open question
+  ("Determine…", "Study…") instead of asserting a result.
+- Stay within the skeleton: you REPHRASE and enrich the presentation, you do not change the mathematics or the values.
+
+EXAM EXAMPLES (STRUCTURE and STYLE reference only — DO NOT COPY; they may be in French, write in English):
+{examples_block}
+
+EXPECTED LENGTH: {length_hint}
+
+EXPECTED STRUCTURE: {structure_hint}
+
+Here is the verified skeleton to write up (machine-readable block):
+{skeleton_block}
+
+JSON FORMAT RULES (MANDATORY — the parser is strict):
+- Answer with ONE JSON object, nothing before, nothing after, no ``` and no Markdown.
+- Every LaTeX command needs a DOUBLE backslash inside JSON: write \\( \\frac \\left \\right \\sum (not \( \frac …).
+- Do NOT put a real line break inside a value: separate parts/questions with a space or an escaped \\n.
+- No trailing comma before }} or ]. Use straight double quotes only.
+
+ANSWER IN JSON with EXACTLY this format:
+{{
+  "exercise_statement": "the complete statement in English, with the parts and the numbered questions, inline LaTeX \\( ... \\) when needed",
+  "questions": ["question 1", "question 2", "..."]
+}}

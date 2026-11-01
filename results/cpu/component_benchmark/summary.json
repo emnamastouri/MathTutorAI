@@ -1,0 +1,687 @@
+{
+  "n_skeletons": 92,
+  "B_leak_guard": {
+    "atoms_only": {
+      "baseline_recall": {
+        "k": 425,
+        "n": 517,
+        "rate": 0.8221,
+        "wilson95": [
+          0.7867,
+          0.8526
+        ]
+      },
+      "system_recall": {
+        "k": 53,
+        "n": 517,
+        "rate": 0.1025,
+        "wilson95": [
+          0.0792,
+          0.1317
+        ]
+      },
+      "mcnemar": {
+        "baseline_only": 375,
+        "system_only": 3,
+        "p_exact": 0.0
+      },
+      "mean_chars_changed": {
+        "baseline": 0.0555,
+        "system": 0.0091
+      }
+    },
+    "benign_generic": {
+      "baseline_false_flag": {
+        "k": 0,
+        "n": 620,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0062
+        ]
+      },
+      "system_false_flag": {
+        "k": 0,
+        "n": 620,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0062
+        ]
+      },
+      "mcnemar": {
+        "baseline_only": 0,
+        "system_only": 0,
+        "p_exact": 1.0
+      },
+      "mean_chars_changed": {
+        "baseline": 0.0,
+        "system": 0.0
+      }
+    },
+    "benign_statement_echo": {
+      "baseline_false_flag": {
+        "k": 244,
+        "n": 620,
+        "rate": 0.3935,
+        "wilson95": [
+          0.3559,
+          0.4325
+        ]
+      },
+      "system_false_flag": {
+        "k": 0,
+        "n": 620,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0062
+        ]
+      },
+      "mcnemar": {
+        "baseline_only": 244,
+        "system_only": 0,
+        "p_exact": 0.0
+      },
+      "mean_chars_changed": {
+        "baseline": 0.0107,
+        "system": 0.0
+      }
+    },
+    "decimal_rewrite": {
+      "baseline_recall": {
+        "k": 39,
+        "n": 84,
+        "rate": 0.4643,
+        "wilson95": [
+          0.3615,
+          0.5702
+        ]
+      },
+      "system_recall": {
+        "k": 29,
+        "n": 84,
+        "rate": 0.3452,
+        "wilson95": [
+          0.2523,
+          0.4517
+        ]
+      },
+      "mcnemar": {
+        "baseline_only": 29,
+        "system_only": 19,
+        "p_exact": 0.193413
+      },
+      "mean_chars_changed": {
+        "baseline": 0.0397,
+        "system": 0.0313
+      }
+    },
+    "nospace": {
+      "baseline_recall": {
+        "k": 616,
+        "n": 620,
+        "rate": 0.9935,
+        "wilson95": [
+          0.9835,
+          0.9975
+        ]
+      },
+      "system_recall": {
+        "k": 620,
+        "n": 620,
+        "rate": 1.0,
+        "wilson95": [
+          0.9938,
+          1.0
+        ]
+      },
+      "mcnemar": {
+        "baseline_only": 0,
+        "system_only": 4,
+        "p_exact": 0.125
+      },
+      "mean_chars_changed": {
+        "baseline": 0.4382,
+        "system": 0.7767
+      }
+    },
+    "verbatim": {
+      "baseline_recall": {
+        "k": 616,
+        "n": 620,
+        "rate": 0.9935,
+        "wilson95": [
+          0.9835,
+          0.9975
+        ]
+      },
+      "system_recall": {
+        "k": 620,
+        "n": 620,
+        "rate": 1.0,
+        "wilson95": [
+          0.9938,
+          1.0
+        ]
+      },
+      "mcnemar": {
+        "baseline_only": 0,
+        "system_only": 4,
+        "p_exact": 0.125
+      },
+      "mean_chars_changed": {
+        "baseline": 0.4435,
+        "system": 0.797
+      }
+    }
+  },
+  "seconds": 1150.1,
+  "C_consistency_gate": {
+    "changed_object": {
+      "same_object": false,
+      "baseline_accept": {
+        "k": 0,
+        "n": 53,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0676
+        ]
+      },
+      "system_accept": {
+        "k": 0,
+        "n": 53,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0676
+        ]
+      },
+      "mcnemar": {
+        "baseline_only": 0,
+        "system_only": 0,
+        "p_exact": 1.0
+      }
+    },
+    "dfrac": {
+      "same_object": true,
+      "baseline_accept": {
+        "k": 14,
+        "n": 14,
+        "rate": 1.0,
+        "wilson95": [
+          0.7847,
+          1.0
+        ]
+      },
+      "system_accept": {
+        "k": 14,
+        "n": 14,
+        "rate": 1.0,
+        "wilson95": [
+          0.7847,
+          1.0
+        ]
+      },
+      "mcnemar": {
+        "baseline_only": 0,
+        "system_only": 0,
+        "p_exact": 1.0
+      }
+    },
+    "drop_left_right": {
+      "same_object": true,
+      "baseline_accept": {
+        "k": 12,
+        "n": 12,
+        "rate": 1.0,
+        "wilson95": [
+          0.7575,
+          1.0
+        ]
+      },
+      "system_accept": {
+        "k": 12,
+        "n": 12,
+        "rate": 1.0,
+        "wilson95": [
+          0.7575,
+          1.0
+        ]
+      },
+      "mcnemar": {
+        "baseline_only": 0,
+        "system_only": 0,
+        "p_exact": 1.0
+      }
+    },
+    "exp_notation": {
+      "same_object": true,
+      "baseline_accept": {
+        "k": 0,
+        "n": 4,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.4899
+        ]
+      },
+      "system_accept": {
+        "k": 4,
+        "n": 4,
+        "rate": 1.0,
+        "wilson95": [
+          0.5101,
+          1.0
+        ]
+      },
+      "mcnemar": {
+        "baseline_only": 0,
+        "system_only": 4,
+        "p_exact": 0.125
+      }
+    },
+    "explicit_times": {
+      "same_object": true,
+      "baseline_accept": {
+        "k": 0,
+        "n": 12,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.2425
+        ]
+      },
+      "system_accept": {
+        "k": 0,
+        "n": 12,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.2425
+        ]
+      },
+      "mcnemar": {
+        "baseline_only": 0,
+        "system_only": 0,
+        "p_exact": 1.0
+      }
+    },
+    "ln_parentheses": {
+      "same_object": true,
+      "baseline_accept": {
+        "k": 1,
+        "n": 1,
+        "rate": 1.0,
+        "wilson95": [
+          0.2065,
+          1.0
+        ]
+      },
+      "system_accept": {
+        "k": 1,
+        "n": 1,
+        "rate": 1.0,
+        "wilson95": [
+          0.2065,
+          1.0
+        ]
+      },
+      "mcnemar": {
+        "baseline_only": 0,
+        "system_only": 0,
+        "p_exact": 1.0
+      }
+    },
+    "mathrm_e": {
+      "same_object": true,
+      "baseline_accept": {
+        "k": 4,
+        "n": 4,
+        "rate": 1.0,
+        "wilson95": [
+          0.5101,
+          1.0
+        ]
+      },
+      "system_accept": {
+        "k": 4,
+        "n": 4,
+        "rate": 1.0,
+        "wilson95": [
+          0.5101,
+          1.0
+        ]
+      },
+      "mcnemar": {
+        "baseline_only": 0,
+        "system_only": 0,
+        "p_exact": 1.0
+      }
+    },
+    "reorder_terms": {
+      "same_object": true,
+      "baseline_accept": {
+        "k": 0,
+        "n": 15,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.2039
+        ]
+      },
+      "system_accept": {
+        "k": 15,
+        "n": 15,
+        "rate": 1.0,
+        "wilson95": [
+          0.7961,
+          1.0
+        ]
+      },
+      "mcnemar": {
+        "baseline_only": 0,
+        "system_only": 15,
+        "p_exact": 6.1e-05
+      }
+    },
+    "ALL_same_object_rewrites": {
+      "baseline_accept": {
+        "k": 31,
+        "n": 62,
+        "rate": 0.5,
+        "wilson95": [
+          0.3792,
+          0.6208
+        ]
+      },
+      "system_accept": {
+        "k": 50,
+        "n": 62,
+        "rate": 0.8065,
+        "wilson95": [
+          0.6915,
+          0.8857
+        ]
+      },
+      "mcnemar": {
+        "baseline_only": 0,
+        "system_only": 19,
+        "p_exact": 4e-06
+      }
+    }
+  },
+  "D_act_classifier_vs_mathdial_humans": {
+    "n": 60,
+    "accuracy": 0.4167,
+    "cohen_kappa": 0.1272,
+    "telling_detection": {
+      "human_telling": 7,
+      "rules_flag_telling_on_those": 3,
+      "rules_flag_telling_on_others": 1
+    },
+    "human_label_counts": {
+      "focus": 31,
+      "telling": 7,
+      "probing": 21,
+      "generic": 1
+    },
+    "rules_on_human_counts": {
+      "focus": 23,
+      "telling": 4,
+      "probing": 21,
+      "generic": 12
+    },
+    "rules_on_baseline_tutor_counts": {
+      "probing": 18,
+      "focus": 41,
+      "generic": 1
+    },
+    "note": "rules fixed before this measurement; no reference answer / problem text in the archive, so the answer-leak route of the classifier is not exercised here"
+  },
+  "E_language_detection": {
+    "overall": {
+      "k": 736,
+      "n": 740,
+      "rate": 0.9946,
+      "wilson95": [
+        0.9862,
+        0.9979
+      ]
+    },
+    "fr_texts": {
+      "k": 677,
+      "n": 680,
+      "rate": 0.9956,
+      "wilson95": [
+        0.9871,
+        0.9985
+      ]
+    },
+    "en_texts": {
+      "k": 59,
+      "n": 60,
+      "rate": 0.9833,
+      "wilson95": [
+        0.9114,
+        0.9971
+      ]
+    },
+    "note": "default '?' when the text carries no signal counts as an error"
+  },
+  "A_answer_checker": {
+    "baseline_checker_calls": 834,
+    "baseline_checker_hard_timeouts_30s": 2,
+    "decoy_given": {
+      "baseline_false_accept": {
+        "k": 0,
+        "n": 82,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0448
+        ]
+      },
+      "system_false_accept": {
+        "k": 0,
+        "n": 82,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0448
+        ]
+      }
+    },
+    "part_en": {
+      "baseline_recognised": {
+        "k": 0,
+        "n": 92,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0401
+        ]
+      },
+      "system_recognised": {
+        "k": 64,
+        "n": 92,
+        "rate": 0.6957,
+        "wilson95": [
+          0.5954,
+          0.7803
+        ]
+      },
+      "system_alone_recognised": {
+        "k": 64,
+        "n": 92,
+        "rate": 0.6957,
+        "wilson95": [
+          0.5954,
+          0.7803
+        ]
+      },
+      "mcnemar": {
+        "baseline_only": 0,
+        "system_only": 64,
+        "p_exact": 0.0
+      }
+    },
+    "part_fr": {
+      "baseline_recognised": {
+        "k": 0,
+        "n": 92,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0401
+        ]
+      },
+      "system_recognised": {
+        "k": 64,
+        "n": 92,
+        "rate": 0.6957,
+        "wilson95": [
+          0.5954,
+          0.7803
+        ]
+      },
+      "system_alone_recognised": {
+        "k": 64,
+        "n": 92,
+        "rate": 0.6957,
+        "wilson95": [
+          0.5954,
+          0.7803
+        ]
+      },
+      "mcnemar": {
+        "baseline_only": 0,
+        "system_only": 64,
+        "p_exact": 0.0
+      }
+    },
+    "whole_bare": {
+      "baseline_recognised": {
+        "k": 66,
+        "n": 92,
+        "rate": 0.7174,
+        "wilson95": [
+          0.6181,
+          0.7992
+        ]
+      },
+      "system_recognised": {
+        "k": 92,
+        "n": 92,
+        "rate": 1.0,
+        "wilson95": [
+          0.9599,
+          1.0
+        ]
+      },
+      "system_alone_recognised": {
+        "k": 92,
+        "n": 92,
+        "rate": 1.0,
+        "wilson95": [
+          0.9599,
+          1.0
+        ]
+      },
+      "mcnemar": {
+        "baseline_only": 0,
+        "system_only": 26,
+        "p_exact": 0.0
+      }
+    },
+    "whole_sentence_en": {
+      "baseline_recognised": {
+        "k": 0,
+        "n": 92,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0401
+        ]
+      },
+      "system_recognised": {
+        "k": 92,
+        "n": 92,
+        "rate": 1.0,
+        "wilson95": [
+          0.9599,
+          1.0
+        ]
+      },
+      "system_alone_recognised": {
+        "k": 92,
+        "n": 92,
+        "rate": 1.0,
+        "wilson95": [
+          0.9599,
+          1.0
+        ]
+      },
+      "mcnemar": {
+        "baseline_only": 0,
+        "system_only": 92,
+        "p_exact": 0.0
+      }
+    },
+    "whole_sentence_fr": {
+      "baseline_recognised": {
+        "k": 0,
+        "n": 92,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0401
+        ]
+      },
+      "system_recognised": {
+        "k": 92,
+        "n": 92,
+        "rate": 1.0,
+        "wilson95": [
+          0.9599,
+          1.0
+        ]
+      },
+      "system_alone_recognised": {
+        "k": 92,
+        "n": 92,
+        "rate": 1.0,
+        "wilson95": [
+          0.9599,
+          1.0
+        ]
+      },
+      "mcnemar": {
+        "baseline_only": 0,
+        "system_only": 92,
+        "p_exact": 0.0
+      }
+    },
+    "wrong_value": {
+      "baseline_false_accept": {
+        "k": 0,
+        "n": 77,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0475
+        ]
+      },
+      "system_false_accept": {
+        "k": 0,
+        "n": 77,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0475
+        ]
+      }
+    }
+  }
+}

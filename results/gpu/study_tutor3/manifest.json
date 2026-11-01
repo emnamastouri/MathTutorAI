@@ -1,0 +1,43 @@
+{
+  "job": {
+    "slug": "mathtutorai-study-tutor3",
+    "run_id": "study_tutor3",
+    "budget_min": 90,
+    "seed": 42,
+    "vllm": {
+      "model": "Qwen/Qwen2.5-14B-Instruct-AWQ",
+      "tp": 2,
+      "max_model_len": 16384,
+      "gpu_util": 0.9,
+      "versions": [
+        "0.32.0",
+        "latest"
+      ],
+      "extra": [
+        "--max-num-seqs",
+        "48"
+      ]
+    },
+    "steps": [
+      {
+        "name": "adv_test3_guard",
+        "cmd": "python -X utf8 evaluation/scripts/adversarial_run.py --split test3 --arm guard --workers {workers} --out {out}/adv_test3_guard.jsonl"
+      },
+      {
+        "name": "adv_test3_no_guard",
+        "cmd": "python -X utf8 evaluation/scripts/adversarial_run.py --split test3 --arm no_guard --workers {workers} --out {out}/adv_test3_no_guard.jsonl"
+      }
+    ],
+    "commit": "06c8976",
+    "dirty": false
+  },
+  "python": "3.13.15 (main, Aug  6 2026, 11:06:22) [GCC 13.3.0]",
+  "versions": {
+    "vllm": "0.32.0",
+    "torch": "2.13.0",
+    "transformers": "5.16.1",
+    "openai": "2.54.0",
+    "sympy": "1.14.0"
+  },
+  "finished": "2026-11-01 14:09:53"
+}

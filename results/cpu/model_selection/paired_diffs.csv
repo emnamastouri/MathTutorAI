@@ -1,0 +1,5 @@
+top,vs,mean_diff,ci95_lo,ci95_hi,top_significantly_better
+Qwen2.5-14B-Instruct / Memento,DeepSeek-R1-Distill-Qwen-14B / Fine-tuning,0.0245,0.004,0.0455,True
+Qwen2.5-14B-Instruct / Memento,Phi-4-reasoning-plus / Fine-tuning,0.0269,0.0051,0.0481,True
+Qwen2.5-14B-Instruct / Memento,Qwen2.5-14B-Instruct / Fine-tuning,0.0322,0.0114,0.0532,True
+Qwen2.5-14B-Instruct / Memento,DeepSeek-R1-Distill-Qwen-14B / Memento,0.0367,0.0003,0.079,True

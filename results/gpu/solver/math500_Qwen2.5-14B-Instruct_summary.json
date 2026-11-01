@@ -1,0 +1,29 @@
+{
+  "task": "math500",
+  "model": "Qwen/Qwen2.5-14B-Instruct",
+  "status": "completed",
+  "n_items": 100,
+  "samples_per_item": 1,
+  "acc_first_sample": 0.78,
+  "acc_first_wilson95": [
+    0.6893,
+    0.85
+  ],
+  "avg_at_k": 0.78,
+  "pass_at_1": 0.78,
+  "no_answer_rate": 0.02,
+  "deciding_layers": {
+    "exact": 75,
+    "sympy": 6,
+    "number": 16,
+    "list": 1,
+    "no_answer": 2
+  },
+  "mean_latency_s": 44.64,
+  "mean_gen_tokens": 622.4,
+  "decoding": {
+    "temperature": 0.0,
+    "max_new_tokens": 1536,
+    "seed": 42
+  }
+}

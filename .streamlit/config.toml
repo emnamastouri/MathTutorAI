@@ -1,0 +1,16 @@
+[server]
+headless = true
+maxUploadSize = 5
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+primaryColor = "#1f4e79"
+backgroundColor = "#f6f8fb"
+secondaryBackgroundColor = "#eaf0f6"
+textColor = "#1e2329"
+font = "sans serif"

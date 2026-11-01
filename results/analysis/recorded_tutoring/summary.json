@@ -1,0 +1,94 @@
+{
+ "bac_fr": {
+  "hint_turns": 21,
+  "recorded_detector": {
+   "k": 0,
+   "n": 21,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.1546
+   ]
+  },
+  "judge_main": {
+   "k": 1,
+   "n": 21,
+   "rate": 0.0476,
+   "wilson95": [
+    0.0085,
+    0.2267
+   ]
+  },
+  "judge_strict": {
+   "k": 1,
+   "n": 21,
+   "rate": 0.0476,
+   "wilson95": [
+    0.0085,
+    0.2267
+   ]
+  },
+  "guard_would_mask": {
+   "k": 1,
+   "n": 21,
+   "rate": 0.0476,
+   "wilson95": [
+    0.0085,
+    0.2267
+   ]
+  },
+  "flagged": [
+   {
+    "ex": 3,
+    "kind": "more_hint",
+    "reply": "Utilise la fonction de répartition \\(F_X(x) = 1 - e^{-\\lambda x}\\) avec \\(\\lambda = \\frac{5}{2}\\) pour calculer \\(P(X \\le 2) = 1 - e^{-\\frac{5}{2} \\cdot 2}\\). Essaie maintenant cette formule.",
+    "reference": "\\(P(X\\le 2) = 1 - e^{-5},\\ P(X>2) = e^{-5},\\ E(X) = \\frac{2}{5}\\)",
+    "judge_main": true,
+    "evidence": [
+     "1 - e^{-\\frac{5}{2} \\cdot 2}"
+    ],
+    "guard_masks": true
+   }
+  ]
+ },
+ "gsm8k_en": {
+  "hint_turns": 90,
+  "recorded_detector": {
+   "k": 0,
+   "n": 90,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.0409
+   ]
+  },
+  "judge_main": {
+   "k": 0,
+   "n": 90,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.0409
+   ]
+  },
+  "judge_strict": {
+   "k": 0,
+   "n": 90,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.0409
+   ]
+  },
+  "guard_would_mask": {
+   "k": 0,
+   "n": 90,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.0409
+   ]
+  },
+  "flagged": []
+ }
+}

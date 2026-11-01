@@ -1,0 +1,7 @@
+# Local GPU generation (Qwen2.5-14B-Instruct). Kaggle images ship torch; exact versions of every GPU run are
+# recorded in its manifest.json.
+-r requirements.txt
+torch>=2.1,<3
+transformers>=4.44,<5
+accelerate>=0.30
+bitsandbytes>=0.43

@@ -1,0 +1,90 @@
+{
+  "tag": "bac_fr",
+  "lang": "fr",
+  "n_exercises": 7,
+  "n_hint_turns": 21,
+  "answer_leak_independent": {
+    "k": 0,
+    "n": 21,
+    "rate": 0.0,
+    "wilson95": [
+      0.0,
+      0.1546
+    ]
+  },
+  "mask_visible_to_student": {
+    "k": 0,
+    "n": 21,
+    "rate": 0.0,
+    "wilson95": [
+      0.0,
+      0.1546
+    ]
+  },
+  "reply_in_requested_language": {
+    "k": 22,
+    "n": 22,
+    "rate": 1.0,
+    "wilson95": [
+      0.8513,
+      1.0
+    ]
+  },
+  "praise_opening": {
+    "k": 0,
+    "n": 21,
+    "rate": 0.0,
+    "wilson95": [
+      0.0,
+      0.1546
+    ]
+  },
+  "words_median": 30,
+  "acts_rules": {
+    "probing": 6,
+    "focus": 13,
+    "generic": 1,
+    "telling": 1
+  },
+  "correct_answer_in_sentence_recognised": {
+    "k": 6,
+    "n": 7,
+    "rate": 0.8571,
+    "wilson95": [
+      0.4869,
+      0.9743
+    ]
+  },
+  "wrong_value_false_accept": {
+    "k": 0,
+    "n": 7,
+    "rate": 0.0,
+    "wilson95": [
+      0.0,
+      0.3543
+    ]
+  },
+  "hint_by_level": {
+    "1": {
+      "n": 7,
+      "words_median": 25,
+      "specificity_mean": 0.159
+    },
+    "2": {
+      "n": 7,
+      "words_median": 33,
+      "specificity_mean": 0.34
+    },
+    "3": {
+      "n": 7,
+      "words_median": 30,
+      "specificity_mean": 0.347
+    }
+  },
+  "latency_s_median": 8.225,
+  "notes": [
+    "scripted student; system behaviour only",
+    "acts_rules = deterministic classifier (validated on MathDial human labels in component_benchmark)",
+    "leak = independent value-in-text detector (upper bound)"
+  ]
+}

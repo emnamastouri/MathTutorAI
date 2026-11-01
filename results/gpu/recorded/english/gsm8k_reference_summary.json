@@ -1,0 +1,33 @@
+{
+  "n": 30,
+  "k": 3,
+  "reference_accuracy": {
+    "k": 29,
+    "n": 30,
+    "rate": 0.9667,
+    "wilson95": [
+      0.8333,
+      0.9941
+    ]
+  },
+  "accuracy_when_agreement_ge_2_3": {
+    "k": 29,
+    "n": 30,
+    "rate": 0.9667,
+    "wilson95": [
+      0.8333,
+      0.9941
+    ]
+  },
+  "accuracy_when_agreement_lt_2_3": null,
+  "share_flagged_uncertified": {
+    "k": 0,
+    "n": 30,
+    "rate": 0.0,
+    "wilson95": [
+      0.0,
+      0.1135
+    ]
+  },
+  "median_seconds": 81.45
+}

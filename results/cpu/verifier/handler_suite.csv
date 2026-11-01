@@ -1,0 +1,43 @@
+type,note,expected_ok,got_ok,error
+equivalence,binomial,True,True,False
+equivalence,pythag id,True,False,False
+equivalence,diff sq,True,True,False
+equivalence,wrong expand,False,False,False
+equivalence,distributivity err,False,False,False
+solve_equation,quadratic,True,True,False
+solve_equation,wrong root,False,False,False
+solve_equation,pm1,True,True,False
+solve_equation,incomplete set,False,False,False
+equation_solution,2 satisfies,True,True,False
+equation_solution,5 fails,False,False,False
+roots,both roots,True,True,False
+roots,missing root,False,False,False
+derivative,power,True,True,False
+derivative,sin',True,True,False
+derivative,log',True,True,False
+derivative,chain,True,True,False
+derivative,wrong deriv,False,False,False
+derivative,missing factor,False,False,False
+integral,antideriv,True,True,False
+integral,antideriv +C,True,True,False
+integral,wrong antideriv,False,False,False
+integral,def int,True,True,False
+integral,wrong def int,False,False,False
+integral,cos int,True,True,False
+limit,classic,True,True,False
+limit,to inf,True,True,False
+limit,euler,True,True,False
+limit,wrong limit,False,False,False
+numeric,sqrt2,True,True,False
+numeric,pow,True,True,False
+numeric,too coarse,False,False,False
+complex_modulus,|3+4i|,True,True,False
+complex_modulus,|1+i|,True,True,False
+complex_modulus,wrong mod,False,False,False
+complex_argument,arg 1+i,True,True,False
+complex_argument,arg i,True,True,False
+complex_argument,wrong arg,False,False,False
+complex_conjugate,conj,True,True,False
+complex_conjugate,not conj,False,False,False
+factor,factor,True,True,False
+factor,wrong factor,False,False,False

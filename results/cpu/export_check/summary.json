@@ -1,0 +1,193 @@
+{
+ "provider": "offline stand-in (checks the export path, not the wording)",
+ "generations": 19,
+ "kept": 11,
+ "quota": {
+  "stats_single": 2,
+  "random_variable": 2,
+  "stats_regression": 2,
+  "bayes": 2,
+  "function_plot": 4
+ },
+ "have": {
+  "stats_single": 1,
+  "random_variable": 2,
+  "stats_regression": 2,
+  "bayes": 2,
+  "function_plot": 4
+ },
+ "figures_total": 11,
+ "figures_expected_in_export": 6,
+ "png_in_zip": 6,
+ "export_ok": 11,
+ "pdflatex": true,
+ "pdf_compiled": true,
+ "pdflatex_note": "",
+ "rows": [
+  {
+   "section": "economie-et-gestion",
+   "topic": "Analyse — fonction exponentielle",
+   "family": "exponential",
+   "tier": "claims_covered",
+   "figure_kinds": [
+    "plot"
+   ],
+   "variation_table": true,
+   "sign_table": true,
+   "figures_in_tex": 1,
+   "tables_in_tex": 2,
+   "figures_expected": 1,
+   "export_ok": true
+  },
+  {
+   "section": "economie-et-gestion",
+   "topic": "Analyse — fonctions, limites, continuité, dérivation et représentation graphique",
+   "family": "derivatives",
+   "tier": "claims_covered",
+   "figure_kinds": [
+    "plot"
+   ],
+   "variation_table": true,
+   "sign_table": true,
+   "figures_in_tex": 1,
+   "tables_in_tex": 2,
+   "figures_expected": 1,
+   "export_ok": true
+  },
+  {
+   "section": "economie-et-gestion",
+   "topic": "Analyse — intégrales, primitives, aires et volumes",
+   "family": "integral",
+   "tier": "claims_covered",
+   "figure_kinds": [
+    "plot"
+   ],
+   "variation_table": true,
+   "sign_table": true,
+   "figures_in_tex": 1,
+   "tables_in_tex": 2,
+   "figures_expected": 1,
+   "export_ok": true
+  },
+  {
+   "section": "economie-et-gestion",
+   "topic": "Probabilités — conditionnement, probabilités totales et Bayes",
+   "family": "bayes",
+   "tier": "claims_covered",
+   "figure_kinds": [
+    "tree"
+   ],
+   "variation_table": false,
+   "sign_table": false,
+   "figures_in_tex": 1,
+   "tables_in_tex": 0,
+   "figures_expected": 1,
+   "export_ok": true
+  },
+  {
+   "section": "economie-et-gestion",
+   "topic": "Probabilités — variables aléatoires, espérance et variance",
+   "family": "random_variable",
+   "tier": "claims_covered",
+   "figure_kinds": [
+    "table"
+   ],
+   "variation_table": false,
+   "sign_table": false,
+   "figures_in_tex": 0,
+   "tables_in_tex": 0,
+   "figures_expected": 0,
+   "export_ok": true
+  },
+  {
+   "section": "economie-et-gestion",
+   "topic": "Statistiques — séries à deux caractères, régression et corrélation",
+   "family": "stats_regression",
+   "tier": "claims_covered",
+   "figure_kinds": [
+    "table"
+   ],
+   "variation_table": false,
+   "sign_table": false,
+   "figures_in_tex": 0,
+   "tables_in_tex": 0,
+   "figures_expected": 0,
+   "export_ok": true
+  },
+  {
+   "section": "lettres",
+   "topic": "Analyse — fonction exponentielle",
+   "family": "exponential",
+   "tier": "claims_covered",
+   "figure_kinds": [
+    "plot"
+   ],
+   "variation_table": true,
+   "sign_table": true,
+   "figures_in_tex": 1,
+   "tables_in_tex": 2,
+   "figures_expected": 1,
+   "export_ok": true
+  },
+  {
+   "section": "lettres",
+   "topic": "Statistiques — séries à deux caractères, régression et corrélation",
+   "family": "stats_regression",
+   "tier": "claims_covered",
+   "figure_kinds": [
+    "table"
+   ],
+   "variation_table": false,
+   "sign_table": false,
+   "figures_in_tex": 0,
+   "tables_in_tex": 0,
+   "figures_expected": 0,
+   "export_ok": true
+  },
+  {
+   "section": "mathematiques",
+   "topic": "Probabilités — conditionnement, probabilités totales et Bayes",
+   "family": "bayes",
+   "tier": "claims_covered",
+   "figure_kinds": [
+    "tree"
+   ],
+   "variation_table": false,
+   "sign_table": false,
+   "figures_in_tex": 1,
+   "tables_in_tex": 0,
+   "figures_expected": 1,
+   "export_ok": true
+  },
+  {
+   "section": "mathematiques",
+   "topic": "Probabilités — variables aléatoires, espérance et variance",
+   "family": "random_variable",
+   "tier": "claims_covered",
+   "figure_kinds": [
+    "table"
+   ],
+   "variation_table": false,
+   "sign_table": false,
+   "figures_in_tex": 0,
+   "tables_in_tex": 0,
+   "figures_expected": 0,
+   "export_ok": true
+  },
+  {
+   "section": "mathematiques",
+   "topic": "Statistiques — séries à un caractère",
+   "family": "stats_single",
+   "tier": "claims_covered",
+   "figure_kinds": [
+    "table"
+   ],
+   "variation_table": false,
+   "sign_table": false,
+   "figures_in_tex": 0,
+   "tables_in_tex": 0,
+   "figures_expected": 0,
+   "export_ok": true
+  }
+ ]
+}

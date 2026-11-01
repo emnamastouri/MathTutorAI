@@ -1,0 +1,38 @@
+{
+  "mathtutor_finetuning_qwen25_14b_results.zip": {
+    "sha256": "0470bbe8592d26298dc3756f53f4fd79ecd6b3e6a3e57735d6e89c2cc1a5760a",
+    "model": "Qwen2.5-14B-Instruct",
+    "method": "finetuning",
+    "bytes": 11303465
+  },
+  "mathtutor_memento_qwen25_14b_results.zip": {
+    "sha256": "f250f1da7d302a3c2cf52d7d985178e483ee949d2e5f90e9d3d75b9d08c5f696",
+    "model": "Qwen2.5-14B-Instruct",
+    "method": "memento",
+    "bytes": 1498745
+  },
+  "mathtutor_finetuning_deepseek_r1_distill_qwen_14b_ALL_RESULTS.zip": {
+    "sha256": "f82684eda0250db38cdf9543a76d15acbfb1fa562c4e89e7702c9073c41723d3",
+    "model": "DeepSeek-R1-Distill-Qwen-14B",
+    "method": "finetuning",
+    "bytes": 7892534
+  },
+  "mathtutor_memento_deepseek_r1_distill_qwen_14b_ALL_RESULTS.zip": {
+    "sha256": "632367c179bd1a3a4b05de6fdfe129fd8167046605b88363cb74d49e7db139a4",
+    "model": "DeepSeek-R1-Distill-Qwen-14B",
+    "method": "memento",
+    "bytes": 16868276
+  },
+  "mathtutor_finetuning_phi4_reasoning_plus_ALL_RESULTS.zip": {
+    "sha256": "0c442657d9fca8468d93c26aeec0ed7296a04efaf98ad1317f3c58a6b8053a1b",
+    "model": "Phi-4-reasoning-plus",
+    "method": "finetuning",
+    "bytes": 3711426
+  },
+  "mathtutor_memento_phi4_reasoning_plus_ALL_RESULTS.zip": {
+    "sha256": "dfc751dcb2e0816fa9c6ecffe45f81755dbec0581136feb700b7a8ae9a970ce5",
+    "model": "Phi-4-reasoning-plus",
+    "method": "memento",
+    "bytes": 5020690
+  }
+}

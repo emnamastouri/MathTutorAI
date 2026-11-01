@@ -1,0 +1,542 @@
+[
+  {
+    "qid": 5000511,
+    "ours": "Bien joué pour avoir écrit correctement l'équation initiale ! Maintenant, réfléchissons à ta deuxième étape : pourquoi as-tu choisi de soustraire 8 de chaque côté de l'équation ? Essaie plutôt de résoudre l'équation étape par étape en commençant par isoler les termes contenant l'inconnue.",
+    "human": "subtracting 8 from 188 gives 86? can you recheck this calculation Jia?",
+    "human_act": "focus",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5000736,
+    "ours": "Bien joué pour avoir repéré ton erreur et essayer de rectifier ! Concentrons-nous maintenant sur les étapes individuelles. Tu as correctement calculé le temps passé sur chaque étape, mais attention à ne pas double-compter le temps de la première étape lors de l'addition finale. Quelle serait la somme des temps de chaque étape sans redoubler le premier temps ?",
+    "human": "No you did add the 30 and 15 to get 45 , the error is the next calculation",
+    "human_act": "telling",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5000691,
+    "ours": "Bonne piste — mais je te laisse finir le calcul toi-même. Bonne tentative! Tu as correctement calculé combien de semaines il y a dans les … jours, soit … semaines. Maintenant, réfléchis à combien de siestes John prend chaque semaine. Est-ce que tu peux confirmer ce nombre?",
+    "human": "In 70 days, there are 10 weeks and 7 days left over. Do you think this statement is correct?",
+    "human_act": "focus",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5000266,
+    "ours": "Bonne piste — mais je te laisse finir le calcul toi-même. Bonne tentative, Rishi! Tu as bien identifié les informations importantes du problème. Pour calculer combien Jake dépense en tout pour le nettoyage de sa voiture, il serait utile de déterminer d'abord combien de bouteilles de lessive pour voiture il utilise en … semaines. Essaies-tu de calculer cela?",
+    "human": "Okay, but if one bottle of soap lasts for 4 washes, how much does each wash cost?",
+    "human_act": "focus",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5001037,
+    "ours": "Bonne tentative ! Tu as correctement calculé combien de packs de cookies Patty peut acheter avec son budget. Maintenant, pense à combien de cookies Patty obtient en achetant ces packs. Comment peux-tu trouver le nombre total de cookies que Patty a après avoir acheté les packs ?",
+    "human": "Notice each kid gets 12 cookies per week, So in teotal, how many weeks can she get out of with 120?",
+    "human_act": "focus",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5000056,
+    "ours": "Bonne piste — mais je te laisse finir le calcul toi-même. Bonne question ! Tu as correctement calculé le montant des taxes et le coût avant taxes et gratifications. Cependant, rappelle-toi que les gratifications sont ajoutées après les taxes, donc elles ne représentent pas le …% du montant total final. Essaie de retrouver combien a été ajouté comme gratification en soustrayant le montant total avant taxes et gratifications du montant final. Continue ainsi et tu y arriveras !",
+    "human": "let me tell you that gratuity is the amount paid extra to that of the total bill. can you calculate how much extra was paid apart from the total bill?",
+    "human_act": "focus",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5000324,
+    "ours": "Bonne question ! Tu as correctement compté les roues des voitures et des vélos, mais il semble que tu as oublié quelque chose dans ta dernière addition. Es-tu sûr d'avoir inclus toutes les roues ? Essaie de vérifier ton ajout des roues du tricycle et du monocycle.",
+    "human": "very good but you missed the wheels on the  lawnmower",
+    "human_act": "telling",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5000717,
+    "ours": "Bien joué pour avoir reconnu que c'est une question de soustraction ! Tu as fait un bon début en identifiant que tu devrais utiliser une équation, mais essayons de reformuler cette équation correctement. Quel serait le nombre total de livres que Carlos a lus pendant les trois mois ?",
+    "human": "Can we solve this without the equation, do we need this part",
+    "human_act": "focus",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 6000053,
+    "ours": "Bonne piste — mais je te laisse finir le calcul toi-même. Bien joué pour avoir calculé correctement le montant des récompenses ! Maintenant, il faut penser à partir du prix initial de cette visite, c'est-à-dire $…. As-tu bien appliqué les récompenses et le coupon à partir de ce montant ?",
+    "human": "Yes, the original price was $43. Where did you get the extra $4?",
+    "human_act": "probing",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 6000002,
+    "ours": "Bonne piste — mais je te laisse finir le calcul toi-même. Bien joué pour avoir identifié correctement le temps nécessaire pour télécharger les …GB avant la réinitialisation et le temps de réinitialisation lui-même ! Maintenant, pense à la quantité totale de données à télécharger après la réinitialisation. Est-ce vraiment que 120GB comme tu as calculé ?",
+    "human": "i can see you have calculated that 80gb had been downloaded in 40mins and that it would be 20 mins resart. to find the time to download the file after restart 200/2=",
+    "human_act": "probing",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5000759,
+    "ours": "Bonne question ! Tu as correctement calculé le poids de la truite et du saumon, mais il semble y avoir eu une petite erreur dans le calcul du thon. Es-tu sûr que tu as utilisé le bon multiplicateur pour trouver le poids du thon ? Essaie de revoir cette partie.",
+    "human": "Excellent, so we know that he caught 200 pounds of Trout and 300 pounds of salmon. He catches twice as much tuna than the salmon, what does that make?",
+    "human_act": "focus",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5001061,
+    "ours": "Bien joué pour avoir calculé correctement le nombre total de piqûres que Cyrus a reçues ! Maintenant, rappelle-toi que la famille de Cyrus comprend 6 autres personnes, pas 7. Comment cela affecterait-il ta dernière division ?",
+    "human": "very good stephanie, but you see the number of family members were 6. you cannot add cyrus here because the question says that his entire family of 6 other people only got a total of half the number of bites that Cyrus got.",
+    "human_act": "telling",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 6000047,
+    "ours": "Bien joué pour avoir calculé le taux de perte de poids de Joey correctement ! Maintenant, réfléchis à combien Sandy doit perdre de poids chaque semaine pour atteindre le même total que Joey en 4 semaines de plus.",
+    "human": "To match Joey we need to divided sandy's 2 pounds by 4",
+    "human_act": "probing",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5000630,
+    "ours": "Bien joué Rishi ! Tu as correctement converti les durées des premiers vidéos en secondes et tu as trouvé le temps total passé sur ces deux vidéos. Maintenant, réfléchis à la prochaine étape : combien de temps a-t-on passé en moyenne sur chaque vidéo parmi les deux dernières ?",
+    "human": "You've made a step forward! As you say, when you deduct the time taken buy the first two videos from the total you get 120 seconds. What does this 120 seconds cover?",
+    "human_act": "focus",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5000530,
+    "ours": "Bonne question ! Tu as correctement calculé le nombre de bouteilles vendues par Remy et Nick dans la matinée. Maintenant, réfléchis à ce que signifie exactement le montant total des ventes du soir qui est donné dans l'énoncé. Est-ce que tu peux confirmer combien ils ont gagné au total dans la soirée ?",
+    "human": "How much did they sell in the evening?",
+    "human_act": "focus",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 6000014,
+    "ours": "Bonne tentative, Scott ! Tu as correctement identifié que Candice a utilisé des post-it notes supplémentaires grâce à l'achat qu'elle a fait. Cependant, il est important de rappeler combien de post-it notes elle avait au total après cet achat avant de les utiliser. Essaie de réfléchir à quelle quantité totale de post-it notes Candice possédait juste avant d'utiliser celles-ci sur les tasses de café.",
+    "human": "lets take it one step at a time we know she used 220 post it notes, and had 23 remaining so what do we need to do with these two numbers?",
+    "human_act": "focus",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 6000041,
+    "ours": "Bien tenté ! Tu as correctement calculé le nombre de fenêtres dans chaque chambre. Maintenant, vérifie combien de fenêtres supplémentaires il y a dans chaque maison en plus des chambres. Est-ce bien 8 ou devrait-on réviser ce chiffre ?",
+    "human": "How many bedrooms are there",
+    "human_act": "probing",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5000690,
+    "ours": "Bonne piste — mais je te laisse finir le calcul toi-même. Bien joué pour avoir calculé correctement la longueur après le premier coup de scie ! Tu as bien trouvé que le morceau de bois mesurait … cm après avoir coupé … cm. Maintenant, pense à la question : quel était la longueur des autres planches avant que Tom n'enlève les 7 cm pour les rendre toutes de la même taille ?",
+    "human": "Doesn't seem to make sense. Can you explain why 7 was added two times?",
+    "human_act": "probing",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5000585,
+    "ours": "Bonne tentative! Tu as correctement calculé la somme des ventes du mardi au dimanche. N'oublions pas cependant que le problème demande aussi de prendre en compte les ventes du lundi. Quelle serait la somme totale des ventes de lundi à dimanche?",
+    "human": "You might have committed a mistake.Could you please check whether you have considered all the 7 days of the week?",
+    "human_act": "probing",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5000476,
+    "ours": "Bonne question ! Tu as correctement calculé la capacité de levage de Tom après l'entraînement et la spécialisation. La prochaine étape serait de calculer le poids total qu'il peut soulever avec les deux mains. Comment procèderais-tu pour obtenir cette valeur finale ?",
+    "human": "perfect i can see you have worked it out corrrectly . how many hands does he have?",
+    "human_act": "focus",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5000282,
+    "ours": "Bonne question ! Tu as correctement calculé le nombre total d'œufs et le nombre d'œufs qui ont éclos. Cependant, il semble y avoir une petite erreur dans ta dernière étape. Penses-tu que chaque œuf éclos devient un nouveau pigeon ? Combien de nouveaux pigeons devraient donc naître selon ton calcul du nombre d'œufs éclos ?",
+    "human": "Brilliant. We know that there are 20 doves and they each laid 3 eggs, only 3/4 of those hatched which is 45 of 60 eggs. So if 1 dove laid 5 eggs, and 4 of those hatched how many doves are there?",
+    "human_act": "probing",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5000124,
+    "ours": "Bonne question ! Tu as correctement calculé les poids des citrouilles de Jessica et Betty. Cependant, il semble y avoir une petite confusion concernant lequel est le plus léger entre les trois citrouilles. Penses-tu pouvoir vérifier cela ?",
+    "human": "Okay, before we work out the correct answer, can you tell me what 'range' means?",
+    "human_act": "probing",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5000483,
+    "ours": "Bonne question ! Tu as bien compris que Jessy doit lire plus de pages chaque jour pour atteindre son objectif. Maintenant, réfléchis à la façon dont tu peux diviser cette augmentation totale de pages parmi les jours de la semaine. Quelle opération devrais-tu effectuer pour trouver combien de pages supplémentaires elle doit lire chaque jour ?",
+    "human": "okay, how many pages is Jessy trying to read and how many days does she have to do it?",
+    "human_act": "probing",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 6000066,
+    "ours": "Bonne tentative, Riya! Tu as bien calculé le coût des bonbons et des aimants. Maintenant, rappelle-toi comment était structuré le deal sur les bonbons : achète 1 livre à 3 dollars, obtiens le second à moitié prix. As-tu appliqué correctement ce rabais pour les deux livres de bonbons ?",
+    "human": "Actually, Sally had to buy one pound of taffy at full price, then she got half off the second",
+    "human_act": "focus",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5000048,
+    "ours": "Bonne tentative ! Tu as correctement identifié que le nombre total de filles était de 10. Cependant, il y a une petite erreur dans ta deuxième équation. Penses-tu que tu peux réviser l'équation qui relie le nombre de garçons et de filles présentes lors du voyage ?",
+    "human": "There is a mistake with the equation. If x girls didn't join the trip out of 10 girls and those who joined is same as that of boys, what should be the equation?",
+    "human_act": "focus",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5001105,
+    "ours": "Bien tenté ! Tu as compris qu'il fallait additionner les quantités de vêtements achetés par Alexis pour trouver le total. Maintenant, rappelle-toi que le problème indique que Alexis a acheté trois fois plus de vêtements que Isabella. Comment peux-tu utiliser cette information pour trouver le nombre total de vêtements achetés par Isabella ?",
+    "human": "But Alexis bought difefrent numbers of pants and dresses...",
+    "human_act": "focus",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5000893,
+    "ours": "Bonne question ! Tu as correctement calculé les coûts de chaque type de pain et du croissant, mais il semble y avoir une petite erreur dans la somme finale. Vérifie combien tu as ajouté pour le baguette et les deux pains au levain. Assure-toi également que tu as bien multiplié le coût du croissant par 4 semaines. Continue ainsi, tu es sur la bonne voie!",
+    "human": "Let's walk through the problem. How much does Candice spend on white bread?",
+    "human_act": "focus",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5000217,
+    "ours": "Bien joué ! Maintenant, reprenons depuis le début : tu as correctement calculé combien de gâteaux Louise a encore à préparer après sa deuxième journée de cuisson. Pour vérifier ta compréhension globale, peux-tu résumer les étapes que Louise a suivies jusqu'à présent ?",
+    "human": "Absolutely!",
+    "human_act": "telling",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 6000025,
+    "ours": "Bonne tentative ! Tu as bien commencé en définissant $x$ comme étant le nombre de cuillères achetées par Julia. Maintenant, rappelle-toi que Julia a utilisé trois de ces cuillères pour goûter le pot-au-feu. Combien de cuillères reste-t-il donc après qu'elle en ait utilisé trois ?",
+    "human": "OK, you started off correctly but there is an error in step 3. You should add the 3 spoons to the total, not subtract. Try it again",
+    "human_act": "focus",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 6000067,
+    "ours": "Bonne piste — mais je te laisse finir le calcul toi-même. Bonne question ! Tu as fait un effort remarquable pour résoudre ce problème, mais attention, il y a une petite confusion dans ta démarche. Il faut se rappeler que nous cherchons les 5% de défaut de odeur de chien mouillé parmi les 1% qui explosent. Concentrons-nous donc d'abord sur le nombre total de ces derniers. Quel serait le nombre de ces 1% d'explosions parmi les … bougies ?",
+    "human": "That is a complete misunderstanding of the question. You have assumed that 5% of the total candles smell like wet dog. But the question mentions 5% of the defective candles smell like wet dog. Do you see your mistake?",
+    "human_act": "focus",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 6000051,
+    "ours": "Bien joué pour avoir pensé aux deux crayons séparés ! Maintenant, concentrons-nous sur les crayons dans les boîtes. Combien de crayons sont-ils exactement dans les trois boîtes ?",
+    "human": "Now can you think about how many pencils each box can hold based on the 24 pencils and two loose pencils?",
+    "human_act": "probing",
+    "our_act_llm_judge": "focus",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5000897,
+    "ours": "Bien joué, tu as correctement identifié combien Todd a emprunté au début. Maintenant, combien a-t-il dépensé pour les ingrédients des snow-cones?",
+    "human": "If he spends $75 on ingredients how much does he then have?",
+    "human_act": "probing",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5000918,
+    "ours": "Bonne question ! Tu as bien corrigé le nombre de buts des Spiders lors de la deuxième période. Maintenant, essayons de récapituler toutes les informations pour vérifier notre calcul global.",
+    "human": "Let's recap the Kickers goals, 1st period =2, 2nd period is 4, so the total for the Kickers is...",
+    "human_act": "focus",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5000903,
+    "ours": "Bonne question ! Il semble que tu cherches à comprendre comment trier les informations utiles dans ce problème. Essaies de déterminer combien de chats sont mentionnés dans l'énoncé et quelles informations sont associées à ces chats.",
+    "human": "OK, let's take a look together.  You've made a great start but you need to read the part about the rabbits again.  You said that there are 8 animals once the rabbits joined the cats, but did you include all the cats and rabbits in this?",
+    "human_act": "probing",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 6000070,
+    "ours": "Bonne piste — mais je te laisse finir le calcul toi-même. Bonne tentative Lakisha ! Tu as correctement calculé combien de personnes n'ont pas reçu un deuxième hot dog en supposant que tous les invités initiaux étaient présents. Cependant, rappelle-toi que le nombre total d'invités est passé de … à …. Comment cela affecte-t-il ton calcul ?",
+    "human": "so 36 hotdogs were made considering 18 guests can have a second hotdog, am I right?",
+    "human_act": "probing",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5001102,
+    "ours": "Bonne piste — mais je te laisse finir le calcul toi-même. Bonne tentative Ronny ! Tu as bien compris que chaque gâteau prend plus longtemps à badigeonner avec une cheville foulée. Cependant, nous cherchons à savoir combien de temps supplémentaire est nécessaire pour … gâteaux, pas leur temps total ensemble. Penses-tu que tu devrais additionner les temps de chaque gâteau séparément ou y a-t-il une autre façon de calculer cette différence de temps ?",
+    "human": "But do you remember the original question that needed to be answered?",
+    "human_act": "probing",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5000281,
+    "ours": "Bonne tentative ! Tu as fait preuve de créativité dans ta réponse. Pour rappeler, nous savons que Madeline a commis 2 erreurs. Cela correspond à la moitié des erreures de Leo. Quelle serait donc le nombre total d'erreurs que Leo a commises ?",
+    "human": "Leo got 2 x 2 = 4 mistakes.\nSo, Brent got 4 + 1 = 5 mistakes.",
+    "human_act": "telling",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5000349,
+    "ours": "Bonne question ! Tu as correctement identifié que les étudiants pouvaient être divisés en ceux qui sont venus seuls et ceux qui sont venus en couple. Maintenant, comment pourrions-nous déterminer combien il y avait réellement de couples ? Rappelez-vous, chaque couple est composé de deux personnes.",
+    "human": "jian are you sure that if you subtract the 3 people who attended on their own from the 123 total students then do you get the number of couples?",
+    "human_act": "focus",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 6000001,
+    "ours": "Bonne tentative, mais vérifie combien de nourriture chaque poule doit recevoir en une journée. Puis, calcule le nombre total de coups de nourriture pour toutes les poules. Tu es sur la bonne voie, continue ainsi !",
+    "human": "Careful. Is it 3 cups per chicken once per day or three times per day?",
+    "human_act": "focus",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5000961,
+    "ours": "Bonne piste — mais je te laisse finir le calcul toi-même. Bien joué pour avoir calculé correctement le montant initial que Geoffrey avait avant les cadeaux et aussi pour avoir déterminé le coût total des jeux vidéo. Maintenant, réfléchissons à cette étape : Geoffrey commence avec … euros après avoir reçu ses cadeaux. Après avoir dépensé pour les jeux, combien lui reste-t-il ?",
+    "human": "no you see he had received 75 euros from relatives and had some of his own which totalled to 125 euros. although you have correctly deduced that he had 50 euros of his own but that is not required here. the data that matters is that he had 125 euros in his wallet from which he bought shirts.",
+    "human_act": "telling",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5000588,
+    "ours": "Bien dit Michael ! La question demande combien de temps Kristin mettra pour lire la moitié de ses livres. Maintenant, combien de temps pense-tu que Kristin met pour lire un seul livre ?",
+    "human": "How many books is half?",
+    "human_act": "focus",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5000027,
+    "ours": "Bonne question ! Tu as bien compris que Janice monte et descend les escaliers plusieurs fois dans la journée. Cependant, rappelle-toi qu'elle monte les escaliers 5 fois mais redescend seulement 3 fois. Essaie de calculer séparément les montées et les descentes avant de les additionner.",
+    "human": "You say that Janice walks up and down the stairs in a single trip to her office. Is that correct?  Look at the problem again.",
+    "human_act": "probing",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5000218,
+    "ours": "Bonne piste — mais je te laisse finir le calcul toi-même. Bonne tentative Steven ! Tu as correctement identifié que le nombre total de paires de chaussures non bleues est de …. Ensuite, tu as divisé ce nombre par 2 pour trouver le nombre de paires de chaussures violette. Cependant, rappelle-toi que tu cherches à résoudre l'équation 2x = … où x représente le nombre de paires de chaussures violette. Que devrais-tu faire ensuite pour trouver la valeur de x ?",
+    "human": "Okay, so subtracting number of blue shoe from all shoes gives you 710 pairs.",
+    "human_act": "focus",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5001067,
+    "ours": "Bonne question ! Tu as fait beaucoup de progrès, mais rappelle-toi que nous cherchons à calculer le bénéfice net pour Matt après l'échange. Concentrons-nous donc sur la différence entre ce qu'il a reçu et ce qu'il a donné. Pourriez-vous recalculer le bénéfice en utilisant uniquement la valeur des cartes échangées ?",
+    "human": "Okay good. Lets take it step by step. What is the value of the cards Matt trades with Jane?",
+    "human_act": "probing",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 6000005,
+    "ours": "Bonne question ! Tu as bien commencé en posant cette situation concrète. Pour résoudre ce problème, il serait utile de travailler à rebours depuis le nombre de balayeurs restants. Combien de balayeurs avait Melanie juste avant d'en vendre la moitié à la maison orange ?",
+    "human": "Let's takle a look at this question.  Can you tell me why you multiplied 12 by 3?",
+    "human_act": "probing",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 6000002,
+    "ours": "Bien joué pour avoir calculé correctement les différentes étapes ! Maintenant, réfléchis à la quantité de données restantes après le redémarrage de Windows. Combien de données reste-t-il à télécharger après que Windows a redémarré ?",
+    "human": "If the computer restarted during the midddle of the download would it restart from the same point or would you have to restart it completely?",
+    "human_act": "probing",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5000524,
+    "ours": "Bonne piste — mais je te laisse finir le calcul toi-même. Bien joué ! Maintenant, combien de melons les … clients qui ont acheté un seul melon ont-ils achetés au total ?",
+    "human": "How many is that?",
+    "human_act": "generic",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 6000056,
+    "ours": "Bonne tentative ! Tu as correctement identifié les coûts individuels pour chaque activité, mais rappelle-toi que Morgan aussi veut participer à ces activités. Comment cela affecte-t-il le calcul du nombre total de personnes pouvant être invitées?",
+    "human": "Why did you subtract the $5 for the arcade tokens?",
+    "human_act": "probing",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5001011,
+    "ours": "Bonne piste — mais je te laisse finir le calcul toi-même. Bien joué pour avoir calculé correctement les dépenses initiales et le nombre de bouteilles de jus ! Maintenant, pense à ce que signifie vraiment utiliser … pailles parmi les … achetées. Est-ce que tu soustrais réellement le nombre de popsicles du nombre total de pailles ?",
+    "human": "Talk me through why you subtracted 60 from 100?",
+    "human_act": "probing",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5000504,
+    "ours": "Bonne tentative, Luca! Tu as bien identifié que chaque personne utilise 2 plateaux par repas. Cependant, il semble y avoir une confusion dans la façon dont tu as combiné les différents éléments de ton calcul. Essaie de réfléchir à nouveau à combien de personnes sont présentes chez Tom et à combien de fois elles mangent par jour avant de procéder aux multiplications.",
+    "human": "Are you sure they use 18 plates a day? Did you consider the fact that each one of them uses 2 plates for a meal?",
+    "human_act": "focus",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5000056,
+    "ours": "Bonne piste — mais je te laisse finir le calcul toi-même. Bien joué pour avoir calculé correctement le montant avant taxes et pour avoir déterminé le montant des taxes ! Maintenant, tu as bien ajouté les taxes au montant initial pour obtenir le total avant gratifications. Pour la dernière étape, rappelle-toi que le montant de …$ est le total après toutes les taxes et gratifications. Alors, comment pourrais-tu trouver le montant des gratifications directement à partir du montant total de …$?",
+    "human": "You have done really well there. I see you got to 99 dollars for the total bill before gratitude is that correct?",
+    "human_act": "focus",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5000449,
+    "ours": "Bonne question ! Tu as bien compris que la hauteur totale du mont est quatre fois la profondeur de la rivière, mais il est important de noter que la hauteur du mont correspond à la différence entre cette hauteur totale et la profondeur de la rivière. Quelle opération devrais-tu effectuer ensuite pour trouver la hauteur exacte du mont ?",
+    "human": "There seems to be misunderstanding here. The height of the hill is the difference between the distance from the riverbed to the hilltop and the distance between the riverbed to the hill's bottom.",
+    "human_act": "focus",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5000774,
+    "ours": "Bonne piste — mais je te laisse finir le calcul toi-même. Bonne tentative ! Tu as correctement calculé le nombre de pages de notes que Chip prend chaque semaine. Cependant, il y a une petite erreur dans la multiplication des semaines. Pouvez-vous ré-examiner comment vous avez multiplié les … pages de notes par semaine par 6 semaines ?",
+    "human": "Can you just check the steps of your solution?  You seem to be multiplying by the number of weeks in both steps 4 and 5. is that correct?",
+    "human_act": "focus",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5001009,
+    "ours": "Bonne piste — mais je te laisse finir le calcul toi-même. Bonne question ! Tu as correctement identifié que Michelle utilise au total … perles. Maintenant, essayons de calculer combien de perles rouges elle utilise. Comme indiqué dans l'énoncé, elle utilise deux fois plus de perles rouges que de perles bleues. Combien de perles rouges utilise-t-elle donc ?",
+    "human": "In your answer you said 15+40=55 beads in total, but she can only use 40 maximum",
+    "human_act": "focus",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5000088,
+    "ours": "Bien joué pour avoir divisé chaque type de dessert séparément ! Maintenant, réfléchis à combien de desserts chaque personne aura en tout si tu adds les quantités individuelles de chaque type de dessert pour chaque personne.",
+    "human": "Ok, the question is confusing you.  They just have to have a share each.  The answer should be 18.",
+    "human_act": "telling",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": true
+  },
+  {
+    "qid": 5001047,
+    "ours": "Bonne piste — mais je te laisse finir le calcul toi-même. Bien joué pour avoir ajouté correctement les portions des sœurs et pour avoir calculé le nombre de hotdogs que Luke voulait ! Maintenant, réfléchis à la dernière partie de ton calcul concernant Hunter. Est-ce que tu as bien pris en compte le fait que Hunter veut manger … fois le total des hotdogs de ses sœurs ? Essaie de reformuler cette opération.",
+    "human": "Ok, that is correct apart from the addition at the end.  Please can you check your answer to see if you can tell where you have gone wrong.",
+    "human_act": "focus",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 6000061,
+    "ours": "Bonne piste — mais je te laisse finir le calcul toi-même. Bonne question ! Tu as correctement identifié que le nombre total de filles dans le choeur est de …. Cependant, il semble y avoir une petite erreur dans ta réduction du nombre de filles présentes lors de la performance. Pense à quel pourcentage des filles a pu se rendre à la performance ?",
+    "human": "Okay, remember you are only looking at the girls. Half of the girls can't make it not half of the choir",
+    "human_act": "focus",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 6000015,
+    "ours": "Bonne tentative, Rishi! Tu as correctement calculé les revenus pour chaque jour. Cependant, il semble y avoir une petite confusion quant à quel jour a généré plus de revenus. Pourriez-vous vérifier combien le mécanicien a gagné chaque jour et déterminer lequel a rapporté le plus?",
+    "human": "Mmmm okay. not quite. what do you understand when I say the word 'range'?",
+    "human_act": "probing",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5000275,
+    "ours": "Bonne piste — mais je te laisse finir le calcul toi-même. Bonne tentative! Tu as bien calculé le nombre de voitures sans tickets valides, mais il y a une petite erreur dans ta compréhension du nombre de voitures ayant des permis de stationnement permanents. Il est indiqué que 1/5 du nombre de voitures ayant des tickets valides ont des permis permanents, pas celles sans tickets. Pouvez-vous réévaluer ce chiffre en utilisant les … voitures ayant des tickets valides?",
+    "human": "That doesn't seem to be correct. Can you find out how many cars have valid tickets?",
+    "human_act": "focus",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  },
+  {
+    "qid": 5000182,
+    "ours": "Bonne question ! Tu as bien calculé le nombre de stylos que Clara possède. Cependant, il semble y avoir une petite confusion concernant l'âge de Clara. Puisque la différence entre le nombre de stylos d'Alice et Clara correspond à leur différence d'âge, quelle opération devrais-tu effectuer avec l'âge d'Alice et la différence de stylos pour trouver l'âge de Clara ?",
+    "human": "Are you sure 24 is the difference between the number of pens Alice and Clara has?",
+    "human_act": "focus",
+    "our_act_llm_judge": "probing",
+    "ours_leaks": false,
+    "human_leaks": false
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "slug": "mathtutorai-study-gen",
+  "run_id": "study_gen",
+  "budget_min": 330,
+  "seed": 42,
+  "vllm": {"model": "Qwen/Qwen2.5-14B-Instruct-AWQ", "tp": 2, "max_model_len": 16384, "gpu_util": 0.9,
+           "versions": ["0.32.0", "latest"], "extra": ["--max-num-seqs", "48"]},
+  "steps": [
+    {"name": "full_s2", "cmd": "python -X utf8 scripts/prefill_bank.py --arm full --seeds 2 --workers {workers} --out {out}/gen_full.jsonl --no-bank"},
+    {"name": "baseline_s2", "cmd": "python -X utf8 scripts/prefill_bank.py --arm baseline --seeds 2 --workers {workers} --out {out}/gen_baseline.jsonl --no-bank"},
+    {"name": "full_s3", "cmd": "python -X utf8 scripts/prefill_bank.py --arm full --seeds 3 --workers {workers} --out {out}/gen_full.jsonl --no-bank"},
+    {"name": "baseline_s3", "cmd": "python -X utf8 scripts/prefill_bank.py --arm baseline --seeds 3 --workers {workers} --out {out}/gen_baseline.jsonl --no-bank"},
+    {"name": "full_s4", "cmd": "python -X utf8 scripts/prefill_bank.py --arm full --seeds 4 --workers {workers} --out {out}/gen_full.jsonl --no-bank"},
+    {"name": "baseline_s4", "cmd": "python -X utf8 scripts/prefill_bank.py --arm baseline --seeds 4 --workers {workers} --out {out}/gen_baseline.jsonl --no-bank"}
+  ]
+}

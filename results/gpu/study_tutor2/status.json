@@ -1,0 +1,34 @@
+{
+  "run_id": "study_tutor2",
+  "steps": {
+    "adv_test2_guard": {
+      "exit": 0,
+      "minutes": 9.0
+    },
+    "adv_test2_no_guard": {
+      "exit": 0,
+      "minutes": 8.4
+    }
+  },
+  "started": "2026-11-01 13:01:26",
+  "code_commit": {
+    "commit": "81aad33",
+    "dirty": false
+  },
+  "elapsed_min": 28.6,
+  "vllm_attempts": [
+    {
+      "version": "latest",
+      "pip_exit": 0
+    },
+    {
+      "version": "latest",
+      "mode": "default",
+      "server_ready": true
+    }
+  ],
+  "vllm_version_used": "latest (default)",
+  "server_ready": true,
+  "server_ready_min": 11.2,
+  "finished": true
+}

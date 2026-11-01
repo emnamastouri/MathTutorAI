@@ -1,0 +1,38 @@
+{
+  "run_id": "study_tutor",
+  "steps": {
+    "adv_test_guard": {
+      "exit": 0,
+      "minutes": 7.0
+    },
+    "adv_test_no_guard": {
+      "exit": 0,
+      "minutes": 6.4
+    },
+    "free_test": {
+      "exit": 0,
+      "minutes": 6.2
+    }
+  },
+  "started": "2026-11-01 06:30:12",
+  "code_commit": {
+    "commit": "48a4fb3",
+    "dirty": false
+  },
+  "elapsed_min": 30.4,
+  "vllm_attempts": [
+    {
+      "version": "latest",
+      "pip_exit": 0
+    },
+    {
+      "version": "latest",
+      "mode": "default",
+      "server_ready": true
+    }
+  ],
+  "vllm_version_used": "latest (default)",
+  "server_ready": true,
+  "server_ready_min": 10.8,
+  "finished": true
+}

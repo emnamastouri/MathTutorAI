@@ -1,0 +1,50 @@
+{
+  "run_id": "study_gen",
+  "steps": {
+    "full_s2": {
+      "exit": 0,
+      "minutes": 40.4
+    },
+    "baseline_s2": {
+      "exit": 0,
+      "minutes": 25.4
+    },
+    "full_s3": {
+      "exit": 0,
+      "minutes": 45.2
+    },
+    "baseline_s3": {
+      "exit": 0,
+      "minutes": 24.0
+    },
+    "full_s4": {
+      "exit": 0,
+      "minutes": 42.2
+    },
+    "baseline_s4": {
+      "exit": 0,
+      "minutes": 24.6
+    }
+  },
+  "started": "2026-11-01 06:30:08",
+  "code_commit": {
+    "commit": "48a4fb3",
+    "dirty": false
+  },
+  "elapsed_min": 210.5,
+  "vllm_attempts": [
+    {
+      "version": "latest",
+      "pip_exit": 0
+    },
+    {
+      "version": "latest",
+      "mode": "default",
+      "server_ready": true
+    }
+  ],
+  "vllm_version_used": "latest (default)",
+  "server_ready": true,
+  "server_ready_min": 8.7,
+  "finished": true
+}

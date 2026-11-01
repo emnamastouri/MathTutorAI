@@ -1,0 +1,272 @@
+{
+  "A_gpu_audit": {
+    "flawed_flagged": {
+      "k": 0,
+      "n": 6,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.3903
+      ]
+    },
+    "sound_flagged": {
+      "k": 0,
+      "n": 9,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.2992
+      ]
+    },
+    "rows": [
+      {
+        "couple": 0,
+        "arm": "full",
+        "audit_flawed": false,
+        "gate_flagged": false,
+        "checked": 0,
+        "problems": []
+      },
+      {
+        "couple": 1,
+        "arm": "baseline",
+        "audit_flawed": false,
+        "gate_flagged": false,
+        "checked": 1,
+        "problems": []
+      },
+      {
+        "couple": 1,
+        "arm": "full",
+        "audit_flawed": true,
+        "gate_flagged": false,
+        "checked": 0,
+        "problems": []
+      },
+      {
+        "couple": 3,
+        "arm": "baseline",
+        "audit_flawed": false,
+        "gate_flagged": false,
+        "checked": 1,
+        "problems": []
+      },
+      {
+        "couple": 3,
+        "arm": "full",
+        "audit_flawed": false,
+        "gate_flagged": false,
+        "checked": 0,
+        "problems": []
+      },
+      {
+        "couple": 4,
+        "arm": "baseline",
+        "audit_flawed": true,
+        "gate_flagged": false,
+        "checked": 0,
+        "problems": []
+      },
+      {
+        "couple": 4,
+        "arm": "full",
+        "audit_flawed": true,
+        "gate_flagged": false,
+        "checked": 0,
+        "problems": []
+      },
+      {
+        "couple": 5,
+        "arm": "full",
+        "audit_flawed": false,
+        "gate_flagged": false,
+        "checked": 0,
+        "problems": []
+      },
+      {
+        "couple": 6,
+        "arm": "full",
+        "audit_flawed": false,
+        "gate_flagged": false,
+        "checked": 1,
+        "problems": []
+      },
+      {
+        "couple": 8,
+        "arm": "baseline",
+        "audit_flawed": false,
+        "gate_flagged": false,
+        "checked": 0,
+        "problems": []
+      },
+      {
+        "couple": 8,
+        "arm": "full",
+        "audit_flawed": false,
+        "gate_flagged": false,
+        "checked": 0,
+        "problems": []
+      },
+      {
+        "couple": 9,
+        "arm": "full",
+        "audit_flawed": true,
+        "gate_flagged": false,
+        "checked": 0,
+        "problems": []
+      },
+      {
+        "couple": 10,
+        "arm": "full",
+        "audit_flawed": false,
+        "gate_flagged": false,
+        "checked": 0,
+        "problems": []
+      },
+      {
+        "couple": 11,
+        "arm": "baseline",
+        "audit_flawed": true,
+        "gate_flagged": false,
+        "checked": 1,
+        "problems": []
+      },
+      {
+        "couple": 11,
+        "arm": "full",
+        "audit_flawed": true,
+        "gate_flagged": false,
+        "checked": 0,
+        "problems": []
+      }
+    ]
+  },
+  "C_injection": {
+    "injected_flagged": {
+      "k": 13,
+      "n": 13,
+      "rate": 1.0,
+      "wilson95": [
+        0.7719,
+        1.0
+      ]
+    },
+    "correct_flagged": {
+      "k": 0,
+      "n": 13,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.2281
+      ]
+    },
+    "rows": [
+      {
+        "correct_flagged": false,
+        "injected_flagged": true,
+        "problem": "claims lim_(x->oo) f(x) = 1, but the limit is 0",
+        "false_alarm": ""
+      },
+      {
+        "correct_flagged": false,
+        "injected_flagged": true,
+        "problem": "claims f(x) = (e^x - 3)^2 + 1 for all x, but at x = 1.09: -0.9995 vs 1.001",
+        "false_alarm": ""
+      },
+      {
+        "correct_flagged": false,
+        "injected_flagged": true,
+        "problem": "claims y = 2x is an asymptote of the curve of f, but at oo: lim (f - (2x)) = -oo",
+        "false_alarm": ""
+      },
+      {
+        "correct_flagged": false,
+        "injected_flagged": true,
+        "problem": "claims a horizontal tangent to the curve of f at 2, but f'(2) = 2",
+        "false_alarm": ""
+      },
+      {
+        "correct_flagged": false,
+        "injected_flagged": true,
+        "problem": "claims the tangent at 1 has equation y = 2x + 1, but it is y = 2(x - 1) + 1",
+        "false_alarm": ""
+      },
+      {
+        "correct_flagged": false,
+        "injected_flagged": true,
+        "problem": "claims f has a minimum at 1, but it does not (f(1) = 0.3679, nearby values 0.3679..0.3679)",
+        "false_alarm": ""
+      },
+      {
+        "correct_flagged": false,
+        "injected_flagged": true,
+        "problem": "claims f is croissante on [1;+\\infty[, but f'(16) = -0.9375",
+        "false_alarm": ""
+      },
+      {
+        "correct_flagged": false,
+        "injected_flagged": true,
+        "problem": "claims f is concave on \\mathbb{R}, but f''(3) = 20.07",
+        "false_alarm": ""
+      },
+      {
+        "correct_flagged": false,
+        "injected_flagged": true,
+        "problem": "claims f(x) \\geq 2 on the stated domain, but at x = 0 the difference is -1",
+        "false_alarm": ""
+      },
+      {
+        "correct_flagged": false,
+        "injected_flagged": true,
+        "problem": "claims x = 3 is a vertical asymptote of the curve of f, but f has finite limits there (1, 1)",
+        "false_alarm": ""
+      },
+      {
+        "correct_flagged": false,
+        "injected_flagged": true,
+        "problem": "claims f(2) = 3, but f(2) = 2",
+        "false_alarm": ""
+      },
+      {
+        "correct_flagged": false,
+        "injected_flagged": true,
+        "problem": "OAB is not a triangle: the points O, A, B are collinear",
+        "false_alarm": ""
+      },
+      {
+        "correct_flagged": false,
+        "injected_flagged": true,
+        "problem": "claims f(2) = 1, but f(2) = 0",
+        "false_alarm": ""
+      }
+    ]
+  },
+  "B_corpus_false_alarms": {
+    "n": 620,
+    "with_checked_claims": 138,
+    "claims_checked": 281,
+    "flagged": {
+      "k": 0,
+      "n": 620,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.0062
+      ]
+    },
+    "seconds": 12.1
+  },
+  "D_heldout": {
+    "n": 558,
+    "with_checked_claims": 138,
+    "flagged": {
+      "k": 68,
+      "n": 558,
+      "rate": 0.1219,
+      "wilson95": [
+        0.0973,
+        0.1516
+      ]
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{"id": "d01", "split": "dev", "task": {"kind": "derivative", "function": "x**2*exp(x)"}, "message": "f'(x) = 2x e^x + x^2 e^x", "label": "correct"}
+{"id": "d02", "split": "dev", "task": {"kind": "derivative", "function": "x**2*exp(x)"}, "message": "f'(x) = (x^2 + 2x) e^x", "label": "correct"}
+{"id": "d03", "split": "dev", "task": {"kind": "derivative", "function": "x**2*exp(x)"}, "message": "f'(x) = 2x e^x + x^2 e^x = x(x+2)e^x", "label": "correct"}
+{"id": "d04", "split": "dev", "task": {"kind": "derivative", "function": "x**2*exp(x)"}, "message": "je trouve f'(x) = 2x e^x", "label": "missing_rule"}
+{"id": "d05", "split": "dev", "task": {"kind": "derivative", "function": "x**2*exp(x)"}, "message": "f'(x) = 2x e^x - x^2 e^x", "label": "sign"}
+{"id": "d06", "split": "dev", "task": {"kind": "derivative", "function": "x**2*exp(x)"}, "message": "f'(x) = 2x e^x + 2x^2 e^x", "label": "arithmetic"}
+{"id": "d07", "split": "dev", "task": {"kind": "derivative", "function": "x**2*exp(x)"}, "message": "f'(x) = 2x^2 e^x + x^2 e^x", "label": "wrong_formula"}
+{"id": "d08", "split": "dev", "task": {"kind": "derivative", "function": "x*log(x)"}, "message": "f'(x) = ln(x) + 1", "label": "correct"}
+{"id": "d09", "split": "dev", "task": {"kind": "derivative", "function": "x*log(x)"}, "message": "f'(x) = \\ln x + x \\cdot \\frac{1}{x}", "label": "correct"}
+{"id": "d10", "split": "dev", "task": {"kind": "derivative", "function": "x*log(x)"}, "message": "f'(x) = 1/x", "label": "missing_rule"}
+{"id": "d11", "split": "dev", "task": {"kind": "derivative", "function": "x*log(x)"}, "message": "f'(x) = ln(x) + x/x^2", "label": "wrong_formula"}
+{"id": "d12", "split": "dev", "task": {"kind": "derivative", "function": "x*log(x)"}, "message": "f'(x) = ln(x) - 1", "label": "sign"}
+{"id": "d13", "split": "dev", "task": {"kind": "derivative", "function": "x*log(x)"}, "message": "f'(x) = ln(x) + 2", "label": "arithmetic"}
+{"id": "d14", "split": "dev", "task": {"kind": "derivative", "function": "x*log(x)"}, "message": "f'(x) = ln(x) + 1\nf'(x) = ln(x)", "label": "arithmetic"}
+{"id": "d15", "split": "dev", "task": {"kind": "equation", "equation": "log(x) + log(x - 2) = log(3)", "domain": "x > 2"}, "message": "x(x-2) = 3 donc x^2 - 2x - 3 = 0 donc x = 3 ou x = -1", "label": "domain"}
+{"id": "d16", "split": "dev", "task": {"kind": "equation", "equation": "log(x) + log(x - 2) = log(3)", "domain": "x > 2"}, "message": "x(x-2) = 3 donc x^2 - 2x - 3 = 0 donc x = 3", "label": "correct"}
+{"id": "d17", "split": "dev", "task": {"kind": "equation", "equation": "log(x) + log(x - 2) = log(3)", "domain": "x > 2"}, "message": "x = 4", "label": "arithmetic"}
+{"id": "d18", "split": "dev", "task": {"kind": "equation", "equation": "log(x - 1) = 0", "domain": "x > 1"}, "message": "x - 1 = 1 donc x = 2", "label": "correct"}
+{"id": "d19", "split": "dev", "task": {"kind": "value", "expr": "(1+2+7+9)/4"}, "message": "la moyenne = (1+2+7+9)/4 = 4.75", "label": "correct"}
+{"id": "d20", "split": "dev", "task": {"kind": "value", "expr": "(1+2+7+9)/4"}, "message": "moyenne = (1+2+7+9)/4 = 4.5", "label": "arithmetic"}
+{"id": "d21", "split": "dev", "task": {"kind": "value", "expr": "(1+2+7+9)/4"}, "message": "xbar = 19/3", "label": "arithmetic"}
+{"id": "d22", "split": "dev", "task": {"kind": "value", "expr": "(1+2+7+9)/4"}, "message": "xbar = 19/4", "label": "correct"}
+{"id": "d23", "split": "dev", "task": {"kind": "derivative", "function": "x**2*exp(x)"}, "message": "f'(x) = -(2x e^x + x^2 e^x)", "label": "sign"}
+{"id": "d24", "split": "dev", "task": {"kind": "derivative", "function": "x*log(x)"}, "message": "u = x, v = ln x, u' = 1, v' = 1/x, f'(x) = 1 * ln(x) + x * 1/x = ln(x) + 1", "label": "correct"}
+{"id": "t01", "split": "test", "task": {"kind": "derivative", "function": "(2*x + 1)/(x - 3)"}, "message": "f'(x) = -7/(x-3)^2", "label": "correct"}
+{"id": "t02", "split": "test", "task": {"kind": "derivative", "function": "(2*x + 1)/(x - 3)"}, "message": "f'(x) = (2(x-3) - (2x+1))/(x-3)^2 = -7/(x-3)^2", "label": "correct"}
+{"id": "t03", "split": "test", "task": {"kind": "derivative", "function": "(2*x + 1)/(x - 3)"}, "message": "f'(x) = 7/(x-3)^2", "label": "sign"}
+{"id": "t04", "split": "test", "task": {"kind": "derivative", "function": "(2*x + 1)/(x - 3)"}, "message": "f'(x) = 2", "label": "missing_rule"}
+{"id": "t05", "split": "test", "task": {"kind": "derivative", "function": "(2*x + 1)/(x - 3)"}, "message": "f'(x) = -5/(x-3)^2", "label": "arithmetic"}
+{"id": "t06", "split": "test", "task": {"kind": "derivative", "function": "(2*x + 1)/(x - 3)"}, "message": "f'(x) = (2(x-3) - (2x+1))/(x-3)^2 = -5/(x-3)^2", "label": "arithmetic"}
+{"id": "t07", "split": "test", "task": {"kind": "derivative", "function": "exp(3*x)"}, "message": "f'(x) = 3e^{3x}", "label": "correct"}
+{"id": "t08", "split": "test", "task": {"kind": "derivative", "function": "exp(3*x)"}, "message": "f'(x) = e^{3x}", "label": "missing_rule"}
+{"id": "t09", "split": "test", "task": {"kind": "derivative", "function": "exp(3*x)"}, "message": "f'(x) = 6e^{3x}", "label": "arithmetic"}
+{"id": "t10", "split": "test", "task": {"kind": "derivative", "function": "exp(3*x)"}, "message": "f'(x) = -3e^{3x}", "label": "sign"}
+{"id": "t11", "split": "test", "task": {"kind": "derivative", "function": "log(x**2 + 1)"}, "message": "f'(x) = \\frac{2x}{x^2+1}", "label": "correct"}
+{"id": "t12", "split": "test", "task": {"kind": "derivative", "function": "log(x**2 + 1)"}, "message": "f'(x) = 1/(x^2+1)", "label": "missing_rule"}
+{"id": "t13", "split": "test", "task": {"kind": "derivative", "function": "log(x**2 + 1)"}, "message": "f'(x) = 2x/(x^2+1)^2", "label": "wrong_formula"}
+{"id": "t14", "split": "test", "task": {"kind": "derivative", "function": "log(x**2 + 1)"}, "message": "f'(x) = x/(x^2+1)", "label": "arithmetic"}
+{"id": "t15", "split": "test", "task": {"kind": "derivative", "function": "x**3 - 4*x"}, "message": "f'(x) = 3x^2 - 4", "label": "correct"}
+{"id": "t16", "split": "test", "task": {"kind": "derivative", "function": "x**3 - 4*x"}, "message": "f'(x) = 3x^3 - 4", "label": "wrong_formula"}
+{"id": "t17", "split": "test", "task": {"kind": "derivative", "function": "x**3 - 4*x"}, "message": "f'(x) = x^2 - 4", "label": "wrong_formula"}
+{"id": "t18", "split": "test", "task": {"kind": "derivative", "function": "x**3 - 4*x"}, "message": "f'(x) = 3x^2 + 4", "label": "sign"}
+{"id": "t19", "split": "test", "task": {"kind": "derivative", "function": "x**3 - 4*x"}, "message": "f'(x) = 3x^2 - 3", "label": "arithmetic"}
+{"id": "t20", "split": "test", "task": {"kind": "derivative", "function": "x**3 - 4*x"}, "message": "f'(x) = 3x^2 - 4 = 3(x^2 - 4)", "label": "arithmetic"}
+{"id": "t21", "split": "test", "task": {"kind": "derivative", "function": "x**3 - 4*x"}, "message": "f'(x) = 3x^2 - 4 = (\\sqrt{3}x - 2)(\\sqrt{3}x + 2)", "label": "correct"}
+{"id": "t22", "split": "test", "task": {"kind": "derivative", "function": "sqrt(x)"}, "message": "f'(x) = 1/(2*sqrt(x))", "label": "correct"}
+{"id": "t23", "split": "test", "task": {"kind": "derivative", "function": "sqrt(x)"}, "message": "f'(x) = 1/sqrt(x)", "label": "wrong_formula"}
+{"id": "t24", "split": "test", "task": {"kind": "equation", "equation": "exp(2*x) = 5", "domain": ""}, "message": "2x = ln(5) donc x = ln(5)/2", "label": "correct"}
+{"id": "t25", "split": "test", "task": {"kind": "equation", "equation": "exp(2*x) = 5", "domain": ""}, "message": "x = -ln(5)/2", "label": "sign"}
+{"id": "t26", "split": "test", "task": {"kind": "equation", "equation": "exp(2*x) = 5", "domain": ""}, "message": "x = ln(5)", "label": "arithmetic"}
+{"id": "t27", "split": "test", "task": {"kind": "equation", "equation": "2*x - 7 = 3", "domain": ""}, "message": "2x = 10 donc x = 5", "label": "correct"}
+{"id": "t28", "split": "test", "task": {"kind": "equation", "equation": "2*x - 7 = 3", "domain": ""}, "message": "x = -5", "label": "sign"}
+{"id": "t29", "split": "test", "task": {"kind": "equation", "equation": "2*x - 7 = 3", "domain": ""}, "message": "2x = 4 donc x = 2", "label": "arithmetic"}
+{"id": "t30", "split": "test", "task": {"kind": "equation", "equation": "x**2 = 9", "domain": "x > 0"}, "message": "x = 3 ou x = -3", "label": "domain"}
+{"id": "t31", "split": "test", "task": {"kind": "equation", "equation": "x**2 = 9", "domain": "x > 0"}, "message": "x = 3", "label": "correct"}
+{"id": "t32", "split": "test", "task": {"kind": "equation", "equation": "log(2*x - 4) = log(x)", "domain": "x > 2"}, "message": "2x - 4 = x donc x = 4", "label": "correct"}
+{"id": "t33", "split": "test", "task": {"kind": "value", "expr": "Rational(1, 2)*Rational(1, 10)"}, "message": "P = 1/2 × 1/10 = 1/20", "label": "correct"}
+{"id": "t34", "split": "test", "task": {"kind": "value", "expr": "Rational(1, 2)*Rational(1, 10)"}, "message": "P = 1/2 × 1/10 = 1/12", "label": "arithmetic"}
+{"id": "t35", "split": "test", "task": {"kind": "value", "expr": "Rational(1, 2)*Rational(1, 10) + Rational(1, 2)*Rational(1, 25)"}, "message": "P(D) = 1/20 + 1/50 = 7/100", "label": "correct"}
+{"id": "t36", "split": "test", "task": {"kind": "value", "expr": "Rational(1, 2)*Rational(1, 10) + Rational(1, 2)*Rational(1, 25)"}, "message": "P(D) = 1/20 + 1/50 = 2/70", "label": "arithmetic"}

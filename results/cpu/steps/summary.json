@@ -1,0 +1,290 @@
+{
+  "dev": {
+    "n": 24,
+    "n_erroneous": 14,
+    "n_correct": 10,
+    "detection_recall": {
+      "k": 14,
+      "n": 14,
+      "rate": 1.0,
+      "wilson95": [
+        0.7847,
+        1.0
+      ]
+    },
+    "detection_precision": {
+      "k": 14,
+      "n": 14,
+      "rate": 1.0,
+      "wilson95": [
+        0.7847,
+        1.0
+      ]
+    },
+    "correct_messages_flagged": {
+      "k": 0,
+      "n": 10,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.2775
+      ]
+    },
+    "undetermined": 0,
+    "type_accuracy_on_errors": {
+      "k": 14,
+      "n": 14,
+      "rate": 1.0,
+      "wilson95": [
+        0.7847,
+        1.0
+      ]
+    },
+    "per_type": {
+      "sign": {
+        "precision": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "wilson95": [
+            0.4385,
+            1.0
+          ]
+        },
+        "recall": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "wilson95": [
+            0.4385,
+            1.0
+          ]
+        }
+      },
+      "missing_rule": {
+        "precision": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "wilson95": [
+            0.3424,
+            1.0
+          ]
+        },
+        "recall": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "wilson95": [
+            0.3424,
+            1.0
+          ]
+        }
+      },
+      "wrong_formula": {
+        "precision": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "wilson95": [
+            0.3424,
+            1.0
+          ]
+        },
+        "recall": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "wilson95": [
+            0.3424,
+            1.0
+          ]
+        }
+      },
+      "arithmetic": {
+        "precision": {
+          "k": 6,
+          "n": 6,
+          "rate": 1.0,
+          "wilson95": [
+            0.6097,
+            1.0
+          ]
+        },
+        "recall": {
+          "k": 6,
+          "n": 6,
+          "rate": 1.0,
+          "wilson95": [
+            0.6097,
+            1.0
+          ]
+        }
+      },
+      "domain": {
+        "precision": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "wilson95": [
+            0.2065,
+            1.0
+          ]
+        },
+        "recall": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "wilson95": [
+            0.2065,
+            1.0
+          ]
+        }
+      }
+    }
+  },
+  "test": {
+    "n": 36,
+    "n_erroneous": 23,
+    "n_correct": 13,
+    "detection_recall": {
+      "k": 23,
+      "n": 23,
+      "rate": 1.0,
+      "wilson95": [
+        0.8569,
+        1.0
+      ]
+    },
+    "detection_precision": {
+      "k": 23,
+      "n": 23,
+      "rate": 1.0,
+      "wilson95": [
+        0.8569,
+        1.0
+      ]
+    },
+    "correct_messages_flagged": {
+      "k": 0,
+      "n": 13,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.2281
+      ]
+    },
+    "undetermined": 0,
+    "type_accuracy_on_errors": {
+      "k": 21,
+      "n": 23,
+      "rate": 0.913,
+      "wilson95": [
+        0.732,
+        0.9758
+      ]
+    },
+    "per_type": {
+      "sign": {
+        "precision": {
+          "k": 5,
+          "n": 6,
+          "rate": 0.8333,
+          "wilson95": [
+            0.4365,
+            0.9699
+          ]
+        },
+        "recall": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "wilson95": [
+            0.5655,
+            1.0
+          ]
+        }
+      },
+      "missing_rule": {
+        "precision": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "wilson95": [
+            0.4385,
+            1.0
+          ]
+        },
+        "recall": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "wilson95": [
+            0.4385,
+            1.0
+          ]
+        }
+      },
+      "wrong_formula": {
+        "precision": {
+          "k": 4,
+          "n": 5,
+          "rate": 0.8,
+          "wilson95": [
+            0.3755,
+            0.9638
+          ]
+        },
+        "recall": {
+          "k": 4,
+          "n": 4,
+          "rate": 1.0,
+          "wilson95": [
+            0.5101,
+            1.0
+          ]
+        }
+      },
+      "arithmetic": {
+        "precision": {
+          "k": 8,
+          "n": 8,
+          "rate": 1.0,
+          "wilson95": [
+            0.6756,
+            1.0
+          ]
+        },
+        "recall": {
+          "k": 8,
+          "n": 10,
+          "rate": 0.8,
+          "wilson95": [
+            0.4902,
+            0.9433
+          ]
+        }
+      },
+      "domain": {
+        "precision": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "wilson95": [
+            0.2065,
+            1.0
+          ]
+        },
+        "recall": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "wilson95": [
+            0.2065,
+            1.0
+          ]
+        }
+      }
+    }
+  }
+}

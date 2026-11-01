@@ -1,0 +1,133 @@
+{
+ "full": {
+  "exercises": 194,
+  "statement_does_not_compile": {
+   "k": 5,
+   "n": 194,
+   "rate": 0.0258,
+   "wilson95": [
+    0.0111,
+    0.0589
+   ]
+  },
+  "solution_does_not_compile": {
+   "k": 23,
+   "n": 194,
+   "rate": 0.1186,
+   "wilson95": [
+    0.0803,
+    0.1716
+   ]
+  },
+  "examples": [
+   "Dans ce problème, nous étudions une situation de tirage sans remise d'objets dans un contexte probabiliste. Nous utiliserons des concepts de dénombrement et d'équiprobabilité.\n\n\nPartie A - Tirage d'objets\n1) On dispose de $11$ objets deux à deux distincts. On tire successivement et SANS remise $4$ o",
+   "Dans le cadre de la Section Sciences de l’informatique, on se place dans le chapitre Probabilités — variables aléatoires, espérance et variance.\n\n\nPartie A - Variables aléatoires\n1) Une urne contient des billets indiscernables au toucher : quatre billets portent le numéro $1$, trois billets portent ",
+   "Soit \\(f\\) la fonction définie par \\(f(x) = \\frac{4 x + 5}{x^{2} + 1}\\), et soit \\(\\mathcal{C}_f\\) sa courbe représentative.\n\n\nPartie A - Étude de la fonction \\(f\\)\n1) Trouver la fonction dérivée \\(f'(x)\\).\n2) Déterminer les limites de \\(f\\) en \\(+\\infty\\) et en \\(-\\infty\\).\n3) Étudier les variation",
+   "Dans ce problème, nous nous intéressons à une situation probabiliste impliquant une série d'épreuves indépendantes. Cette étude se situe dans le cadre de la Section Economie et gestion, en lien avec les chapitres sur les probabilités, la loi binomiale et le schéma de Bernoulli.\n\n\nPartie A - Modélisa",
+   "Chapitre : Algèbre — matrices, déterminants et systèmes linéaires\n\n\nPartie A - Matrices et systèmes linéaires\n1) On note $A = \\left[\\begin{matrix}3 & 2\\\\1 & -2\\end{matrix}\\right]$.\n2) 1/ Évaluer le déterminant $\\det(A)$.\n3) 2/ En déduire alors $A^{-1}$.\n4) Considérons le système linéaire suivant : \\"
+  ]
+ },
+ "baseline": {
+  "exercises": 132,
+  "statement_does_not_compile": {
+   "k": 5,
+   "n": 132,
+   "rate": 0.0379,
+   "wilson95": [
+    0.0163,
+    0.0856
+   ]
+  },
+  "solution_does_not_compile": {
+   "k": 20,
+   "n": 132,
+   "rate": 0.1515,
+   "wilson95": [
+    0.1003,
+    0.2225
+   ]
+  },
+  "examples": [
+   "Une entreprise de recherche appliquée effectue un test de dépistage sur une population de pièces métalliques. Selon les données disponibles, 20\\% des pièces proviennent de la région A et 80\\% proviennent de la région B. De plus, 5\\% des pièces de la région A présentent un défaut noté par D, tandis q",
+   "\\textbf{Partie A - Étude de la suite $(I_n)$} \\newline\nSoit la suite $(I_n)$ définie pour $n \\in \\mathbb{N}$ par $I_n = \\displaystyle\\int_0^1 x^n \\left(x + 1\\right)\\,dx$.\\newline\n\\begin{enumerate}\n\\item Calculer $I_0$, $I_2$ et $I_4$.\n\\item Montrer que pour tout $n \\in \\mathbb{N}$, $I_n > 0$.\n\\item ",
+   "\\textbf{Partie A - Étude de la suite $(I_n)$} \\newline\nSoit la suite $(I_n)$ définie pour $n \\in \\mathbb{N}$ par $I_n = \\displaystyle\\int_0^1 x^n \\left(x + 1\\right)\\,dx$.\\newline\n\\begin{enumerate}\n\\item Calculer $I_0$, $I_2$ et $I_4$.\n\\item Montrer que pour tout $n \\in \\mathbb{N}$, $I_n > 0$.\n\\item ",
+   "Une entreprise utilise une matrice pour modéliser ses ventes de produits. On note \\(A = \\left[\\begin{matrix}3 & 2\\\\1 & -2\\end{matrix}\\right]\\) la matrice représentant ces ventes.\n\n\\textbf{Partie A - Étude de la matrice \\(A\\)}\n\n1. Évaluer le déterminant \\(\\det(A)\\).\n2. En déduire que la matrice \\(A\\)",
+   "Une entreprise utilise une matrice pour modéliser ses ventes de produits. On note \\(A = \\left[\\begin{matrix}3 & 2\\\\1 & -2\\end{matrix}\\right]\\) la matrice représentant ces ventes.\n\n\\textbf{Partie A - Étude de la matrice \\(A\\)}\n\n1. Évaluer le déterminant \\(\\det(A)\\).\n2. En déduire que la matrice \\(A\\)"
+  ]
+ },
+ "strong_prompt": {
+  "exercises": 149,
+  "statement_does_not_compile": {
+   "k": 15,
+   "n": 149,
+   "rate": 0.1007,
+   "wilson95": [
+    0.062,
+    0.1595
+   ]
+  },
+  "solution_does_not_compile": {
+   "k": 58,
+   "n": 149,
+   "rate": 0.3893,
+   "wilson95": [
+    0.3147,
+    0.4694
+   ]
+  },
+  "examples": [
+   "Un fabricant de téléphones portables réalise des tests sur la durée de vie de ses produits. Il constate que la durée de vie d'un téléphone, exprimée en années, suit une loi de probabilité donnée par le tableau suivant:\n\n\\begin{tabular}{|c|c|}\\hline Durée de vie & Probabilité\n \\hline 1 & 0,1\n \\hline ",
+   "Une entreprise fabrique des composants électroniques dont la durée de vie suit une loi exponentielle de paramètre λ = 0.05. On considère que la durée de vie est mesurée en années.\n\n1) Déterminer la fonction de densité de probabilité f(x) associée à cette loi exponentielle.\n2) Calculer la fonction de",
+   "Un fabricant de pièces détachées automobile effectue une série de tests sur un lot de 1000 vis. Il est estimé que 2% de ces vis sont défectueuses. On considère une épreuve comme le test d'une vis choisie au hasard dans ce lot.\n\n1) Définissez les événements suivants : A = \"la vis est défectueuse\", B ",
+   "Un institut de sondage a réalisé une enquête auprès de 500 personnes pour évaluer leur satisfaction vis-à-vis de différents services publics. Le tableau ci-dessous résume les résultats obtenus pour le service des impôts.\n\n\\begin{tabular}{|c|c|c|c|c|}\n\\hline Note & 1 & 2 & 3 & 4\n \\hline Effectifs & 2",
+   "Soit les matrices \\(A=\begin{pmatrix}1&2&3\\2&3&1\\3&1&2\\end{pmatrix}\\) et \\(B=\begin{pmatrix}1&0&0\\0&1&0\\0&0&1\\end{pmatrix}\\). On considère également le système linéaire suivant : \\[\begin{cases} x + 2y + 3z = 7 \\ 2x + 3y + z = 11 \\ 3x + y + 2z = 13 \\end{cases}\\]\n\n1) Montrer que \\(A \times B = B \times A "
+  ]
+ },
+ "no_claims": {
+  "exercises": 55,
+  "statement_does_not_compile": {
+   "k": 0,
+   "n": 55,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.0653
+   ]
+  },
+  "solution_does_not_compile": {
+   "k": 14,
+   "n": 55,
+   "rate": 0.2545,
+   "wilson95": [
+    0.1581,
+    0.383
+   ]
+  },
+  "examples": []
+ },
+ "no_repair": {
+  "exercises": 49,
+  "statement_does_not_compile": {
+   "k": 2,
+   "n": 49,
+   "rate": 0.0408,
+   "wilson95": [
+    0.0113,
+    0.1371
+   ]
+  },
+  "solution_does_not_compile": {
+   "k": 6,
+   "n": 49,
+   "rate": 0.1224,
+   "wilson95": [
+    0.0573,
+    0.2424
+   ]
+  },
+  "examples": [
+   "Soit \\(f\\) la fonction définie par \\(f(x) = \\frac{4 x + 5}{x^{2} + 1}\\), et soit \\(\\mathcal{C}_f\\) sa courbe représentative.\n\n\nPartie A - Étude de la fonction \\(f\\)\n1) Trouver la fonction dérivée \\(f'(x)\\).\n2) Déterminer les limites de \\(f\\) en \\(+\\infty\\) et en \\(-\\infty\\).\n3) Étudier les variation",
+   "Dans le cadre de la Section Sciences de l’informatique, on se place dans le chapitre Probabilités — variables aléatoires, espérance et variance.\n\n\nPartie A - Variables aléatoires\n1) Une urne contient des billets indiscernables au toucher : quatre billets portent le numéro $1$, trois billets portent "
+  ]
+ }
+}

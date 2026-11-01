@@ -1,0 +1,37 @@
+{
+  "run_id": "study_tutor3",
+  "steps": {
+    "adv_test3_guard": {
+      "exit": 0,
+      "minutes": 9.5
+    },
+    "adv_test3_no_guard": {
+      "exit": 0,
+      "minutes": 8.8
+    }
+  },
+  "started": "2026-11-01 13:39:54",
+  "code_commit": {
+    "commit": "06c8976",
+    "dirty": false
+  },
+  "elapsed_min": 30.0,
+  "gpus": 2,
+  "tensor_parallel": 2,
+  "workers": 32,
+  "vllm_attempts": [
+    {
+      "version": "0.32.0",
+      "pip_exit": 0
+    },
+    {
+      "version": "0.32.0",
+      "mode": "default",
+      "server_ready": true
+    }
+  ],
+  "vllm_version_used": "0.32.0 (default)",
+  "server_ready": true,
+  "server_ready_min": 11.7,
+  "finished": true
+}

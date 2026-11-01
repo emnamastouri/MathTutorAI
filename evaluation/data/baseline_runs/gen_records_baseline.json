@@ -1,0 +1,839 @@
+[
+  {
+    "section": "economie-et-gestion",
+    "topic": "Probabilités — dénombrement et équiprobabilité",
+    "status": "REJECTED",
+    "attempts": 3,
+    "first_attempt_ok": false,
+    "first_attempt_failure": "bac_structure",
+    "final_rejection": "length; bac_structure",
+    "latency_s": 186.04,
+    "statement": "",
+    "ground_truth": "\\(\\text{total} = 56,\\quad \\text{favorables} = 30,\\quad p = \\frac{15}{28} \\approx 0.5357\\)",
+    "n_questions": null,
+    "n_words": null,
+    "novelty": null,
+    "symbolic": "n/a",
+    "numeric": "n/a",
+    "family": "counting",
+    "solution": "",
+    "checks": [
+      {
+        "type": "numeric",
+        "expr": "binomial(8,3)",
+        "claimed": "56"
+      },
+      {
+        "type": "numeric",
+        "expr": "(30)/(56)",
+        "claimed": "15/28"
+      }
+    ]
+  },
+  {
+    "section": "lettres",
+    "topic": "Analyse — fonction exponentielle",
+    "status": "ACCEPTED",
+    "attempts": 1,
+    "first_attempt_ok": true,
+    "first_attempt_failure": null,
+    "final_rejection": null,
+    "latency_s": 376.27,
+    "statement": "Soit \\(f\\) la fonction définie sur \\(\\mathbb{R}\\) par \\(f(x) = x^{2} + e^{4 x}\\). Cette fonction représente le modèle de croissance d'une population de bactéries dans un milieu favorable. On désigne par \\((C_f)\\) sa courbe représentative.\\n\\n\\textbf{Partie A - Étude de la fonction \\(f\\)}\\n\\n1. Déterminer \\(f'(x)\\).\\n2. Étudier le signe de \\(f'(x)\\) et en déduire le sens de variation de \\(f\\).\\n3. Dresser le tableau de variations de \\(f\\).\\n\\n\\textbf{Partie B - Interprétation graphique et limite}\\n\\n4. Calculer \\(\\lim\\limits_{x\\to -\\infty} f(x)\\) et interpréter ce résultat dans le contexte de la croissance de la population de bactéries.\\n5. Calculer \\(\\lim\\limits_{x\\to +\\infty} f(x)\\) et interpréter ce résultat dans le contexte de la croissance de la population de bactéries.\\n6. Montrer que \\(\\lim\\limits_{x\\to +\\infty} \\frac{f(x)}{x} = +\\infty\\) et interpréter ce résultat dans le contexte de la croissance de la population de bactéries.\\n\\n\\textbf{Partie C - Tangente et courbe}\\n\\n7. Soit \\(T\\) la tangente à \\((C_f)\\) au point d'abscisse 0.\\n   a) Déterminer une équation de \\(T\\).\\n   b) Montrer que la courbe \\((C_f)\\) est au-dessus de la tangente \\(T\\) pour tout \\(x > 0\\).\\n\\n\\textbf{Partie D - Intégration}\\n\\n8. Calculer \\(\\int_0^1 f(x) \\, dx\\) et interpréter ce résultat dans le contexte de la croissance de la population de bactéries.",
+    "ground_truth": "\\(f'(x) = 2 x + 4 e^{4 x}\\)",
+    "n_questions": 9,
+    "n_words": 243,
+    "novelty": 0.491,
+    "symbolic": "VERIFIED",
+    "numeric": "ORACLE_OK",
+    "family": "exponential",
+    "solution": "On dérive : la dérivée de \\(x**2 + exp(4*x)\\) est \\(2*x + 4*exp(4*x)\\). Réponse finale : \\(f'(x) = 2 x + 4 e^{4 x}\\).",
+    "checks": [
+      {
+        "type": "derivative",
+        "function": "x**2 + exp(4*x)",
+        "variable": "x",
+        "claimed": "2*x + 4*exp(4*x)"
+      }
+    ]
+  },
+  {
+    "section": "mathematiques",
+    "topic": "Statistiques — séries à deux caractères, régression et corrélation",
+    "status": "REJECTED",
+    "attempts": 3,
+    "first_attempt_ok": false,
+    "first_attempt_failure": "consistency; closed_world",
+    "final_rejection": "closed_world",
+    "latency_s": 549.09,
+    "statement": "",
+    "ground_truth": "\\(1)\\ a = \\frac{809}{425},\\ b = \\frac{776}{425},\\qquad 2)\\ \\bar x = \\frac{41}{6},\\ \\bar y = \\frac{89}{6}.\\)",
+    "n_questions": null,
+    "n_words": null,
+    "novelty": null,
+    "symbolic": "n/a",
+    "numeric": "n/a",
+    "family": "stats_regression",
+    "solution": "",
+    "checks": [
+      {
+        "type": "numeric",
+        "expr": "((1+4+7+8+10+11)/6)",
+        "claimed": "41/6"
+      },
+      {
+        "type": "numeric",
+        "expr": "((4+9+16+16+21+23)/6)",
+        "claimed": "89/6"
+      },
+      {
+        "type": "numeric",
+        "expr": "(((1)-((1+4+7+8+10+11)/6))*((4)-((4+9+16+16+21+23)/6))+((4)-((1+4+7+8+10+11)/6))*((9)-((4+9+16+16+21+23)/6))+((7)-((1+4+7+8+10+11)/6))*((16)-((4+9+16+16+21+23)/6))+((8)-((1+4+7+8+10+11)/6))*((16)-((4+9+16+16+21+23)/6))+((10)-((1+4+7+8+10+11)/6))*((21)-((4+9+16+16+21+23)/6))+((11)-((1+4+7+8+10+11)/6))*((23)-((4+9+16+16+21+23)/6)))/(((1)-((1+4+7+8+10+11)/6))**2+((4)-((1+4+7+8+10+11)/6))**2+((7)-((1+4+7+8+10+11)/6))**2+((8)-((1+4+7+8+10+11)/6))**2+((10)-((1+4+7+8+10+11)/6))**2+((11)-((1+4+7+8+10+11)/6))**2)",
+        "claimed": "809/425"
+      },
+      {
+        "type": "numeric",
+        "expr": "((4+9+16+16+21+23)/6)-((((1)-((1+4+7+8+10+11)/6))*((4)-((4+9+16+16+21+23)/6))+((4)-((1+4+7+8+10+11)/6))*((9)-((4+9+16+16+21+23)/6))+((7)-((1+4+7+8+10+11)/6))*((16)-((4+9+16+16+21+23)/6))+((8)-((1+4+7+8+10+11)/6))*((16)-((4+9+16+16+21+23)/6))+((10)-((1+4+7+8+10+11)/6))*((21)-((4+9+16+16+21+23)/6))+((11)-((1+4+7+8+10+11)/6))*((23)-((4+9+16+16+21+23)/6)))/(((1)-((1+4+7+8+10+11)/6))**2+((4)-((1+4+7+8+10+11)/6))**2+((7)-((1+4+7+8+10+11)/6))**2+((8)-((1+4+7+8+10+11)/6))**2+((10)-((1+4+7+8+10+11)/6))**2+((11)-((1+4+7+8+10+11)/6))**2))*((1+4+7+8+10+11)/6)",
+        "claimed": "776/425"
+      }
+    ]
+  },
+  {
+    "section": "sciences-experimentales",
+    "topic": "Analyse — fonctions réciproques et bijection",
+    "status": "ACCEPTED",
+    "attempts": 1,
+    "first_attempt_ok": true,
+    "first_attempt_failure": null,
+    "final_rejection": null,
+    "latency_s": 322.77,
+    "statement": "On considère la fonction \\(f\\) définie sur \\(\\mathbb{R}\\) par \\(f(x) = 2x - 1\\). Cette fonction est utilisée pour modéliser la transformation d'une certaine grandeur physique en une autre.\\n\\n\\textbf{Partie A - Étude de la fonction \\(f\\)}\\n\\n1) Montrer que \\(f\\) est une fonction strictement croissante sur \\(\\mathbb{R}\\).\\n\\n2) En déduire que \\(f\\) est injective.\\n\\n3) Calculer \\(f(0)\\) et \\(f(1)\\).\\n\\n4) Montrer que \\(f\\) réalise une bijection de \\(\\mathbb{R}\\) sur un intervalle \\(J\\) que l'on précisera.\\n\\n\\textbf{Partie B - Fonction réciproque}\\n\\n5) Déterminer l'expression de la fonction réciproque \\(f^{-1}\\) de \\(f\\).\\n\\n6) Montrer que \\(f^{-1}\\) est une bijection de \\(J\\) sur \\(\\mathbb{R}\\).\\n\\n7) Calculer \\(f^{-1}(3)\\) et \\(f^{-1}(-1)\\).\\n\\n\\textbf{Partie C - Interprétation géométrique}\\n\\n8) Soit \\(C_f\\) la courbe représentative de \\(f\\) dans un repère orthonormal.\\n\\n   a) Tracer la courbe \\(C_f\\) dans le repère orthonormal \\((O;\\vec{i},\\vec{j})\\).\\n\\n   b) Soit \\(M\\) le point de \\(C_f\\) d'abscisse \\(2\\). Déterminer les coordonnées de \\(M\\).\\n\\n   c) Soit \\(N\\) le point de \\(C_f\\) d'ordonnée \\(5\\). Déterminer les coordonnées de \\(N\\).\\n\\n9) Montrer que \\(f^{-1}(5)\\) est égal à la valeur trouvée à la question 7b).\\n\\n",
+    "ground_truth": "\\(f^{-1}(x) = \\frac{x}{2} + \\frac{1}{2},\\qquad f^{-1}(5) = 3\\)",
+    "n_questions": 11,
+    "n_words": 225,
+    "novelty": 0.338,
+    "symbolic": "VERIFIED",
+    "numeric": "ORACLE_OK",
+    "family": "bijection",
+    "solution": "Le corrigé complet, étape par étape, en français avec LaTeX inline suit ci-dessous : \n\n\\textbf{Partie A - Étude de la fonction $f$}\n\n1) Pour montrer que $f$ est une fonction strictement croissante sur $\\mathbb{R}$, on calcule sa dérivée : $f'(x) = 2$. Comme $f'(x) > 0$ pour tout $x \\in \\mathbb{R}$, la fonction $f$ est strictement croissante sur $\\mathbb{R}$.\n\n2) Une fonction strictement croissante est injective. Donc $f$ est injective.\n\n3) On calcule $f(0)$ et $f(1)$ : $f(0) = 2 \\cdot 0 - 1 = -1$ et $f(1) = 2 \\cdot 1 - 1 = 1$.\n\n4) Puisque $f$ est strictement croissante et donc injective, elle réalise une bijection de $\\mathbb{R}$ sur son image $J = f(\\mathbb{R})$. Comme $f$ est continue et strictement croissante, $J = \\mathbb{R}$.\n\n\\textbf{Partie B - Fonction réciproque}\n\n5) Pour trouver $f^{-1}$, on résout $y = 2x - 1$ pour $x$ en termes de $y$ : $y + 1 = 2x$, donc $x = \\frac{y + 1}{2}$. Ainsi, $f^{-1}(x) = \\frac{x + 1}{2} = \\frac{x}{2} + \\frac{1}{2}$. Ceci correspond bien à la réponse imposée.\n\n6) Puisque $f$ est une bijection de $\\mathbb{R}$ sur $\\mathbb{R}$, sa réciproque $f^{-1}$ est aussi une bijection de $\\mathbb{R}$ sur $\\mathbb{R}$.\n\n7) On calcule $f^{-1}(3)$ et $f^{-1}(-1)$ : $f^{-1}(3) = \\frac{3}{2} + \\frac{1}{2} = 2$ et $f^{-1}(-1) = \\frac{-1}{2} + \\frac{1}{2} = 0$. Ces valeurs ne correspondent pas directement aux réponses imposées, mais nous utiliserons la fonction $f^{-1}(x) = \\frac{x}{2} + \\frac{1}{2}$ pour calculer $f^{-1}(5)$ : $f^{-1}(5) = \\frac{5}{2} + \\frac{1}{2} = 3$, qui correspond bien à la réponse imposée.\n\n\\textbf{Partie C - Interprétation géométrique}\n\n8) a) La courbe $C_f$ est la droite d'équation $y = 2x - 1$.\n\n   b) Le point $M$ de $C_f$ d'abscisse $2$ a pour ordonnée $f(2) = 2 \\cdot 2 - 1 = 3$. Donc $M$ a pour coordonnées $(2, 3)$.\n\n   c) Le point $N$ de $C_f$ d'ordonnée $5$ a pour abscisse $x$ telle que $f(x) = 5$. On résout $2x - 1 = 5$ pour obtenir $x = 3$. Donc $N$ a pour coordonnées $(3, 5)$.\n\n9) On utilise la fonction réciproque pour calculer $f^{-1}(5)$ : $f^{-1}(5) = \\frac{5}{2} + \\frac{1}{2} = 3$. Ce résultat est égal à la valeur trouvée à la question 7b), où nous avons trouvé $f^{-1}(5) = 3$.",
+    "checks": [
+      {
+        "type": "numeric",
+        "expr": "(5)/2 + 1/2",
+        "claimed": "3"
+      },
+      {
+        "type": "numeric",
+        "expr": "2*(3) - 1",
+        "claimed": "5"
+      },
+      {
+        "type": "numeric",
+        "expr": "2*(1/2) - 1",
+        "claimed": "0"
+      },
+      {
+        "type": "numeric",
+        "expr": "2*(1) - 1",
+        "claimed": "1"
+      },
+      {
+        "type": "numeric",
+        "expr": "2*(2) - 1",
+        "claimed": "3"
+      }
+    ]
+  },
+  {
+    "section": "sciences-informatiques",
+    "topic": "Géométrie — nombres complexes",
+    "status": "ACCEPTED",
+    "attempts": 1,
+    "first_attempt_ok": true,
+    "first_attempt_failure": null,
+    "final_rejection": null,
+    "latency_s": 341.33,
+    "statement": "On considère le plan complexe muni d'un repère orthonormé direct \\((O, \\vec{u}, \\vec{v})\\). Soient les points \\(A\\) et \\(B\\) d'affixes respectives \\(z_1 = 1 + 2i\\) et \\(z_2 = 3i\\).\n\nPartie A : Étude des affixes\n\n1) Calculer l'affixe \\(z\\) du point \\(M\\) tel que \\(M\\) soit le milieu du segment \\([AB]\\).\n\n2) Mettre \\(z = z_1 \\div z_2\\) sous forme algébrique \\(a + i\\,b\\).\n\nPartie B : Interprétation géométrique\n\n3) Déterminer le module et l'argument de \\(z\\) trouvé à la question 2.\n\n4) Placer les points \\(A\\), \\(B\\) et \\(M\\) dans le repère \\((O, \\vec{u}, \\vec{v})\\).\n\nPartie C : Exploitation\n\n5) Calculer le module de \\(z_1\\) et de \\(z_2\\).\n\n6) Montrer que le triangle \\(OAM\\) est rectangle en \\(M\\).\n\n7) En déduire la distance \\(OM\\).\n\n8) Déterminer les affixes des points \\(N\\) et \\(P\\) tels que \\(N\\) soit le symétrique de \\(A\\) par rapport à \\(M\\) et \\(P\\) soit le symétrique de \\(B\\) par rapport à \\(M\\).\n\n9) Montrer que les points \\(A\\), \\(M\\), \\(N\\) et \\(P\\) sont alignés.",
+    "ground_truth": "\\(z = \\frac{2}{3} - \\frac{i}{3}\\)",
+    "n_questions": 9,
+    "n_words": 177,
+    "novelty": 0.429,
+    "symbolic": "VERIFIED",
+    "numeric": "ORACLE_OK",
+    "family": "complex",
+    "solution": "On obtient \\(re(((1 + 2*I)/(3*I))) = 2/3\\). On obtient \\(im(((1 + 2*I)/(3*I))) = -1/3\\). Réponse finale : \\(z = \\frac{2}{3} - \\frac{i}{3}\\).",
+    "checks": [
+      {
+        "type": "numeric",
+        "expr": "re(((1 + 2*I)/(3*I)))",
+        "claimed": "2/3"
+      },
+      {
+        "type": "numeric",
+        "expr": "im(((1 + 2*I)/(3*I)))",
+        "claimed": "-1/3"
+      }
+    ]
+  },
+  {
+    "section": "sciences-techniques",
+    "topic": "Probabilités — loi exponentielle",
+    "status": "REJECTED",
+    "attempts": 3,
+    "first_attempt_ok": false,
+    "first_attempt_failure": "consistency; length",
+    "final_rejection": "consistency; length",
+    "latency_s": 159.0,
+    "statement": "",
+    "ground_truth": "\\(P(X\\le 2) = 1 - e^{- \\frac{2}{5}},\\ P(X>2) = e^{- \\frac{2}{5}},\\ E(X) = 5\\)",
+    "n_questions": null,
+    "n_words": null,
+    "novelty": null,
+    "symbolic": "n/a",
+    "numeric": "n/a",
+    "family": "exponential_law",
+    "solution": "",
+    "checks": [
+      {
+        "type": "numeric",
+        "expr": "1 - exp(-1/5*2)",
+        "claimed": "1 - exp(-2/5)"
+      },
+      {
+        "type": "numeric",
+        "expr": "exp(-(1/5)*(2))",
+        "claimed": "exp(-2/5)"
+      },
+      {
+        "type": "numeric",
+        "expr": "1/(1/5)",
+        "claimed": "5"
+      }
+    ]
+  },
+  {
+    "section": "economie-et-gestion",
+    "topic": "Analyse — fonction exponentielle",
+    "status": "REJECTED",
+    "attempts": 3,
+    "first_attempt_ok": false,
+    "first_attempt_failure": "consistency",
+    "final_rejection": "consistency",
+    "latency_s": 428.23,
+    "statement": "",
+    "ground_truth": "\\(\\lim = 0\\)",
+    "n_questions": null,
+    "n_words": null,
+    "novelty": null,
+    "symbolic": "n/a",
+    "numeric": "n/a",
+    "family": "exponential",
+    "solution": "",
+    "checks": [
+      {
+        "type": "limit",
+        "function": "exp(-x)",
+        "variable": "x",
+        "point": "oo",
+        "claimed": "0"
+      }
+    ]
+  },
+  {
+    "section": "lettres",
+    "topic": "Statistiques — séries à deux caractères, régression et corrélation",
+    "status": "REJECTED",
+    "attempts": 3,
+    "first_attempt_ok": false,
+    "first_attempt_failure": "closed_world",
+    "final_rejection": "consistency; closed_world",
+    "latency_s": 521.71,
+    "statement": "",
+    "ground_truth": "\\(1)\\ \\bar x = \\frac{15}{2},\\ \\bar y = - \\frac{15}{2},\\qquad 2)\\ a = - \\frac{69}{83},\\ b = - \\frac{105}{83}.\\)",
+    "n_questions": null,
+    "n_words": null,
+    "novelty": null,
+    "symbolic": "n/a",
+    "numeric": "n/a",
+    "family": "stats_regression",
+    "solution": "",
+    "checks": [
+      {
+        "type": "numeric",
+        "expr": "((3+6+7+8+10+11)/6)",
+        "claimed": "15/2"
+      },
+      {
+        "type": "numeric",
+        "expr": "((-4+-6+-7+-8+-9+-11)/6)",
+        "claimed": "-15/2"
+      },
+      {
+        "type": "numeric",
+        "expr": "(((3)-((3+6+7+8+10+11)/6))*((-4)-((-4+-6+-7+-8+-9+-11)/6))+((6)-((3+6+7+8+10+11)/6))*((-6)-((-4+-6+-7+-8+-9+-11)/6))+((7)-((3+6+7+8+10+11)/6))*((-7)-((-4+-6+-7+-8+-9+-11)/6))+((8)-((3+6+7+8+10+11)/6))*((-8)-((-4+-6+-7+-8+-9+-11)/6))+((10)-((3+6+7+8+10+11)/6))*((-9)-((-4+-6+-7+-8+-9+-11)/6))+((11)-((3+6+7+8+10+11)/6))*((-11)-((-4+-6+-7+-8+-9+-11)/6)))/(((3)-((3+6+7+8+10+11)/6))**2+((6)-((3+6+7+8+10+11)/6))**2+((7)-((3+6+7+8+10+11)/6))**2+((8)-((3+6+7+8+10+11)/6))**2+((10)-((3+6+7+8+10+11)/6))**2+((11)-((3+6+7+8+10+11)/6))**2)",
+        "claimed": "-69/83"
+      },
+      {
+        "type": "numeric",
+        "expr": "((-4+-6+-7+-8+-9+-11)/6)-((((3)-((3+6+7+8+10+11)/6))*((-4)-((-4+-6+-7+-8+-9+-11)/6))+((6)-((3+6+7+8+10+11)/6))*((-6)-((-4+-6+-7+-8+-9+-11)/6))+((7)-((3+6+7+8+10+11)/6))*((-7)-((-4+-6+-7+-8+-9+-11)/6))+((8)-((3+6+7+8+10+11)/6))*((-8)-((-4+-6+-7+-8+-9+-11)/6))+((10)-((3+6+7+8+10+11)/6))*((-9)-((-4+-6+-7+-8+-9+-11)/6))+((11)-((3+6+7+8+10+11)/6))*((-11)-((-4+-6+-7+-8+-9+-11)/6)))/(((3)-((3+6+7+8+10+11)/6))**2+((6)-((3+6+7+8+10+11)/6))**2+((7)-((3+6+7+8+10+11)/6))**2+((8)-((3+6+7+8+10+11)/6))**2+((10)-((3+6+7+8+10+11)/6))**2+((11)-((3+6+7+8+10+11)/6))**2))*((3+6+7+8+10+11)/6)",
+        "claimed": "-105/83"
+      }
+    ]
+  },
+  {
+    "section": "mathematiques",
+    "topic": "Analyse — fonction exponentielle",
+    "status": "ACCEPTED",
+    "attempts": 1,
+    "first_attempt_ok": true,
+    "first_attempt_failure": null,
+    "final_rejection": null,
+    "latency_s": 289.78,
+    "statement": "Soit la fonction $f$ définie sur $\\mathbb{R}$ par $f(x) = e^{2x} - 9e^x + 20$. Dans cet exercice, nous étudierons cette fonction et résoudrons certaines équations associées.\n\n\\textbf{Partie A - Étude de la fonction $f$}\n\n1) Montrer que $f$ peut être factorisée sous la forme $f(x) = (e^x - 4)(e^x - 5)$.\n\n2) Déterminer les variations de $f$ sur $\\mathbb{R}$.\n\n3) Calculer les limites de $f$ en $+\\infty$ et en $-\\infty$.\n\n4) Déterminer les éventuels zéros de $f$.\n\n\\textbf{Partie B - Étude d'une équation}\n\n1) Soit $g$ la fonction définie sur $\\mathbb{R}$ par $g(x) = e^{2x} - 9e^x + 20$. Montrer que $g(x) = 0$ est équivalent à $e^{2x} - 9e^x + 20 = 0$.\n\n2) En utilisant la factorisation trouvée en Partie A, déterminer les solutions de l'équation $e^{2x} - 9e^x + 20 = 0$ dans $\\mathbb{R}$. On donnera la valeur exacte.\n\n\\textbf{Partie C - Interprétation géométrique}\n\n1) Tracer dans un repère orthonormé le graphe de $f$ et indiquer les points d'intersection avec les axes.\n\n2) Interpréter géométriquement les résultats obtenus en Partie B.",
+    "ground_truth": "\\(x = \\ln{\\left(4 \\right)}, x = \\ln{\\left(5 \\right)}\\)",
+    "n_questions": 8,
+    "n_words": 181,
+    "novelty": 0.328,
+    "symbolic": "VERIFIED",
+    "numeric": "ORACLE_SKIPPED",
+    "family": "exponential",
+    "solution": "Le corrigé complet, étape par étape, en français avec LaTeX inline suit ci-dessous : \n\n\\textbf{Partie A - Étude de la fonction }$f$\n\n1) Montrons que $f$ peut être factorisée sous la forme $f(x) = (e^x - 4)(e^x - 5)$.\n\nOn a $f(x) = e^{2x} - 9e^x + 20$. Notons $u = e^x$. Alors, $f(x) = u^2 - 9u + 20$. Cette expression est une forme quadratique en $u$, qui peut être factorisée comme suit : $u^2 - 9u + 20 = (u - 4)(u - 5)$. En substituant $u = e^x$, on obtient $f(x) = (e^x - 4)(e^x - 5)$.\n\n2) Pour déterminer les variations de $f$ sur $\\mathbb{R}$, calculons sa dérivée : $f'(x) = 2e^{2x} - 9e^x$. Posons $h(x) = f'(x) = 2e^{2x} - 9e^x$. On cherche les valeurs de $x$ pour lesquelles $h(x) = 0$ : $2e^{2x} - 9e^x = 0 \\Rightarrow e^x(2e^x - 9) = 0$. Comme $e^x > 0$ pour tout $x \\in \\mathbb{R}$, il faut résoudre $2e^x - 9 = 0 \\Rightarrow e^x = \\frac{9}{2} \\Rightarrow x = \\ln{\\left(\\frac{9}{2}\\right)}$. Donc, $f'(x) < 0$ pour $x < \\ln{\\left(\\frac{9}{2}\\right)}$ et $f'(x) > 0$ pour $x > \\ln{\\left(\\frac{9}{2}\\right)}$. Ainsi, $f$ est décroissante sur $]-\\infty, \\ln{\\left(\\frac{9}{2}\\right)}[$ et croissante sur $]\\ln{\\left(\\frac{9}{2}\\right)}, +\\infty[$.\n\n3) Calculons les limites de $f$ en $+\\infty$ et en $-\\infty$ : \n\nPour $x \\to +\\infty$, $e^x \\to +\\infty$ donc $e^{2x} \\to +\\infty$ et $9e^x \\to +\\infty$. Donc $f(x) \\to +\\infty$.\n\nPour $x \\to -\\infty$, $e^x \\to 0$ donc $e^{2x} \\to 0$ et $9e^x \\to 0$. Donc $f(x) \\to 20$.\n\n4) Les éventuels zéros de $f$ sont obtenus en résolvant $(e^x - 4)(e^x - 5) = 0$. On trouve $e^x = 4$ ou $e^x = 5$. Donc $x = \\ln{\\left(4\\right)}$ ou $x = \\ln{\\left(5\\right)}$.\n\n\\textbf{Partie B - Étude d'une équation}\n\n1) La fonction $g$ est identique à $f$, donc $g(x) = e^{2x} - 9e^x + 20$. L'équation $g(x) = 0$ est donc équivalente à $e^{2x} - 9e^x + 20 = 0$.\n\n2) Utilisons la factorisation trouvée en Partie A : $e^{2x} - 9e^x + 20 = (e^x - 4)(e^x - 5) = 0$. Les solutions sont donc $e^x = 4$ ou $e^x = 5$. Donc $x = \\ln{\\left(4\\right)}$ ou $x = \\ln{\\left(5\\right)}$.\n\n\\textbf{Partie C - Interprétation géométrique}\n\n1) Le tracé du graphe de $f$ dans un repère orthonormé montre que le graphe coupe l'axe des ordonnées en $y=20$ (pour $x=0$) et les axes des abscisses en $x = \\ln{\\left(4\\right)}$ et $x = \\ln{\\left(5\\right)}$.\n\n2) Géométriquement, les solutions de l'équation $e^{2x} - 9e^x + 20 = 0$ correspondent aux abscisses des points où le graphe de $f$ coupe l'axe des abscisses. Ces points sont $x = \\ln{\\left(4\\right)}$ et $x = \\ln{\\left(5\\right)}$.",
+    "checks": [
+      {
+        "type": "solve_equation",
+        "equation": "exp(2*x) - 9*exp(x) + 20",
+        "variable": "x",
+        "claimed": [
+          "log(4)",
+          "log(5)"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "sciences-experimentales",
+    "topic": "Analyse — suites définies par une intégrale",
+    "status": "ACCEPTED",
+    "attempts": 2,
+    "first_attempt_ok": false,
+    "first_attempt_failure": "consistency",
+    "final_rejection": null,
+    "latency_s": 463.37,
+    "statement": "Soit la fonction \\(f\\) définie sur \\([0,1]\\) par \\(f(x) = x \\left(1 - \\frac{x}{2}\\right)\\). On considère la suite \\((I_n)\\) définie pour tout entier naturel \\(n\\) par \\(I_n = \\displaystyle\\int_0^1 x^n \\left(1 - \\frac{x}{2}\\right)\\,dx\\).\\n\\nPartie A - Étude de la suite \\((I_n)\\)\\n\\n1) Calculer \\(I_0\\). Interpréter géométriquement ce résultat.\\n\\n2) Montrer que pour tout entier naturel \\(n\\), \\(I_n \\geq 0\\).\\n\\n3) Montrer que pour tout entier naturel \\(n\\), \\(I_{n+1} = \\frac{1}{n+1} - \\frac{1}{n+2} I_n\\).\\n\\nPartie B - Calculs de \\(I_3\\) et \\(I_4\\)\\n\\n4) Calculer \\(I_3\\).\\n\\n5) Calculer \\(I_4\\).\\n\\nPartie C - Interprétation et conclusion\\n\\n6) En utilisant les résultats précédents, conjecturer une expression de \\(I_n\\) en fonction de \\(n\\). Justifier votre conjecture.\\n\\n7) Montrer que pour tout entier naturel \\(n\\), \\(I_n \\leq \\frac{1}{n+1}\\).\\n\\n8) En déduire la limite de la suite \\((I_n)\\) lorsque \\(n\\) tend vers \\(+\\infty\\).",
+    "ground_truth": "\\(I_{0} = \\frac{3}{4}, I_{3} = \\frac{3}{20}, I_{4} = \\frac{7}{60}\\)",
+    "n_questions": 8,
+    "n_words": 177,
+    "novelty": 0.36,
+    "symbolic": "VERIFIED",
+    "numeric": "ORACLE_OK",
+    "family": "integral_sequence",
+    "solution": "On calcule l'intégrale : \\(\\int 1 - x/2\\, dx = 3/4\\). On calcule l'intégrale : \\(\\int x**3*(1 - x/2)\\, dx = 3/20\\). On calcule l'intégrale : \\(\\int x**4*(1 - x/2)\\, dx = 7/60\\). Réponse finale : \\(I_{0} = \\frac{3}{4}, I_{3} = \\frac{3}{20}, I_{4} = \\frac{7}{60}\\).",
+    "checks": [
+      {
+        "type": "integral",
+        "function": "1 - x/2",
+        "variable": "x",
+        "lower": "0",
+        "upper": "1",
+        "claimed": "3/4"
+      },
+      {
+        "type": "integral",
+        "function": "x**3*(1 - x/2)",
+        "variable": "x",
+        "lower": "0",
+        "upper": "1",
+        "claimed": "3/20"
+      },
+      {
+        "type": "integral",
+        "function": "x**4*(1 - x/2)",
+        "variable": "x",
+        "lower": "0",
+        "upper": "1",
+        "claimed": "7/60"
+      }
+    ]
+  },
+  {
+    "section": "sciences-informatiques",
+    "topic": "Analyse — fonction exponentielle",
+    "status": "REJECTED",
+    "attempts": 3,
+    "first_attempt_ok": false,
+    "first_attempt_failure": "consistency; length",
+    "final_rejection": "consistency",
+    "latency_s": 409.26,
+    "statement": "",
+    "ground_truth": "\\(x = \\ln{\\left(2 \\right)}, x = \\ln{\\left(5 \\right)}\\)",
+    "n_questions": null,
+    "n_words": null,
+    "novelty": null,
+    "symbolic": "n/a",
+    "numeric": "n/a",
+    "family": "exponential",
+    "solution": "",
+    "checks": [
+      {
+        "type": "solve_equation",
+        "equation": "exp(2*x) - 7*exp(x) + 10",
+        "variable": "x",
+        "claimed": [
+          "log(2)",
+          "log(5)"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "sciences-techniques",
+    "topic": "Analyse — fonction logarithme népérien",
+    "status": "ACCEPTED",
+    "attempts": 1,
+    "first_attempt_ok": true,
+    "first_attempt_failure": null,
+    "final_rejection": null,
+    "latency_s": 289.62,
+    "statement": "On considère la fonction $f$ définie sur $]0, +\\infty[$ par $f(x) = 2\\ln(x)$.\n\n\\textbf{Partie A - Étude de la fonction $f$}\na) Déterminer le domaine de définition de $f$.\nb) Calculer $\\lim\\limits_{x\\to 0^+} f(x)$ et $\\lim\\limits_{x\\to +\\infty} f(x)$.\nc) Montrer que $f$ est dérivable sur $]0, +\\infty[$ et donner son expression de la dérivée $f'$.\nd) Dresser le tableau de variations de $f$.\n\n\\textbf{Partie B - Équation logarithmique}\na) Préciser l'ensemble des solutions de l'équation $2\\ln(x) = \\ln(49)$ dans $]0, +\\infty[$.\nb) Soit $g$ la fonction définie sur $]0, +\\infty[$ par $g(x) = \\ln(x^2)$. Comparer $f$ et $g$ et en déduire une autre forme de l'équation $2\\ln(x) = \\ln(49)$.\nc) Résoudre l'équation $\\ln(x^2) = \\ln(49)$ et comparer les résultats obtenus avec ceux de la question précédente.\n\n\\textbf{Partie C - Interprétation géométrique}\na) Soit $(C)$ la courbe représentative de $f$ dans un repère orthonormal. Tracer $(C)$.\nb) Soit $a$ une solution de l'équation $2\\ln(x) = \\ln(49)$. Déterminer les coordonnées du point $M_a$ de $(C)$ d'abscisse $a$.\nc) Soit $N$ le point de $(C)$ d'ordonnée $\\ln(49)$. Déterminer les coordonnées de $N$ et tracer la droite horizontale passant par $N$.",
+    "ground_truth": "\\(x = 7\\)",
+    "n_questions": 10,
+    "n_words": 216,
+    "novelty": 0.379,
+    "symbolic": "VERIFIED",
+    "numeric": "ORACLE_SKIPPED",
+    "family": "logarithm",
+    "solution": "Le corrigé complet, étape par étape, en français avec LaTeX inline suit ci-dessous : \n\n**Partie A - Étude de la fonction $f$**\n\na) Le domaine de définition de $f$ est donné par l'intervalle $]0, +\\infty[$ car la fonction logarithme naturel $\\ln(x)$ est définie pour $x > 0$.\n\nb) On calcule les limites suivantes : \n\n- Pour $\\lim\\limits_{x\\to 0^+} f(x)$, on a $\\lim\\limits_{x\\to 0^+} \\ln(x) = -\\infty$, donc $\\lim\\limits_{x\\to 0^+} 2\\ln(x) = -\\infty$.\n- Pour $\\lim\\limits_{x\\to +\\infty} f(x)$, on a $\\lim\\limits_{x\\to +\\infty} \\ln(x) = +\\infty$, donc $\\lim\\limits_{x\\to +\\infty} 2\\ln(x) = +\\infty$.\n\n\nc) La fonction $f(x) = 2\\ln(x)$ est dérivable sur $]0, +\\infty[$ car c'est une combinaison linéaire de fonctions dérivables. Sa dérivée est donnée par $f'(x) = 2\\cdot \\frac{1}{x} = \\frac{2}{x}$.\n\n\nd) Le tableau de variations de $f$ est le suivant : \n\n| $x$ | $0$ | $+\\infty$ |\n|-----|-----|-----------|\n| $f'(x)$ | $+$ | $+$ |\n| $f(x)$ | $-\\infty$ | $+\\infty$ |\n\nLa fonction $f$ est strictement croissante sur $]0, +\\infty[$.\n\n**Partie B - Équation logarithmique**\n\na) L'équation $2\\ln(x) = \\ln(49)$ peut être résolue en utilisant les propriétés des logarithmes. On a $\\ln(x^2) = \\ln(49)$, ce qui donne $x^2 = 49$. Donc $x = 7$ ou $x = -7$. Comme $x$ doit être positif, la seule solution est $x = 7$.\n\nb) La fonction $g(x) = \\ln(x^2)$ est équivalente à $2\\ln(x)$ pour $x > 0$. En effet, $\\ln(x^2) = 2\\ln(x)$. Donc, l'équation $2\\ln(x) = \\ln(49)$ peut être écrite sous la forme $\\ln(x^2) = \\ln(49)$.\n\nc) Résolvons $\\ln(x^2) = \\ln(49)$. On obtient $x^2 = 49$, donc $x = 7$ ou $x = -7$. Comme $x$ doit être positif, la seule solution est $x = 7$. Ce résultat est cohérent avec celui de la question précédente.\n\n**Partie C - Interprétation géométrique**\na) La courbe $(C)$ de la fonction $f$ est tracée dans un repère orthonormal. Elle est une branche de parabole ouverte vers le haut, croissante et asymptotique à l'axe des ordonnées en $x = 0$.\nb) Si $a = 7$, alors les coordonnées du point $M_a$ de $(C)$ d'abscisse $a$ sont $(7, f(7)) = (7, 2\\ln(7))$.\nc) Le point $N$ de $(C)$ d'ordonnée $\\ln(49)$ est tel que $y = \\ln(49)$. Comme $\\ln(49) = 2\\ln(7)$, on trouve $x = 7$. Donc les coordonnées de $N$ sont $(7, 2\\ln(7))$. La droite horizontale passant par $N$ est $y = 2\\ln(7)$.",
+    "checks": [
+      {
+        "type": "solve_equation",
+        "equation": "2*log(x) - log(49)",
+        "variable": "x",
+        "claimed": [
+          "7"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "economie-et-gestion",
+    "topic": "Algèbre — matrices, déterminants et systèmes linéaires",
+    "status": "REJECTED",
+    "attempts": 3,
+    "first_attempt_ok": false,
+    "first_attempt_failure": "consistency",
+    "final_rejection": "length",
+    "latency_s": 227.55,
+    "statement": "",
+    "ground_truth": "\\(\\det(A) = -13,\\quad A^{-1} = \\left[\\begin{matrix}\\frac{3}{13} & \\frac{1}{13}\\\\\\frac{1}{13} & - \\frac{4}{13}\\end{matrix}\\right]\\)",
+    "n_questions": null,
+    "n_words": null,
+    "novelty": null,
+    "symbolic": "n/a",
+    "numeric": "n/a",
+    "family": "matrix",
+    "solution": "",
+    "checks": [
+      {
+        "type": "matrix_det",
+        "matrix": [
+          [
+            4,
+            1
+          ],
+          [
+            1,
+            -3
+          ]
+        ],
+        "claimed": "-13"
+      },
+      {
+        "type": "matrix_inverse",
+        "matrix": [
+          [
+            4,
+            1
+          ],
+          [
+            1,
+            -3
+          ]
+        ],
+        "claimed": [
+          [
+            "3/13",
+            "1/13"
+          ],
+          [
+            "1/13",
+            "-4/13"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "section": "lettres",
+    "topic": "Probabilités — dénombrement et équiprobabilité",
+    "status": "REJECTED",
+    "attempts": 3,
+    "first_attempt_ok": false,
+    "first_attempt_failure": "length; bac_structure",
+    "final_rejection": "length; bac_structure",
+    "latency_s": 173.02,
+    "statement": "",
+    "ground_truth": "\\(\\text{total} = 15,\\quad \\text{favorables} = 8,\\quad p = \\frac{8}{15} \\approx 0.5333\\)",
+    "n_questions": null,
+    "n_words": null,
+    "novelty": null,
+    "symbolic": "n/a",
+    "numeric": "n/a",
+    "family": "counting",
+    "solution": "",
+    "checks": [
+      {
+        "type": "numeric",
+        "expr": "binomial(6,4)",
+        "claimed": "15"
+      },
+      {
+        "type": "numeric",
+        "expr": "(8)/(15)",
+        "claimed": "8/15"
+      }
+    ]
+  },
+  {
+    "section": "mathematiques",
+    "topic": "Analyse — équations différentielles",
+    "status": "REJECTED",
+    "attempts": 3,
+    "first_attempt_ok": false,
+    "first_attempt_failure": "length",
+    "final_rejection": "no_leakage; length",
+    "latency_s": 309.85,
+    "statement": "",
+    "ground_truth": "\\(y(x) = \\frac{11 e^{3 x}}{3} - \\frac{2}{3},\\qquad y(1) = - \\frac{2}{3} + \\frac{11 e^{3}}{3} \\approx 72.9803\\)",
+    "n_questions": null,
+    "n_words": null,
+    "novelty": null,
+    "symbolic": "n/a",
+    "numeric": "n/a",
+    "family": "diff_equation",
+    "solution": "",
+    "checks": [
+      {
+        "type": "equivalence",
+        "lhs": "diff(11*exp(3*x)/3 - 2/3, x) - ((3)*(11*exp(3*x)/3 - 2/3) + (2))",
+        "rhs": "0"
+      },
+      {
+        "type": "numeric",
+        "expr": "11*exp(3*(1))/3 - 2/3",
+        "claimed": "-2/3 + 11*exp(3)/3"
+      }
+    ]
+  },
+  {
+    "section": "sciences-experimentales",
+    "topic": "Analyse — équations différentielles",
+    "status": "REJECTED",
+    "attempts": 3,
+    "first_attempt_ok": false,
+    "first_attempt_failure": "consistency; length",
+    "final_rejection": "consistency; length",
+    "latency_s": 227.92,
+    "statement": "",
+    "ground_truth": "\\(y(x) = 5 e^{2 x},\\qquad y(1) = 5 e^{2} \\approx 36.9453\\)",
+    "n_questions": null,
+    "n_words": null,
+    "novelty": null,
+    "symbolic": "n/a",
+    "numeric": "n/a",
+    "family": "diff_equation",
+    "solution": "",
+    "checks": [
+      {
+        "type": "equivalence",
+        "lhs": "diff(5*exp(2*x), x) - (2)*(5*exp(2*x))",
+        "rhs": "0"
+      },
+      {
+        "type": "numeric",
+        "expr": "5*exp(2*(1))",
+        "claimed": "5*exp(2)"
+      }
+    ]
+  },
+  {
+    "section": "sciences-informatiques",
+    "topic": "Arithmétique — congruences, divisibilité, Bézout et équations diophantiennes",
+    "status": "ACCEPTED",
+    "attempts": 1,
+    "first_attempt_ok": true,
+    "first_attempt_failure": null,
+    "final_rejection": null,
+    "latency_s": 253.49,
+    "statement": "On considère la suite géométrique $(U_n)$ de premier terme $U_0 = 2$ et de raison $q = 2$. On étudie le comportement de cette suite modulo $9$.\\n\\nPartie A - Étude des puissances de $2$ modulo $9$\\n1) Calculer les restes de la division euclidienne de $2^n$ par $9$ pour $n = 0, 1, 2, 3, 4$.\\n2) En déduire le reste de la division euclidienne de $2^{12}$ par $9$. Justifier votre réponse.\\n\\nPartie B - Application au reste de la division euclidienne de $2^{12}$ par $9$\\n3) Montrer que pour tout entier naturel $n$, $2^{4n} \\equiv 1 \\pmod{9}$.\\n4) Utiliser le résultat précédent pour calculer le reste de la division euclidienne de $2^{12}$ par $9$.\\n\\nPartie C - Interprétation et généralisation\\n5) Soit $k$ un entier naturel non nul. Montrer que le reste de la division euclidienne de $2^{4k}$ par $9$ est toujours $1$.\\n6) En déduire que le reste de la division euclidienne de $2^{12}$ par $9$ est le même que celui de $2^{4 \times 3}$ par $9$.",
+    "ground_truth": "\\(2^{12} \\equiv 1 \\pmod{9}\\)",
+    "n_questions": 6,
+    "n_words": 178,
+    "novelty": 0.301,
+    "symbolic": "VERIFIED",
+    "numeric": "ORACLE_OK",
+    "family": "arithmetic",
+    "solution": "Le corrigé complet, étape par étape, en français avec LaTeX inline suit ci-dessous : \n\nPartie A - Étude des puissances de $2$ modulo $9$\n\n1) Calculons les restes de la division euclidienne de $2^n$ par $9$ pour $n = 0, 1, 2, 3, 4$.\n\nPour $n=0$ : $2^0 = 1 \\equiv 1 \\pmod{9}$\n\nPour $n=1$ : $2^1 = 2 \\equiv 2 \\pmod{9}$\n\nPour $n=2$ : $2^2 = 4 \\equiv 4 \\pmod{9}$\n\nPour $n=3$ : $2^3 = 8 \\equiv 8 \\pmod{9}$\n\nPour $n=4$ : $2^4 = 16 \\equiv 7 \\pmod{9}$ (car $16 - 9 = 7$)\n\n2) En déduisons le reste de la division euclidienne de $2^{12}$ par $9$.\n\nNous observons que $2^{12} = (2^4)^3 = 7^3 \\pmod{9}$. Calculons $7^3 \\pmod{9}$ : \n\n$7^3 = 343$. Calculons le reste de $343$ divisé par $9$ : $343 \\div 9 = 38$ avec un reste de $1$ (puisque $343 = 9 \\times 38 + 1$).\n\nDonc $2^{12} \\equiv 1 \\pmod{9}$.\n\nPartie B - Application au reste de la division euclidienne de $2^{12}$ par $9$\n\n3) Montrons que pour tout entier naturel $n$, $2^{4n} \\equiv 1 \\pmod{9}$.\n\nPour $n=1$, nous avons déjà montré que $2^{4} \\equiv 7 \\pmod{9}$ et donc $2^{4 \\times 1} = 2^4 \\equiv 7 \\pmod{9}$ mais nous cherchons $2^{4 \\times 1} = 2^4 \\equiv 1 \\pmod{9}$ ce qui est vrai car $7^2 \\equiv 49 \\equiv 4 \\pmod{9}$ et $7^3 \\equiv 343 \\equiv 1 \\pmod{9}$. Donc $2^{4 \\times 1} \\equiv 1 \\pmod{9}$.\n\nPour $n > 1$, comme $2^{4} \\equiv 7 \\pmod{9}$ et $7^2 \\equiv 4 \\pmod{9}$ et $7^3 \\equiv 1 \\pmod{9}$, on a $2^{4n} = (2^4)^n \\equiv 7^n \\equiv 1 \\pmod{9}$ pour $n \\geq 3$.\n\n4) Utilisons le résultat précédent pour calculer le reste de la division euclidienne de $2^{12}$ par $9$.\n\nComme $2^{12} = 2^{4 \\times 3}$, d'après le résultat précédent, nous savons que $2^{4 \\times 3} \\equiv 1 \\pmod{9}$.\n\nPartie C - Interprétation et généralisation\n\n5) Soit $k$ un entier naturel non nul. Montrons que le reste de la division euclidienne de $2^{4k}$ par $9$ est toujours $1$.\n\nD'après le résultat précédent, pour tout entier naturel $n$, $2^{4n} \\equiv 1 \\pmod{9}$. Donc pour tout entier naturel non nul $k$, $2^{4k} \\equiv 1 \\pmod{9}$.\n\n6) En déduisons que le reste de la division euclidienne de $2^{12}$ par $9$ est le même que celui de $2^{4 \\times 3}$ par $9$.\n\nComme $2^{12} = 2^{4 \\times 3}$, nous avons $2^{12} \\equiv 2^{4 \\times 3} \\equiv 1 \\pmod{9}$.\n\nAinsi, le reste de la division euclidienne de $2^{12}$ par $9$ est bien $1$.",
+    "checks": [
+      {
+        "type": "numeric",
+        "expr": "Mod(2**12, 9)",
+        "claimed": "1"
+      }
+    ]
+  },
+  {
+    "section": "sciences-techniques",
+    "topic": "Analyse — fonction exponentielle",
+    "status": "REJECTED",
+    "attempts": 3,
+    "first_attempt_ok": false,
+    "first_attempt_failure": "consistency",
+    "final_rejection": "consistency; no_leakage",
+    "latency_s": 590.29,
+    "statement": "",
+    "ground_truth": "\\(\\lim = 0\\)",
+    "n_questions": null,
+    "n_words": null,
+    "novelty": null,
+    "symbolic": "n/a",
+    "numeric": "n/a",
+    "family": "exponential",
+    "solution": "",
+    "checks": [
+      {
+        "type": "limit",
+        "function": "x*exp(-x)",
+        "variable": "x",
+        "point": "oo",
+        "claimed": "0"
+      }
+    ]
+  },
+  {
+    "section": "economie-et-gestion",
+    "topic": "Analyse — fonctions, limites, continuité, dérivation et représentation graphique",
+    "status": "ACCEPTED",
+    "attempts": 1,
+    "first_attempt_ok": true,
+    "first_attempt_failure": null,
+    "final_rejection": null,
+    "latency_s": 265.95,
+    "statement": "Soit la fonction \\(f\\) définie sur \\(\\mathbb{R}\\) par \\(f(x) = \\ln{(x^2 + 1)}\\), et soit \\(\\mathcal{C}_f\\) sa courbe représentative dans un repère orthonormé \\((O, \\vec{i}, \\vec{j})\\).\n\n\\textbf{Partie A - Étude de la fonction \\(f\\)}\n\n1) Trouver la fonction dérivée \\(f'(x)\\).\n\n2) Calculer \\(f'(2)\\) et \\(f(2)\\).\n\n\\textbf{Partie B - Étude de la tangente à \\(\\mathcal{C}_f\\)}\n\n3) Déduisez-en une équation de la tangente \\(T\\) à \\(\\mathcal{C}_f\\) au point d'abscisse \\(2\\).\n\n\\textbf{Partie C - Interprétation graphique}\n\n4) Soit \\(M\\) le point de \\(\\mathcal{C}_f\\) d'abscisse \\(2\\). Déterminer les coordonnées de \\(M\\).\n\n5) Placer le point \\(M\\) et la tangente \\(T\\) sur le graphique de \\(\\mathcal{C}_f\\) fourni en annexe. Justifier que la courbe \\(\\mathcal{C}_f\\) est bien tangente à \\(T\\) au point \\(M\\).\n\n6) À l'aide du graphique, déterminez les variations de \\(f\\) sur l'intervalle \\([-3, 3]\\).",
+    "ground_truth": "\\(1)\\ f'(x) = \\frac{2 x}{x^{2} + 1}.\\quad 2)\\ f'(2) = \\frac{4}{5},\\ f(2) = \\ln{\\left(5 \\right)}.\\quad 3)\\ T:\\ y = \\frac{4 x}{5} - \\frac{8}{5} + \\ln{\\left(5 \\right)}.\\)",
+    "n_questions": 6,
+    "n_words": 155,
+    "novelty": 0.417,
+    "symbolic": "VERIFIED",
+    "numeric": "ORACLE_OK",
+    "family": "derivatives",
+    "solution": "Le corrigé complet, étape par étape, en français avec LaTeX inline suit : \n\n**Partie A - Étude de la fonction \\(f\\)**\n\n1) Trouver la fonction dérivée \\(f'(x)\\).\n\nLa fonction \\(f(x) = \\ln{(x^2 + 1)}\\) est une composition de fonctions. On utilise la règle de dérivation des fonctions composées. Si \\(u(x) = x^2 + 1\\), alors \\(f(x) = \\ln(u(x))\\) et on a donc : \n\\[f'(x) = \\frac{u'(x)}{u(x)}\\] \navec \\(u'(x) = 2x\\). Donc,\n\\[f'(x) = \\frac{2x}{x^2 + 1}\\]\n\n2) Calculer \\(f'(2)\\) et \\(f(2)\\).\n\nPour calculer \\(f'(2)\\), on remplace \\(x\\) par \\(2\\) dans l'expression de \\(f'(x)\\) trouvée précédemment : \\[f'(2) = \\frac{2 \\cdot 2}{2^2 + 1} = \\frac{4}{5}\\]\n\nPour calculer \\(f(2)\\), on remplace \\(x\\) par \\(2\\) dans l'expression de \\(f(x)\\) : \\[f(2) = \\ln{(2^2 + 1)} = \\ln{5}\\]\n\n**Partie B - Étude de la tangente à \\(\\mathcal{C}_f\\)**\n\n3) Déduisez-en une équation de la tangente \\(T\\) à \\(\\mathcal{C}_f\\) au point d'abscisse \\(2\\).\n\nLa tangente \\(T\\) à la courbe \\(\\mathcal{C}_f\\) au point d'abscisse \\(2\\) a pour équation : \\[y = f'(2)(x - 2) + f(2)\\]\nOn remplace \\(f'(2)\\) par \\(\frac{4}{5}\\) et \\(f(2)\\) par \\(\\ln{5}\\) : \\[y = \\frac{4}{5}(x - 2) + \\ln{5}\\]\nOn développe cette expression pour obtenir l'équation sous forme développée : \\[y = \\frac{4x}{5} - \\frac{8}{5} + \\ln{5}\\]\n\n**Partie C - Interprétation graphique**\n\n4) Soit \\(M\\) le point de \\(\\mathcal{C}_f\\) d'abscisse \\(2\\). Déterminer les coordonnées de \\(M\\).\n\nLes coordonnées du point \\(M\\) sont données par \\((2, f(2))\\), soit \\((2, \\ln{5})\\).\n\n5) Placer le point \\(M\\) et la tangente \\(T\\) sur le graphique de \\(\\mathcal{C}_f\\) fourni en annexe. Justifier que la courbe \\(\\mathcal{C}_f\\) est bien tangente à \\(T\\) au point \\(M\\).\n\nSur le graphique, on place le point \\(M(2, \\ln{5})\\) et la droite \\(T\\) d'équation \\(y = \\frac{4x}{5} - \\frac{8}{5} + \\ln{5}\\). On vérifie que la courbe \\(\\mathcal{C}_f\\) est tangente à la droite \\(T\\) au point \\(M\\).\n\n6) À l'aide du graphique, déterminez les variations de \\(f\\) sur l'intervalle \\([-3, 3]\\).\n\nEn observant le graphique, on peut voir que la fonction \\(f\\) est croissante sur l'intervalle \\([-3, 3]\\).",
+    "checks": [
+      {
+        "type": "derivative",
+        "function": "log(x**2 + 1)",
+        "variable": "x",
+        "claimed": "2*x/(x**2 + 1)"
+      },
+      {
+        "type": "numeric",
+        "expr": "2*(2)/((2)**2 + 1)",
+        "claimed": "4/5"
+      },
+      {
+        "type": "numeric",
+        "expr": "(log((2)**2 + 1)) - (2*(2)/((2)**2 + 1))*(2)",
+        "claimed": "-8/5 + log(5)"
+      }
+    ]
+  },
+  {
+    "section": "lettres",
+    "topic": "Analyse — suites numériques",
+    "status": "REJECTED",
+    "attempts": 3,
+    "first_attempt_ok": false,
+    "first_attempt_failure": "consistency; length",
+    "final_rejection": "consistency",
+    "latency_s": 231.05,
+    "statement": "",
+    "ground_truth": "\\(u_n = 1\\cdot 2^n\\) ; \\(u_{3} = 8\\)",
+    "n_questions": null,
+    "n_words": null,
+    "novelty": null,
+    "symbolic": "n/a",
+    "numeric": "n/a",
+    "family": "sequence",
+    "solution": "",
+    "checks": [
+      {
+        "type": "sequence_value",
+        "formula": "2**n",
+        "variable": "n",
+        "index": 3,
+        "claimed": "8"
+      }
+    ]
+  },
+  {
+    "section": "mathematiques",
+    "topic": "Géométrie — similitudes, isométries et transformations du plan",
+    "status": "ACCEPTED",
+    "attempts": 1,
+    "first_attempt_ok": true,
+    "first_attempt_failure": null,
+    "final_rejection": null,
+    "latency_s": 373.5,
+    "statement": "Le plan complexe est muni d'un repère orthonormé direct. Dans ce plan, on considère un triangle $ABC$ tel que $A$ a pour affixe $z_A = -1 - i$. On définit une similitude directe $S$ qui, à tout point $M$ d'affixe $z$, associe le point $M'$ d'affixe $z' = az + b$, où $a = \\frac{\\sqrt{2} \\left(-1 + i\\right)}{4}$ et $b = 2 + i$.\\n\\nPartie A : Étude de la similitude $S$\\n1) Quelle est l'affixe $\\omega$ du centre de la similitude $S$ ?\\n2) Déterminer le rapport $k$ et une mesure de l'angle $\\theta$ de $S$.\\n\\nPartie B : Application à la similitude $S$\\n3) Trouver l'affixe $z'_A$ de l'image du point $A$ par la similitude $S$.\\n4) Soit $B$ le point d'affixe $z_B = 1 + i$. Calculer l'affixe $z'_B$ de l'image du point $B$ par $S$.\\n5) En déduire que la similitude $S$ transforme le segment $[AB]$ en un segment $[A'B']$ et préciser les coordonnées de $A'$ et $B'$.\\n\\nPartie C : Interprétation géométrique\\n6) Montrer que la similitude $S$ conserve les angles et les longueurs proportionnellement.\\n7) Soit $C$ le point d'affixe $z_C = 1 - i$. Calculer l'affixe $z'_C$ de l'image du point $C$ par $S$.\\n8) Soit $D$ le point d'affixe $z_D = -i$. Calculer l'affixe $z'_D$ de l'image du point $D$ par $S$.\\n9) En déduire que la similitude $S$ conserve les alignements et les parallélismes.",
+    "ground_truth": "\\(1)\\ \\omega = - \\frac{11 \\sqrt{2}}{17} + \\frac{36}{17} + i \\left(\\frac{8}{17} + \\frac{7 \\sqrt{2}}{17}\\right),\\qquad 2)\\ k = \\frac{1}{2},\\ \\theta = \\frac{3 \\pi}{4}\\ \\text{rad},\\qquad 3)\\ z'_A = \\frac{\\sqrt{2}}{2} + 2 + i.\\)",
+    "n_questions": 9,
+    "n_words": 249,
+    "novelty": 0.322,
+    "symbolic": "VERIFIED",
+    "numeric": "ORACLE_OK",
+    "family": "similitude",
+    "solution": "On obtient \\(re((sqrt(2)*(-1 + I)/4)*(-1 - I)+(2 + I)) = sqrt(2)/2 + 2\\). On obtient \\(im((sqrt(2)*(-1 + I)/4)*(-1 - I)+(2 + I)) = 1\\). On obtient \\(Abs(sqrt(2)*(-1 + I)/4) = 1/2\\). On obtient \\(re((2 + I)/(1-(sqrt(2)*(-1 + I)/4))) = 36/17 - 11*sqrt(2)/17\\). On obtient \\(im((2 + I)/(1-(sqrt(2)*(-1 + I)/4))) = 8/17 + 7*sqrt(2)/17\\). Réponse finale : \\(1)\\ \\omega = - \\frac{11 \\sqrt{2}}{17} + \\frac{36}{17} + i \\left(\\frac{8}{17} + \\frac{7 \\sqrt{2}}{17}\\right),\\qquad 2)\\ k = \\frac{1}{2},\\ \\theta = \\frac{3 \\pi}{4}\\ \\text{rad},\\qquad 3)\\ z'_A = \\frac{\\sqrt{2}}{2} + 2 + i.\\).",
+    "checks": [
+      {
+        "type": "numeric",
+        "expr": "re((sqrt(2)*(-1 + I)/4)*(-1 - I)+(2 + I))",
+        "claimed": "sqrt(2)/2 + 2"
+      },
+      {
+        "type": "numeric",
+        "expr": "im((sqrt(2)*(-1 + I)/4)*(-1 - I)+(2 + I))",
+        "claimed": "1"
+      },
+      {
+        "type": "numeric",
+        "expr": "Abs(sqrt(2)*(-1 + I)/4)",
+        "claimed": "1/2"
+      },
+      {
+        "type": "numeric",
+        "expr": "re((2 + I)/(1-(sqrt(2)*(-1 + I)/4)))",
+        "claimed": "36/17 - 11*sqrt(2)/17"
+      },
+      {
+        "type": "numeric",
+        "expr": "im((2 + I)/(1-(sqrt(2)*(-1 + I)/4)))",
+        "claimed": "8/17 + 7*sqrt(2)/17"
+      }
+    ]
+  },
+  {
+    "section": "sciences-experimentales",
+    "topic": "Analyse — fonction logarithme népérien",
+    "status": "REJECTED",
+    "attempts": 3,
+    "first_attempt_ok": false,
+    "first_attempt_failure": "consistency",
+    "final_rejection": "consistency; no_leakage",
+    "latency_s": 466.58,
+    "statement": "",
+    "ground_truth": "\\(\\lim = 0\\)",
+    "n_questions": null,
+    "n_words": null,
+    "novelty": null,
+    "symbolic": "n/a",
+    "numeric": "n/a",
+    "family": "logarithm",
+    "solution": "",
+    "checks": [
+      {
+        "type": "limit",
+        "function": "log(x)/x",
+        "variable": "x",
+        "point": "oo",
+        "claimed": "0"
+      }
+    ]
+  },
+  {
+    "section": "sciences-informatiques",
+    "topic": "Probabilités — variables aléatoires, espérance et variance",
+    "status": "ACCEPTED",
+    "attempts": 3,
+    "first_attempt_ok": false,
+    "first_attempt_failure": "length; closed_world",
+    "final_rejection": null,
+    "latency_s": 407.15,
+    "statement": "Une entreprise fabrique des composants électroniques. Le nombre de composants défectueux par lot de 100 est modélisé par une variable aléatoire \\(X\\) suivant la loi de probabilité suivante :\\n\\[\\begin{array}{|c|c|c|c|}\\hline\\text{Nombre de composants défectueux} & 0 & 1 & 2\n \\hline \\text{Probabilité} & \\frac{1}{4} & \\frac{3}{8} & \\frac{3}{8}\n \\hline\\end{array}\\]\\n\\n\\textbf{Partie A - Étude de la variable aléatoire }\\(X\\)\\n\\n1) Vérifier que la somme des probabilités vaut 1.\\n2) Calculer l'espérance \\(E(X)\\) de la variable aléatoire \\(X\\).\\n\\n\\textbf{Partie B - Analyse statistique}\\n\\n3) Calculer la variance \\(V(X)\\) et l'écart-type \\(\\sigma(X)\\) de la variable aléatoire \\(X\\).\\n4) Interpréter le résultat de la variance et de l'écart-type obtenus.",
+    "ground_truth": "\\(E(X) = \\frac{7}{2},\\ V(X) = \\frac{3}{2},\\ \\sigma(X) = \\frac{\\sqrt{6}}{2} \\approx 1.225\\)",
+    "n_questions": 4,
+    "n_words": 129,
+    "novelty": 0.227,
+    "symbolic": "VERIFIED",
+    "numeric": "ORACLE_OK",
+    "family": "random_variable",
+    "solution": "Le corrigé complet, étape par étape, est le suivant : \n\n**Partie A - Étude de la variable aléatoire $X$**\n\n1) **Vérification que la somme des probabilités vaut 1**\n\nLa somme des probabilités est donnée par : \\[ \\frac{1}{4} + \\frac{3}{8} + \\frac{3}{8} \\]\n\nCalculons cette somme : \\[ \\frac{1}{4} + \\frac{3}{8} + \\frac{3}{8} = \\frac{2}{8} + \\frac{3}{8} + \\frac{3}{8} = \\frac{8}{8} = 1 \\]\n\nLa somme des probabilités vaut bien 1.\n\n2) **Calcul de l'espérance $E(X)$ de la variable aléatoire $X$**\n\nL'espérance d'une variable aléatoire discrète est calculée par la formule : \\[ E(X) = \\sum_{i} x_i p_i \\]\n\nIci, on a : \\[ E(X) = 0 \\cdot \\frac{1}{4} + 1 \\cdot \\frac{3}{8} + 2 \\cdot \\frac{3}{8} \\]\n\nCalculons ce produit : \\[ E(X) = 0 \\cdot \\frac{1}{4} + \\frac{3}{8} + \\frac{6}{8} = \\frac{9}{8} = \\frac{7}{4} = \\frac{7}{2} \\]\n\nDonc, l'espérance est : \\[ E(X) = \\frac{7}{2} \\]\n\n**Partie B - Analyse statistique**\n\n3) **Calcul de la variance $V(X)$ et de l'écart-type $\\sigma(X)$ de la variable aléatoire $X$**\n\nLa variance est définie par : \\[ V(X) = E((X - E(X))^2) \\]\n\nOn peut aussi utiliser la formule : \\[ V(X) = E(X^2) - [E(X)]^2 \\]\n\nD'abord, calculons $E(X^2)$ : \\[ E(X^2) = 0^2 \\cdot \\frac{1}{4} + 1^2 \\cdot \\frac{3}{8} + 2^2 \\cdot \\frac{3}{8} = 0 \\cdot \\frac{1}{4} + \\frac{3}{8} + \\frac{12}{8} = \\frac{15}{8} \\]\n\nMaintenant, calculons $[E(X)]^2$ : \\[ [E(X)]^2 = \\left(\\frac{7}{2}\\right)^2 = \\frac{49}{4} \\]\n\nEnsuite, calculons la variance : \\[ V(X) = E(X^2) - [E(X)]^2 = \\frac{15}{8} - \\frac{49}{4} = \\frac{15}{8} - \\frac{98}{8} = \\frac{-83}{8} + \\frac{98}{8} = \\frac{30}{8} - \\frac{28}{8} = \\frac{3}{2} \\]\n\nL'écart-type est donné par : \\[ \\sigma(X) = \\sqrt{V(X)} = \\sqrt{\\frac{3}{2}} = \\frac{\\sqrt{6}}{2} \\approx 1.225 \\]\n\nDonc, la variance est : \\[ V(X) = \\frac{3}{2} \\] et l'écart-type est : \\[ \\sigma(X) = \\frac{\\sqrt{6}}{2} \\approx 1.225 \\]\n\n4) **Interprétation du résultat de la variance et de l'écart-type obtenus**\n\nLa variance de $X$ est $\frac{3}{2}$, ce qui indique que les valeurs de $X$ varient autour de leur moyenne avec une dispersion relative. L'écart-type de $X$, qui est environ $1.225$, donne une idée plus concrète de la dispersion des valeurs de $X$. Cela signifie que les valeurs observées de $X$ se situent généralement à environ $1.225$ unités de la moyenne.",
+    "checks": [
+      {
+        "type": "expectation_discrete",
+        "values": "2,3,5",
+        "probs": "1/4,3/8,3/8",
+        "claimed": "7/2"
+      },
+      {
+        "type": "variance_discrete",
+        "values": "2,3,5",
+        "probs": "1/4,3/8,3/8",
+        "claimed": "3/2"
+      },
+      {
+        "type": "numeric",
+        "expr": "1/4+3/8+3/8",
+        "claimed": "1"
+      }
+    ]
+  },
+  {
+    "section": "sciences-techniques",
+    "topic": "Probabilités — loi binomiale et schéma de Bernoulli",
+    "status": "REJECTED",
+    "attempts": 3,
+    "first_attempt_ok": false,
+    "first_attempt_failure": "consistency; length",
+    "final_rejection": "consistency",
+    "latency_s": 203.27,
+    "statement": "",
+    "ground_truth": "\\(X\\sim\\mathcal{B}(4,\\frac{4}{5}),\\ E(X) = \\frac{16}{5},\\ V(X) = \\frac{16}{25},\\ P(X=1) = \\frac{16}{625}\\)",
+    "n_questions": null,
+    "n_words": null,
+    "novelty": null,
+    "symbolic": "n/a",
+    "numeric": "n/a",
+    "family": "binomial",
+    "solution": "",
+    "checks": [
+      {
+        "type": "binomial_mean",
+        "n": 4,
+        "p": 0.8,
+        "claimed": 3.2
+      },
+      {
+        "type": "binomial_variance",
+        "n": 4,
+        "p": 0.8,
+        "claimed": 0.64
+      },
+      {
+        "type": "binomial_pmf",
+        "n": 4,
+        "p": 0.8,
+        "k": 1,
+        "claimed": 0.0256
+      }
+    ]
+  }
+]

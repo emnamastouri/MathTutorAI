@@ -1,0 +1,11 @@
+{
+  "bank_items": 238,
+  "requests": 500,
+  "served_from_bank": 499,
+  "p50_s": 0.0001,
+  "p95_s": 0.0001,
+  "max_s": 1.5144,
+  "under_2s": 500,
+  "service_startup_s": 17.3,
+  "note": "CPU, offline provider; requests whose student had seen all 3 items of a couple fall back to live generation and are counted as not served from the bank"
+}

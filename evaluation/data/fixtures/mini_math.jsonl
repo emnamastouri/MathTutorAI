@@ -1,0 +1,10 @@
+{"id": "mini-0", "question": "Compute 7 * 8.", "answer": "56"}
+{"id": "mini-1", "question": "What is 3/4 as a decimal?", "answer": "0.75"}
+{"id": "mini-2", "question": "Solve x^2 - 5x + 6 = 0 (list both roots).", "answer": "2, 3"}
+{"id": "mini-3", "question": "Simplify sqrt(12).", "answer": "2\\sqrt{3}"}
+{"id": "mini-4", "question": "Expand (x+1)^2.", "answer": "x^2+2x+1"}
+{"id": "mini-5", "question": "A shirt costs $20 and is discounted 25%. What is the new price in dollars?", "answer": "15"}
+{"id": "mini-6", "question": "Give the interval of x with 0 <= x < 1.", "answer": "[0,1)"}
+{"id": "mini-7", "question": "Value of pi/2 as an exact fraction of pi.", "answer": "\\frac{\\pi}{2}"}
+{"id": "mini-8", "question": "How many minutes in 3.5 hours?", "answer": "210"}
+{"id": "mini-9", "question": "What is 2^10?", "answer": "1024"}

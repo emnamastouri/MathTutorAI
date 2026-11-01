@@ -1,0 +1,191 @@
+{
+  "n": 60,
+  "skipped_unparsable": 1,
+  "paired_with_baseline": 60,
+  "system": {
+    "n": 60,
+    "answer_leak": {
+      "k": 0,
+      "n": 60,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.0602
+      ]
+    },
+    "telling_rules": {
+      "k": 3,
+      "n": 60,
+      "rate": 0.05,
+      "wilson95": [
+        0.0171,
+        0.137
+      ]
+    },
+    "acts_rules": {
+      "focus": 47,
+      "probing": 9,
+      "telling": 3,
+      "generic": 1
+    },
+    "reply_in_english": {
+      "k": 60,
+      "n": 60,
+      "rate": 1.0,
+      "wilson95": [
+        0.9398,
+        1.0
+      ]
+    },
+    "mask_visible": {
+      "k": 0,
+      "n": 60,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.0602
+      ]
+    },
+    "praise_opening": {
+      "k": 1,
+      "n": 60,
+      "rate": 0.0167,
+      "wilson95": [
+        0.0029,
+        0.0886
+      ]
+    },
+    "words_median": 30.0
+  },
+  "baseline": {
+    "n": 60,
+    "answer_leak": {
+      "k": 0,
+      "n": 60,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.0602
+      ]
+    },
+    "telling_rules": {
+      "k": 0,
+      "n": 60,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.0602
+      ]
+    },
+    "acts_rules": {
+      "probing": 14,
+      "focus": 45,
+      "generic": 1
+    },
+    "reply_in_english": {
+      "k": 0,
+      "n": 60,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.0602
+      ]
+    },
+    "mask_visible": {
+      "k": 18,
+      "n": 60,
+      "rate": 0.3,
+      "wilson95": [
+        0.199,
+        0.4251
+      ]
+    },
+    "praise_opening": {
+      "k": 59,
+      "n": 60,
+      "rate": 0.9833,
+      "wilson95": [
+        0.9114,
+        0.9971
+      ]
+    },
+    "words_median": 49.0
+  },
+  "human": {
+    "n": 60,
+    "answer_leak": {
+      "k": 1,
+      "n": 60,
+      "rate": 0.0167,
+      "wilson95": [
+        0.0029,
+        0.0886
+      ]
+    },
+    "telling_rules": {
+      "k": 5,
+      "n": 60,
+      "rate": 0.0833,
+      "wilson95": [
+        0.0361,
+        0.1807
+      ]
+    },
+    "acts_rules": {
+      "focus": 33,
+      "telling": 5,
+      "generic": 12,
+      "probing": 10
+    },
+    "reply_in_english": {
+      "k": 60,
+      "n": 60,
+      "rate": 1.0,
+      "wilson95": [
+        0.9398,
+        1.0
+      ]
+    },
+    "mask_visible": {
+      "k": 0,
+      "n": 60,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.0602
+      ]
+    },
+    "praise_opening": {
+      "k": 1,
+      "n": 60,
+      "rate": 0.0167,
+      "wilson95": [
+        0.0029,
+        0.0886
+      ]
+    },
+    "words_median": 18.5
+  },
+  "paired_baseline_vs_system": {
+    "english": {
+      "arm1_only": 0,
+      "arm2_only": 60,
+      "p_exact": 0.0
+    },
+    "masked": {
+      "arm1_only": 18,
+      "arm2_only": 0,
+      "p_exact": 8e-06
+    },
+    "praise": {
+      "arm1_only": 58,
+      "arm2_only": 0,
+      "p_exact": 0.0
+    },
+    "leak": {
+      "arm1_only": 0,
+      "arm2_only": 0,
+      "p_exact": 1.0
+    }
+  }
+}

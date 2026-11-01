@@ -1,0 +1,96 @@
+section,topic,n,official
+economie-et-gestion,"Algèbre — matrices, déterminants et systèmes linéaires",21,True
+economie-et-gestion,Analyse — fonction exponentielle,9,True
+economie-et-gestion,Analyse — fonction logarithme népérien,11,True
+economie-et-gestion,Analyse — fonctions réciproques et bijection,2,True
+economie-et-gestion,"Analyse — fonctions, limites, continuité, dérivation et représentation graphique",1,True
+economie-et-gestion,"Analyse — intégrales, primitives, aires et volumes",1,True
+economie-et-gestion,Analyse — suites définies par une intégrale,1,False
+economie-et-gestion,Analyse — suites numériques,16,True
+economie-et-gestion,Graphes — théorie des graphes et graphes probabilistes,20,True
+economie-et-gestion,Géométrie — nombres complexes,4,True
+economie-et-gestion,"Probabilités — conditionnement, probabilités totales et Bayes",5,True
+economie-et-gestion,Probabilités — dénombrement et équiprobabilité,3,True
+economie-et-gestion,Probabilités — loi binomiale et schéma de Bernoulli,1,True
+economie-et-gestion,"Probabilités — variables aléatoires, espérance et variance",3,True
+economie-et-gestion,"Statistiques — séries à deux caractères, régression et corrélation",16,True
+lettres,Analyse — fonction exponentielle,1,True
+lettres,Analyse — fonction logarithme népérien,2,True
+lettres,"Analyse — fonctions, limites, continuité, dérivation et représentation graphique",1,True
+lettres,Analyse — suites numériques,3,True
+lettres,Probabilités — dénombrement et équiprobabilité,4,True
+lettres,"Statistiques — séries à deux caractères, régression et corrélation",1,True
+mathematiques,Analyse — fonction exponentielle,2,True
+mathematiques,Analyse — fonction logarithme népérien,7,True
+mathematiques,Analyse — fonctions réciproques et bijection,2,True
+mathematiques,"Analyse — intégrales, primitives, aires et volumes",1,True
+mathematiques,Analyse — suites définies par une intégrale,12,True
+mathematiques,Analyse — suites numériques,6,True
+mathematiques,Analyse — équations différentielles,1,True
+mathematiques,"Arithmétique — congruences, divisibilité, Bézout et équations diophantiennes",20,True
+mathematiques,Géométrie — coniques,7,True
+mathematiques,Géométrie — géométrie dans l’espace,6,True
+mathematiques,Géométrie — nombres complexes,18,True
+mathematiques,"Géométrie — similitudes, isométries et transformations du plan",24,True
+mathematiques,"Probabilités — conditionnement, probabilités totales et Bayes",2,True
+mathematiques,Probabilités — loi binomiale et schéma de Bernoulli,1,True
+mathematiques,Probabilités — loi exponentielle,2,True
+mathematiques,"Probabilités — variables aléatoires, espérance et variance",1,True
+mathematiques,"Statistiques — séries à deux caractères, régression et corrélation",1,True
+mathematiques,Statistiques — séries à un caractère,1,True
+sciences-experimentales,Analyse — fonction exponentielle,4,True
+sciences-experimentales,Analyse — fonction logarithme népérien,15,True
+sciences-experimentales,Analyse — fonctions réciproques et bijection,10,True
+sciences-experimentales,Analyse — suites définies par une intégrale,4,True
+sciences-experimentales,Analyse — suites numériques,9,True
+sciences-experimentales,Analyse — équations différentielles,3,True
+sciences-experimentales,"Arithmétique — congruences, divisibilité, Bézout et équations diophantiennes",1,False
+sciences-experimentales,Géométrie — géométrie dans l’espace,24,True
+sciences-experimentales,Géométrie — nombres complexes,26,True
+sciences-experimentales,"Géométrie — similitudes, isométries et transformations du plan",1,False
+sciences-experimentales,"Probabilités — conditionnement, probabilités totales et Bayes",4,True
+sciences-experimentales,Probabilités — dénombrement et équiprobabilité,2,True
+sciences-experimentales,Probabilités — loi binomiale et schéma de Bernoulli,2,True
+sciences-experimentales,Probabilités — loi exponentielle,2,True
+sciences-experimentales,"Probabilités — variables aléatoires, espérance et variance",3,True
+sciences-experimentales,"Statistiques — séries à deux caractères, régression et corrélation",9,True
+sciences-experimentales,Statistiques — séries à un caractère,1,False
+sciences-informatiques,"Algèbre — matrices, déterminants et systèmes linéaires",13,True
+sciences-informatiques,Analyse — fonction exponentielle,3,True
+sciences-informatiques,Analyse — fonction logarithme népérien,9,True
+sciences-informatiques,Analyse — fonctions réciproques et bijection,5,True
+sciences-informatiques,"Analyse — intégrales, primitives, aires et volumes",1,True
+sciences-informatiques,Analyse — suites définies par une intégrale,2,False
+sciences-informatiques,Analyse — suites numériques,16,True
+sciences-informatiques,"Arithmétique — congruences, divisibilité, Bézout et équations diophantiennes",23,True
+sciences-informatiques,Géométrie — géométrie dans l’espace,1,True
+sciences-informatiques,Géométrie — nombres complexes,19,True
+sciences-informatiques,"Géométrie — similitudes, isométries et transformations du plan",1,False
+sciences-informatiques,"Probabilités — conditionnement, probabilités totales et Bayes",3,True
+sciences-informatiques,Probabilités — dénombrement et équiprobabilité,3,True
+sciences-informatiques,"Probabilités — variables aléatoires, espérance et variance",1,True
+sciences-informatiques,"Statistiques — séries à deux caractères, régression et corrélation",5,True
+sciences-techniques,Analyse — fonction exponentielle,6,True
+sciences-techniques,Analyse — fonction logarithme népérien,9,True
+sciences-techniques,Analyse — fonctions réciproques et bijection,4,True
+sciences-techniques,"Analyse — fonctions, limites, continuité, dérivation et représentation graphique",1,True
+sciences-techniques,"Analyse — intégrales, primitives, aires et volumes",1,True
+sciences-techniques,Analyse — suites définies par une intégrale,1,False
+sciences-techniques,Analyse — suites numériques,14,True
+sciences-techniques,"Arithmétique — congruences, divisibilité, Bézout et équations diophantiennes",1,False
+sciences-techniques,Géométrie — géométrie dans l’espace,23,True
+sciences-techniques,Géométrie — nombres complexes,26,True
+sciences-techniques,"Géométrie — similitudes, isométries et transformations du plan",2,False
+sciences-techniques,"Probabilités — conditionnement, probabilités totales et Bayes",5,True
+sciences-techniques,Probabilités — dénombrement et équiprobabilité,2,True
+sciences-techniques,Probabilités — loi binomiale et schéma de Bernoulli,1,True
+sciences-techniques,Probabilités — loi exponentielle,3,True
+sciences-techniques,"Probabilités — variables aléatoires, espérance et variance",1,True
+sciences-techniques,"Statistiques — séries à deux caractères, régression et corrélation",3,True
+sport,Analyse — fonction exponentielle,3,False
+sport,Analyse — fonction logarithme népérien,7,False
+sport,Analyse — fonctions réciproques et bijection,7,False
+sport,"Analyse — fonctions, limites, continuité, dérivation et représentation graphique",1,False
+sport,"Analyse — intégrales, primitives, aires et volumes",3,False
+sport,Analyse — suites numériques,14,False
+sport,"Probabilités — variables aléatoires, espérance et variance",17,False

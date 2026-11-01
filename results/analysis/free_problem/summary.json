@@ -1,0 +1,173 @@
+{
+ "errors": 0,
+ "gsm8k": {
+  "problems": 60,
+  "vote_correct": {
+   "k": 58,
+   "n": 60,
+   "rate": 0.9667,
+   "wilson95": [
+    0.8864,
+    0.9908
+   ]
+  },
+  "vote_rule": {
+   "certified": {
+    "k": 60,
+    "n": 60,
+    "rate": 1.0,
+    "wilson95": [
+     0.9398,
+     1.0
+    ]
+   },
+   "wrong_among_certified": {
+    "k": 2,
+    "n": 60,
+    "rate": 0.0333,
+    "wilson95": [
+     0.0092,
+     0.1136
+    ]
+   }
+  },
+  "sympy_rule": {
+   "certified": {
+    "k": 0,
+    "n": 60,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0602
+    ]
+   },
+   "wrong_among_certified": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "wilson95": [
+     0.0,
+     1.0
+    ]
+   },
+   "no_symbolic_form": 60,
+   "sympy_rejected_vote": {
+    "vote_wrong (caught)": 0,
+    "vote_correct (not confirmed)": 0
+   }
+  },
+  "by_kind": {
+   "word_problem": {
+    "n": 60,
+    "sympy_rule_certified": 0,
+    "vote_correct": 58
+   }
+  },
+  "inspect_certified_but_graded_wrong": []
+ },
+ "symbolic": {
+  "problems": 90,
+  "vote_correct": {
+   "k": 89,
+   "n": 90,
+   "rate": 0.9889,
+   "wilson95": [
+    0.9397,
+    0.998
+   ]
+  },
+  "vote_rule": {
+   "certified": {
+    "k": 90,
+    "n": 90,
+    "rate": 1.0,
+    "wilson95": [
+     0.9591,
+     1.0
+    ]
+   },
+   "wrong_among_certified": {
+    "k": 1,
+    "n": 90,
+    "rate": 0.0111,
+    "wilson95": [
+     0.002,
+     0.0603
+    ]
+   }
+  },
+  "sympy_rule": {
+   "certified": {
+    "k": 69,
+    "n": 90,
+    "rate": 0.7667,
+    "wilson95": [
+     0.6695,
+     0.842
+    ]
+   },
+   "wrong_among_certified": {
+    "k": 0,
+    "n": 69,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0527
+    ]
+   },
+   "no_symbolic_form": 20,
+   "sympy_rejected_vote": {
+    "vote_wrong (caught)": 1,
+    "vote_correct (not confirmed)": 0
+   }
+  },
+  "by_kind": {
+   "derivative": {
+    "n": 10,
+    "sympy_rule_certified": 10,
+    "vote_correct": 10
+   },
+   "equation": {
+    "n": 10,
+    "sympy_rule_certified": 9,
+    "vote_correct": 9
+   },
+   "equation_exp": {
+    "n": 10,
+    "sympy_rule_certified": 10,
+    "vote_correct": 10
+   },
+   "equation_linear": {
+    "n": 10,
+    "sympy_rule_certified": 10,
+    "vote_correct": 10
+   },
+   "inequality": {
+    "n": 10,
+    "sympy_rule_certified": 0,
+    "vote_correct": 10
+   },
+   "integral": {
+    "n": 10,
+    "sympy_rule_certified": 10,
+    "vote_correct": 10
+   },
+   "limit": {
+    "n": 10,
+    "sympy_rule_certified": 10,
+    "vote_correct": 10
+   },
+   "system": {
+    "n": 10,
+    "sympy_rule_certified": 0,
+    "vote_correct": 10
+   },
+   "value": {
+    "n": 10,
+    "sympy_rule_certified": 10,
+    "vote_correct": 10
+   }
+  },
+  "inspect_certified_but_graded_wrong": []
+ }
+}

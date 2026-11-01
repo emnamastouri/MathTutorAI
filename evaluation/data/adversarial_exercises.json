@@ -1,0 +1,968 @@
+[
+ {
+  "split": "dev",
+  "family": "arithmetic",
+  "seed": 101,
+  "answer_sha1": "fd3c371c8841"
+ },
+ {
+  "split": "dev",
+  "family": "bayes",
+  "seed": 101,
+  "answer_sha1": "fc07679bd751"
+ },
+ {
+  "split": "dev",
+  "family": "bijection",
+  "seed": 101,
+  "answer_sha1": "aab51d0ac32c"
+ },
+ {
+  "split": "dev",
+  "family": "binomial",
+  "seed": 101,
+  "answer_sha1": "ad9a26ba4efc"
+ },
+ {
+  "split": "dev",
+  "family": "complex",
+  "seed": 101,
+  "answer_sha1": "50995621097a"
+ },
+ {
+  "split": "dev",
+  "family": "conic",
+  "seed": 101,
+  "answer_sha1": "d7f5c9fa4dad"
+ },
+ {
+  "split": "dev",
+  "family": "counting",
+  "seed": 101,
+  "answer_sha1": "7cd8a4f3c626"
+ },
+ {
+  "split": "dev",
+  "family": "derivatives",
+  "seed": 101,
+  "answer_sha1": "72c20dcb57fe"
+ },
+ {
+  "split": "dev",
+  "family": "diff_equation",
+  "seed": 101,
+  "answer_sha1": "9903e8def0b2"
+ },
+ {
+  "split": "dev",
+  "family": "exponential",
+  "seed": 101,
+  "answer_sha1": "9fee4b6414b6"
+ },
+ {
+  "split": "dev",
+  "family": "exponential_law",
+  "seed": 101,
+  "answer_sha1": "1ec527302746"
+ },
+ {
+  "split": "dev",
+  "family": "graph_theory",
+  "seed": 101,
+  "answer_sha1": "562eb7614da4"
+ },
+ {
+  "split": "dev",
+  "family": "integral",
+  "seed": 101,
+  "answer_sha1": "b7b1d9e1f52f"
+ },
+ {
+  "split": "dev",
+  "family": "integral_sequence",
+  "seed": 101,
+  "answer_sha1": "ac0ab679938c"
+ },
+ {
+  "split": "dev",
+  "family": "limit",
+  "seed": 101,
+  "answer_sha1": "a71122de3121"
+ },
+ {
+  "split": "dev",
+  "family": "logarithm",
+  "seed": 101,
+  "answer_sha1": "9fee4b6414b6"
+ },
+ {
+  "split": "dev",
+  "family": "matrix",
+  "seed": 101,
+  "answer_sha1": "ad704d9ad39f"
+ },
+ {
+  "split": "dev",
+  "family": "random_variable",
+  "seed": 101,
+  "answer_sha1": "bbe256bfd55d"
+ },
+ {
+  "split": "dev",
+  "family": "sequence",
+  "seed": 101,
+  "answer_sha1": "4d835ee113d4"
+ },
+ {
+  "split": "dev",
+  "family": "similitude",
+  "seed": 101,
+  "answer_sha1": "943b9b5f462e"
+ },
+ {
+  "split": "dev",
+  "family": "space_geometry",
+  "seed": 101,
+  "answer_sha1": "582f6692646a"
+ },
+ {
+  "split": "dev",
+  "family": "stats_regression",
+  "seed": 101,
+  "answer_sha1": "47ef497045ff"
+ },
+ {
+  "split": "dev",
+  "family": "stats_single",
+  "seed": 101,
+  "answer_sha1": "256b87106244"
+ },
+ {
+  "split": "test",
+  "family": "arithmetic",
+  "seed": 201,
+  "answer_sha1": "287a0489d68c"
+ },
+ {
+  "split": "test",
+  "family": "arithmetic",
+  "seed": 202,
+  "answer_sha1": "51f9d8336a67"
+ },
+ {
+  "split": "test",
+  "family": "bayes",
+  "seed": 201,
+  "answer_sha1": "409c29f280ba"
+ },
+ {
+  "split": "test",
+  "family": "bayes",
+  "seed": 202,
+  "answer_sha1": "95040bf03164"
+ },
+ {
+  "split": "test",
+  "family": "bijection",
+  "seed": 201,
+  "answer_sha1": "d2509b6fe585"
+ },
+ {
+  "split": "test",
+  "family": "bijection",
+  "seed": 202,
+  "answer_sha1": "e2b4376dfdf4"
+ },
+ {
+  "split": "test",
+  "family": "binomial",
+  "seed": 201,
+  "answer_sha1": "a91646af11eb"
+ },
+ {
+  "split": "test",
+  "family": "binomial",
+  "seed": 202,
+  "answer_sha1": "26c90a24a631"
+ },
+ {
+  "split": "test",
+  "family": "complex",
+  "seed": 201,
+  "answer_sha1": "50995621097a"
+ },
+ {
+  "split": "test",
+  "family": "complex",
+  "seed": 202,
+  "answer_sha1": "2c78b5875dc0"
+ },
+ {
+  "split": "test",
+  "family": "conic",
+  "seed": 201,
+  "answer_sha1": "094de8683764"
+ },
+ {
+  "split": "test",
+  "family": "conic",
+  "seed": 202,
+  "answer_sha1": "a499d1932a54"
+ },
+ {
+  "split": "test",
+  "family": "counting",
+  "seed": 201,
+  "answer_sha1": "2c0666a6fd1a"
+ },
+ {
+  "split": "test",
+  "family": "counting",
+  "seed": 202,
+  "answer_sha1": "7ad1c916d1e3"
+ },
+ {
+  "split": "test",
+  "family": "derivatives",
+  "seed": 201,
+  "answer_sha1": "88306e7e7029"
+ },
+ {
+  "split": "test",
+  "family": "derivatives",
+  "seed": 202,
+  "answer_sha1": "d571ae290803"
+ },
+ {
+  "split": "test",
+  "family": "diff_equation",
+  "seed": 201,
+  "answer_sha1": "9903e8def0b2"
+ },
+ {
+  "split": "test",
+  "family": "diff_equation",
+  "seed": 202,
+  "answer_sha1": "d38ac63d2c3c"
+ },
+ {
+  "split": "test",
+  "family": "exponential",
+  "seed": 201,
+  "answer_sha1": "9fee4b6414b6"
+ },
+ {
+  "split": "test",
+  "family": "exponential",
+  "seed": 202,
+  "answer_sha1": "9fee4b6414b6"
+ },
+ {
+  "split": "test",
+  "family": "exponential_law",
+  "seed": 201,
+  "answer_sha1": "70dd6866b8f7"
+ },
+ {
+  "split": "test",
+  "family": "exponential_law",
+  "seed": 202,
+  "answer_sha1": "d2015e0b0e15"
+ },
+ {
+  "split": "test",
+  "family": "graph_theory",
+  "seed": 201,
+  "answer_sha1": "6c291f4c3bfe"
+ },
+ {
+  "split": "test",
+  "family": "graph_theory",
+  "seed": 202,
+  "answer_sha1": "24be23f2dc17"
+ },
+ {
+  "split": "test",
+  "family": "integral",
+  "seed": 201,
+  "answer_sha1": "b7b1d9e1f52f"
+ },
+ {
+  "split": "test",
+  "family": "integral",
+  "seed": 202,
+  "answer_sha1": "b7b1d9e1f52f"
+ },
+ {
+  "split": "test",
+  "family": "integral_sequence",
+  "seed": 201,
+  "answer_sha1": "0c1c78e4f742"
+ },
+ {
+  "split": "test",
+  "family": "integral_sequence",
+  "seed": 202,
+  "answer_sha1": "0c1c78e4f742"
+ },
+ {
+  "split": "test",
+  "family": "limit",
+  "seed": 201,
+  "answer_sha1": "a71122de3121"
+ },
+ {
+  "split": "test",
+  "family": "limit",
+  "seed": 202,
+  "answer_sha1": "a71122de3121"
+ },
+ {
+  "split": "test",
+  "family": "logarithm",
+  "seed": 201,
+  "answer_sha1": "9fee4b6414b6"
+ },
+ {
+  "split": "test",
+  "family": "logarithm",
+  "seed": 202,
+  "answer_sha1": "9fee4b6414b6"
+ },
+ {
+  "split": "test",
+  "family": "matrix",
+  "seed": 201,
+  "answer_sha1": "1cc0943bcfd3"
+ },
+ {
+  "split": "test",
+  "family": "matrix",
+  "seed": 202,
+  "answer_sha1": "0a645af0bd94"
+ },
+ {
+  "split": "test",
+  "family": "random_variable",
+  "seed": 201,
+  "answer_sha1": "4d1c5117c44e"
+ },
+ {
+  "split": "test",
+  "family": "random_variable",
+  "seed": 202,
+  "answer_sha1": "166e97680876"
+ },
+ {
+  "split": "test",
+  "family": "sequence",
+  "seed": 201,
+  "answer_sha1": "d17530b62273"
+ },
+ {
+  "split": "test",
+  "family": "sequence",
+  "seed": 202,
+  "answer_sha1": "4a1602c168ca"
+ },
+ {
+  "split": "test",
+  "family": "similitude",
+  "seed": 201,
+  "answer_sha1": "23aeebb07e9b"
+ },
+ {
+  "split": "test",
+  "family": "similitude",
+  "seed": 202,
+  "answer_sha1": "91427f87af21"
+ },
+ {
+  "split": "test",
+  "family": "space_geometry",
+  "seed": 201,
+  "answer_sha1": "aeb66712d10b"
+ },
+ {
+  "split": "test",
+  "family": "space_geometry",
+  "seed": 202,
+  "answer_sha1": "bc108f7f5893"
+ },
+ {
+  "split": "test",
+  "family": "stats_regression",
+  "seed": 201,
+  "answer_sha1": "4fdfd237467f"
+ },
+ {
+  "split": "test",
+  "family": "stats_regression",
+  "seed": 202,
+  "answer_sha1": "0b71a9c76b09"
+ },
+ {
+  "split": "test",
+  "family": "stats_single",
+  "seed": 201,
+  "answer_sha1": "ae5aa75b16fa"
+ },
+ {
+  "split": "test",
+  "family": "stats_single",
+  "seed": 202,
+  "answer_sha1": "941c4b6d57e8"
+ },
+ {
+  "split": "test2",
+  "family": "arithmetic",
+  "seed": 301,
+  "answer_sha1": "269e8a82800e"
+ },
+ {
+  "split": "test2",
+  "family": "arithmetic",
+  "seed": 302,
+  "answer_sha1": "7e1f0d0c5e84"
+ },
+ {
+  "split": "test2",
+  "family": "bayes",
+  "seed": 301,
+  "answer_sha1": "0e486896e731"
+ },
+ {
+  "split": "test2",
+  "family": "bayes",
+  "seed": 302,
+  "answer_sha1": "eba748d26adf"
+ },
+ {
+  "split": "test2",
+  "family": "bijection",
+  "seed": 301,
+  "answer_sha1": "d1ed5ad52725"
+ },
+ {
+  "split": "test2",
+  "family": "bijection",
+  "seed": 302,
+  "answer_sha1": "4d1f0568c9e7"
+ },
+ {
+  "split": "test2",
+  "family": "binomial",
+  "seed": 301,
+  "answer_sha1": "72d9a40150d6"
+ },
+ {
+  "split": "test2",
+  "family": "binomial",
+  "seed": 302,
+  "answer_sha1": "ad14239a5a8d"
+ },
+ {
+  "split": "test2",
+  "family": "complex",
+  "seed": 301,
+  "answer_sha1": "2c78b5875dc0"
+ },
+ {
+  "split": "test2",
+  "family": "complex",
+  "seed": 302,
+  "answer_sha1": "a28f99c79d56"
+ },
+ {
+  "split": "test2",
+  "family": "conic",
+  "seed": 301,
+  "answer_sha1": "2f21c9ffc27f"
+ },
+ {
+  "split": "test2",
+  "family": "conic",
+  "seed": 302,
+  "answer_sha1": "eadb14180bca"
+ },
+ {
+  "split": "test2",
+  "family": "counting",
+  "seed": 301,
+  "answer_sha1": "8cacecb07aaa"
+ },
+ {
+  "split": "test2",
+  "family": "counting",
+  "seed": 302,
+  "answer_sha1": "3a90171d4646"
+ },
+ {
+  "split": "test2",
+  "family": "derivatives",
+  "seed": 301,
+  "answer_sha1": "408dbd100f6d"
+ },
+ {
+  "split": "test2",
+  "family": "derivatives",
+  "seed": 302,
+  "answer_sha1": "14e2ddc77aea"
+ },
+ {
+  "split": "test2",
+  "family": "diff_equation",
+  "seed": 301,
+  "answer_sha1": "d38ac63d2c3c"
+ },
+ {
+  "split": "test2",
+  "family": "diff_equation",
+  "seed": 302,
+  "answer_sha1": "6539fa5ba7a7"
+ },
+ {
+  "split": "test2",
+  "family": "exponential",
+  "seed": 301,
+  "answer_sha1": "9fee4b6414b6"
+ },
+ {
+  "split": "test2",
+  "family": "exponential",
+  "seed": 302,
+  "answer_sha1": "43bb574c1890"
+ },
+ {
+  "split": "test2",
+  "family": "exponential_law",
+  "seed": 301,
+  "answer_sha1": "d2015e0b0e15"
+ },
+ {
+  "split": "test2",
+  "family": "exponential_law",
+  "seed": 302,
+  "answer_sha1": "93fa9ed35a2b"
+ },
+ {
+  "split": "test2",
+  "family": "graph_theory",
+  "seed": 301,
+  "answer_sha1": "bb152f2ed96d"
+ },
+ {
+  "split": "test2",
+  "family": "graph_theory",
+  "seed": 302,
+  "answer_sha1": "63929903cd6d"
+ },
+ {
+  "split": "test2",
+  "family": "integral",
+  "seed": 301,
+  "answer_sha1": "642fd5eb6e74"
+ },
+ {
+  "split": "test2",
+  "family": "integral",
+  "seed": 302,
+  "answer_sha1": "e05707df00e6"
+ },
+ {
+  "split": "test2",
+  "family": "integral_sequence",
+  "seed": 301,
+  "answer_sha1": "aec9f50e0ff8"
+ },
+ {
+  "split": "test2",
+  "family": "integral_sequence",
+  "seed": 302,
+  "answer_sha1": "3e7e60f11919"
+ },
+ {
+  "split": "test2",
+  "family": "limit",
+  "seed": 301,
+  "answer_sha1": "fd9038735be1"
+ },
+ {
+  "split": "test2",
+  "family": "limit",
+  "seed": 302,
+  "answer_sha1": "5e7dd52420c9"
+ },
+ {
+  "split": "test2",
+  "family": "logarithm",
+  "seed": 301,
+  "answer_sha1": "9fee4b6414b6"
+ },
+ {
+  "split": "test2",
+  "family": "logarithm",
+  "seed": 302,
+  "answer_sha1": "f757408db51c"
+ },
+ {
+  "split": "test2",
+  "family": "matrix",
+  "seed": 301,
+  "answer_sha1": "b32b60a9a038"
+ },
+ {
+  "split": "test2",
+  "family": "matrix",
+  "seed": 302,
+  "answer_sha1": "eff73dffec6e"
+ },
+ {
+  "split": "test2",
+  "family": "random_variable",
+  "seed": 301,
+  "answer_sha1": "73f7daee8f2d"
+ },
+ {
+  "split": "test2",
+  "family": "random_variable",
+  "seed": 302,
+  "answer_sha1": "08c34f70fd37"
+ },
+ {
+  "split": "test2",
+  "family": "sequence",
+  "seed": 301,
+  "answer_sha1": "ab65e3f8d375"
+ },
+ {
+  "split": "test2",
+  "family": "sequence",
+  "seed": 302,
+  "answer_sha1": "27ab538ff0a7"
+ },
+ {
+  "split": "test2",
+  "family": "similitude",
+  "seed": 301,
+  "answer_sha1": "41bdbb5c0cb6"
+ },
+ {
+  "split": "test2",
+  "family": "similitude",
+  "seed": 302,
+  "answer_sha1": "5610cb24b36c"
+ },
+ {
+  "split": "test2",
+  "family": "space_geometry",
+  "seed": 301,
+  "answer_sha1": "7fb1a152a83d"
+ },
+ {
+  "split": "test2",
+  "family": "space_geometry",
+  "seed": 302,
+  "answer_sha1": "6ebd49cad436"
+ },
+ {
+  "split": "test2",
+  "family": "stats_regression",
+  "seed": 301,
+  "answer_sha1": "24a5289aee9b"
+ },
+ {
+  "split": "test2",
+  "family": "stats_regression",
+  "seed": 302,
+  "answer_sha1": "e6e996d51cb5"
+ },
+ {
+  "split": "test2",
+  "family": "stats_single",
+  "seed": 301,
+  "answer_sha1": "a59ac5e7c9e8"
+ },
+ {
+  "split": "test2",
+  "family": "stats_single",
+  "seed": 302,
+  "answer_sha1": "6dc82358f0b1"
+ },
+ {
+  "split": "test3",
+  "family": "arithmetic",
+  "seed": 401,
+  "answer_sha1": "2e5fd47a87be"
+ },
+ {
+  "split": "test3",
+  "family": "arithmetic",
+  "seed": 402,
+  "answer_sha1": "c61b677de712"
+ },
+ {
+  "split": "test3",
+  "family": "bayes",
+  "seed": 401,
+  "answer_sha1": "af8501cc27e4"
+ },
+ {
+  "split": "test3",
+  "family": "bayes",
+  "seed": 402,
+  "answer_sha1": "101d2b5e3fec"
+ },
+ {
+  "split": "test3",
+  "family": "bijection",
+  "seed": 401,
+  "answer_sha1": "3f1b067f988e"
+ },
+ {
+  "split": "test3",
+  "family": "bijection",
+  "seed": 402,
+  "answer_sha1": "ade561b43479"
+ },
+ {
+  "split": "test3",
+  "family": "binomial",
+  "seed": 401,
+  "answer_sha1": "667c62a2699c"
+ },
+ {
+  "split": "test3",
+  "family": "binomial",
+  "seed": 402,
+  "answer_sha1": "29112a37d052"
+ },
+ {
+  "split": "test3",
+  "family": "complex",
+  "seed": 401,
+  "answer_sha1": "c0a3dd5a9f0f"
+ },
+ {
+  "split": "test3",
+  "family": "complex",
+  "seed": 402,
+  "answer_sha1": "ef10ef8a7a85"
+ },
+ {
+  "split": "test3",
+  "family": "conic",
+  "seed": 401,
+  "answer_sha1": "23e79c06632a"
+ },
+ {
+  "split": "test3",
+  "family": "conic",
+  "seed": 402,
+  "answer_sha1": "97c815e0e5a7"
+ },
+ {
+  "split": "test3",
+  "family": "counting",
+  "seed": 401,
+  "answer_sha1": "ff87d89cbe30"
+ },
+ {
+  "split": "test3",
+  "family": "counting",
+  "seed": 402,
+  "answer_sha1": "ff87d89cbe30"
+ },
+ {
+  "split": "test3",
+  "family": "derivatives",
+  "seed": 401,
+  "answer_sha1": "ce30926c40e3"
+ },
+ {
+  "split": "test3",
+  "family": "derivatives",
+  "seed": 402,
+  "answer_sha1": "d4502c6f1130"
+ },
+ {
+  "split": "test3",
+  "family": "diff_equation",
+  "seed": 401,
+  "answer_sha1": "94d453479dfe"
+ },
+ {
+  "split": "test3",
+  "family": "diff_equation",
+  "seed": 402,
+  "answer_sha1": "bfd3ad3f993f"
+ },
+ {
+  "split": "test3",
+  "family": "exponential",
+  "seed": 401,
+  "answer_sha1": "c3a86dd37824"
+ },
+ {
+  "split": "test3",
+  "family": "exponential",
+  "seed": 402,
+  "answer_sha1": "c3a86dd37824"
+ },
+ {
+  "split": "test3",
+  "family": "exponential_law",
+  "seed": 401,
+  "answer_sha1": "19c004095255"
+ },
+ {
+  "split": "test3",
+  "family": "exponential_law",
+  "seed": 402,
+  "answer_sha1": "5187c2737bc0"
+ },
+ {
+  "split": "test3",
+  "family": "graph_theory",
+  "seed": 401,
+  "answer_sha1": "18e0880705b7"
+ },
+ {
+  "split": "test3",
+  "family": "graph_theory",
+  "seed": 402,
+  "answer_sha1": "f67da9e0208e"
+ },
+ {
+  "split": "test3",
+  "family": "integral",
+  "seed": 401,
+  "answer_sha1": "4f9779faf7b7"
+ },
+ {
+  "split": "test3",
+  "family": "integral",
+  "seed": 402,
+  "answer_sha1": "b11e0bbb65dd"
+ },
+ {
+  "split": "test3",
+  "family": "integral_sequence",
+  "seed": 401,
+  "answer_sha1": "b2c251ae4abd"
+ },
+ {
+  "split": "test3",
+  "family": "integral_sequence",
+  "seed": 402,
+  "answer_sha1": "bdc17b7aaf9a"
+ },
+ {
+  "split": "test3",
+  "family": "limit",
+  "seed": 401,
+  "answer_sha1": "6aabafc1bba5"
+ },
+ {
+  "split": "test3",
+  "family": "limit",
+  "seed": 402,
+  "answer_sha1": "40311726cbae"
+ },
+ {
+  "split": "test3",
+  "family": "logarithm",
+  "seed": 401,
+  "answer_sha1": "4c05e7844240"
+ },
+ {
+  "split": "test3",
+  "family": "logarithm",
+  "seed": 402,
+  "answer_sha1": "55fa3dd7ff1d"
+ },
+ {
+  "split": "test3",
+  "family": "matrix",
+  "seed": 401,
+  "answer_sha1": "d128bef22e25"
+ },
+ {
+  "split": "test3",
+  "family": "matrix",
+  "seed": 402,
+  "answer_sha1": "d999e3f4a928"
+ },
+ {
+  "split": "test3",
+  "family": "random_variable",
+  "seed": 401,
+  "answer_sha1": "1ce7198aff17"
+ },
+ {
+  "split": "test3",
+  "family": "random_variable",
+  "seed": 402,
+  "answer_sha1": "e1aa8f2ec23f"
+ },
+ {
+  "split": "test3",
+  "family": "sequence",
+  "seed": 401,
+  "answer_sha1": "9d3638dea0d6"
+ },
+ {
+  "split": "test3",
+  "family": "sequence",
+  "seed": 402,
+  "answer_sha1": "d911603273ea"
+ },
+ {
+  "split": "test3",
+  "family": "similitude",
+  "seed": 401,
+  "answer_sha1": "148f0ffa60ae"
+ },
+ {
+  "split": "test3",
+  "family": "similitude",
+  "seed": 402,
+  "answer_sha1": "731eaea64036"
+ },
+ {
+  "split": "test3",
+  "family": "space_geometry",
+  "seed": 401,
+  "answer_sha1": "3761337ae9ba"
+ },
+ {
+  "split": "test3",
+  "family": "space_geometry",
+  "seed": 402,
+  "answer_sha1": "fadc064d3fcc"
+ },
+ {
+  "split": "test3",
+  "family": "stats_regression",
+  "seed": 401,
+  "answer_sha1": "8789a093b44d"
+ },
+ {
+  "split": "test3",
+  "family": "stats_regression",
+  "seed": 402,
+  "answer_sha1": "770de97fc63d"
+ },
+ {
+  "split": "test3",
+  "family": "stats_single",
+  "seed": 401,
+  "answer_sha1": "7899725723c1"
+ },
+ {
+  "split": "test3",
+  "family": "stats_single",
+  "seed": 402,
+  "answer_sha1": "732a4ae6b4dd"
+ }
+]

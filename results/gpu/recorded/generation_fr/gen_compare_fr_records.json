@@ -1,0 +1,1703 @@
+[
+  {
+    "couple": 0,
+    "section": "economie-et-gestion",
+    "topic": "Probabilités — dénombrement et équiprobabilité",
+    "arm": "baseline",
+    "lang": "fr",
+    "status": "REJECTED",
+    "verified": false,
+    "attempts": 3,
+    "first_attempt_ok": false,
+    "repairs": 0,
+    "repair_success": 0,
+    "first_failure": "bac_structure",
+    "latency_s": 190.8,
+    "statement": "",
+    "statement_lang": null,
+    "attempts_log": [
+      {
+        "attempt": 1,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "bac_structure",
+        "statement": "Une association sportive organise un tournoi de tennis. Elle compte \\(10\\) joueurs inscrits, dont \\(1\\) est un joueur professionnel. Les matchs se déroulent par des rencontres à deux joueurs. On décide de tirer au sort deux joueurs successivement et SANS remise pour former les premiers adversaires.\n\nPartie A - Étude des tirages:\n1) Combien de tirages ordonnés différents peuvent-on obtenir lors de ce tirage au sort?\n2) Parmi ces \\(10\\) joueurs, \\(1\\) est un joueur professionnel. En situation d'équiprobabilité, quelle est la probabilité d'obtenir EXACTEMENT un joueur professionnel lors du premier tirage?\n\nPartie B - Analyse des probabilités:\n3) En utilisant les résultats de la Partie A, calculer la probabilité d'obtenir EXACTEMENT un joueur professionnel lors des deux tirages successifs.\n4) En déduire la probabilité que le joueur professionnel soit tiré au moins une fois lors des deux tirages successifs.",
+        "failed_gate_details": {
+          "bac_structure": {
+            "has_parts": true,
+            "progression_cues": 2,
+            "has_synthesis": true
+          }
+        }
+      },
+      {
+        "attempt": 2,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "length; bac_structure",
+        "statement": "Une urne contient \\(8\\) jetons numérotés de \\(1\\) à \\(8\\), tous distincts. On tire simultanément \\(3\\) jetons parmi ces \\(8\\).\n\nPartie A - Étude du tirage\n1) Combien de tirages différents peut-on obtenir ?\n2) Parmi ces \\(8\\) jetons, \\(3\\) sont spécialement marqués. En situation d'équiprobabilité, quelle est la probabilité d'obtenir EXACTEMENT un jeton marqué lors du tirage simultané des \\(3\\) jetons ? On donnera la valeur exacte.",
+        "failed_gate_details": {
+          "length": {
+            "n_questions": 2,
+            "n_words": 68,
+            "min_questions": 4,
+            "min_words": 80
+          },
+          "bac_structure": {
+            "has_parts": true,
+            "progression_cues": 1,
+            "has_synthesis": false
+          }
+        }
+      },
+      {
+        "attempt": 3,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "length; bac_structure",
+        "statement": "Une entreprise organise un tirage au sort parmi ses employés pour désigner trois gagnants d'un lot de cadeaux. L'urne contient \\(8\\) jetons numérotés de \\(1\\) à \\(8\\), chacun représentant un employé. Deux de ces jetons sont spéciaux, marqués d'un symbole distinctif.\n\nPartie A - Étude du tirage\n\n1) Combien de tirages différents peuvent-on obtenir lors du tirage simultané de \\(3\\) jetons parmi les \\(8\\) disponibles ?\n\n2) Parmi ces \\(8\\) jetons, deux sont spéciaux. En situation d'équiprobabilité, calculer la probabilité d'obtenir EXACTEMENT un jeton spécial lors du tirage de \\(3\\) jetons. Justifiez votre réponse.",
+        "failed_gate_details": {
+          "length": {
+            "n_questions": 2,
+            "n_words": 98,
+            "min_questions": 4,
+            "min_words": 80
+          },
+          "bac_structure": {
+            "has_parts": true,
+            "progression_cues": 1,
+            "has_synthesis": false
+          }
+        }
+      }
+    ],
+    "claims_checked": null,
+    "claims_problems": []
+  },
+  {
+    "couple": 0,
+    "section": "economie-et-gestion",
+    "topic": "Probabilités — dénombrement et équiprobabilité",
+    "arm": "full",
+    "lang": "fr",
+    "status": "ACCEPTED",
+    "verified": true,
+    "attempts": 1,
+    "first_attempt_ok": true,
+    "repairs": 1,
+    "repair_success": 1,
+    "first_failure": "length; bac_structure",
+    "latency_s": 219.1,
+    "statement": "Une entreprise organise un tirage au sort parmi ses employés pour désigner quatre gagnants parmi sept candidats. Les candidats sont notés de 1 à 7. Parmi ces candidats, deux sont particulièrement méritants et sont marqués d'une étoile.\n\nPartie A - Étude du tirage\n1) Combien de tirages différents peuvent-on obtenir lors du tirage au sort ?\n2) Parmi ces 7 candidats, 2 sont marqués d'une étoile. En situation d'équiprobabilité, calculer la probabilité d'obtenir EXACTEMENT un candidat marqué d'une étoile.\n3) En déduire la probabilité d'obtenir au moins un candidat marqué d'une étoile.\n4) Montrer que la probabilité d'obtenir exactement deux candidats marqués d'une étoile est égale à \\(\\frac{2}{7}\\).\n\nPartie B - Analyse des tirages\n5) Calculer la probabilité que les deux candidats marqués d'une étoile soient tous deux tirés.",
+    "statement_lang": "fr",
+    "attempts_log": [
+      {
+        "attempt": 1,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "length; bac_structure",
+        "statement": "Une entreprise organise un tirage au sort parmi ses employés pour désigner quatre gagnants parmi sept candidats. Les candidats sont notés de 1 à 7. Parmi ces candidats, deux sont particulièrement méritants et sont marqués d'une étoile.\n\nPartie A - Étude du tirage\n1) Combien de tirages différents peuvent-on obtenir lors du tirage au sort ?\n2) Parmi ces \\(7\\) candidats, \\(2\\) sont marqués d'une étoile. En situation d'équiprobabilité, calculer la probabilité d'obtenir EXACTEMENT un candidat marqué d'une étoile.",
+        "failed_gate_details": {
+          "length": {
+            "n_questions": 2,
+            "n_words": 83,
+            "min_questions": 4,
+            "min_words": 80
+          },
+          "bac_structure": {
+            "has_parts": true,
+            "progression_cues": 1,
+            "has_synthesis": false
+          }
+        }
+      },
+      {
+        "attempt": 1,
+        "stage": "repair",
+        "accepted": true,
+        "rejection_reason": null,
+        "statement": "Une entreprise organise un tirage au sort parmi ses employés pour désigner quatre gagnants parmi sept candidats. Les candidats sont notés de 1 à 7. Parmi ces candidats, deux sont particulièrement méritants et sont marqués d'une étoile.\n\nPartie A - Étude du tirage\n1) Combien de tirages différents peuvent-on obtenir lors du tirage au sort ?\n2) Parmi ces 7 candidats, 2 sont marqués d'une étoile. En situation d'équiprobabilité, calculer la probabilité d'obtenir EXACTEMENT un candidat marqué d'une étoile.\n3) En déduire la probabilité d'obtenir au moins un candidat marqué d'une étoile.\n4) Montrer que la probabilité d'obtenir exactement deux candidats marqués d'une étoile est égale à \\(\\frac{2}{7}\\).\n\nPartie B - Analyse des tirages\n5) Calculer la probabilité que les deux candidats marqués d'une étoile soient tous deux tirés.",
+        "failed_gate_details": {}
+      }
+    ],
+    "claims_checked": 0,
+    "claims_problems": []
+  },
+  {
+    "couple": 1,
+    "section": "lettres",
+    "topic": "Analyse — fonction exponentielle",
+    "arm": "baseline",
+    "lang": "fr",
+    "status": "ACCEPTED",
+    "verified": true,
+    "attempts": 1,
+    "first_attempt_ok": true,
+    "repairs": 0,
+    "repair_success": 0,
+    "first_failure": null,
+    "latency_s": 352.7,
+    "statement": "Soit la fonction $f$ définie sur $\\mathbb{R}$ par $f(x) = e^{2x} - 5e^x + 6$.\n\nDans un repère orthonormé $(O, \\vec{i}, \\vec{j})$, on considère la courbe représentative $(C)$ de la fonction $f$.\n\nPartie A - Étude de la fonction $f$\n1) a) Montrer que l'équation $e^{2x} - 5e^x + 6 = 0$ peut être transformée en une équation du second degré en posant $u = e^x$.\n   b) Résoudre cette équation du second degré et retrouver les solutions de l'équation initiale.\n2) a) Justifier que $f$ est dérivable sur $\\mathbb{R}$ et donner une expression de $f'(x)$.\n   b) Dresser le tableau de variations de $f$.\nPartie B - Interprétation graphique\n3) a) Soit $A$ le point de la courbe $(C)$ d'abscisse $0$. Calculer les coordonnées de $A$.\n   b) Soit $B$ le point de la courbe $(C)$ d'abscisse $1$. Calculer les coordonnées de $B$.\n   c) Tracer les points $A$ et $B$ dans le repère et placer la courbe $(C)$.\nPartie C - Étude des variations de $f$\n4) a) Montrer que $f$ admet un minimum local en $x = \\ln(\\frac{5}{2})$.\n   b) Calculer la valeur minimale de $f$.\nPartie D - Application\n5) a) Calculer $\\int_{0}^{1} f(x) dx$.\n   b) Interpréter géométriquement le résultat de la question précédente.",
+    "statement_lang": "fr",
+    "attempts_log": [
+      {
+        "attempt": 1,
+        "stage": "verify",
+        "accepted": true,
+        "rejection_reason": null,
+        "statement": "Soit la fonction $f$ définie sur $\\mathbb{R}$ par $f(x) = e^{2x} - 5e^x + 6$.\n\nDans un repère orthonormé $(O, \\vec{i}, \\vec{j})$, on considère la courbe représentative $(C)$ de la fonction $f$.\n\nPartie A - Étude de la fonction $f$\n1) a) Montrer que l'équation $e^{2x} - 5e^x + 6 = 0$ peut être transformée en une équation du second degré en posant $u = e^x$.\n   b) Résoudre cette équation du second degré et retrouver les solutions de l'équation initiale.\n2) a) Justifier que $f$ est dérivable sur $\\mathbb{R}$ et donner une expression de $f'(x)$.\n   b) Dresser le tableau de variations de $f$.\nPartie B - Interprétation graphique\n3) a) Soit $A$ le point de la courbe $(C)$ d'abscisse $0$. Calculer les coordonnées de $A$.\n   b) Soit $B$ le point de la courbe $(C)$ d'abscisse $1$. Calculer les coordonnées de $B$.\n   c) Tracer les points $A$ et $B$ dans le repère et placer la courbe $(C)$.\nPartie C - Étude des variations de $f$\n4) a) Montrer que $f$ admet un minimum local en $x = \\ln(\\frac{5}{2})$.\n   b) Calculer la valeur minimale de $f$.\nPartie D - Application\n5) a) Calculer $\\int_{0}^{1} f(x) dx$.\n   b) Interpréter géométriquement le résultat de la question précédente.",
+        "failed_gate_details": {}
+      }
+    ],
+    "claims_checked": 1,
+    "claims_problems": []
+  },
+  {
+    "couple": 1,
+    "section": "lettres",
+    "topic": "Analyse — fonction exponentielle",
+    "arm": "full",
+    "lang": "fr",
+    "status": "ACCEPTED",
+    "verified": true,
+    "attempts": 1,
+    "first_attempt_ok": true,
+    "repairs": 0,
+    "repair_success": 0,
+    "first_failure": null,
+    "latency_s": 336.9,
+    "statement": "Soit \\(f\\) la fonction définie sur \\(\\mathbb{R}\\) par \\(f(x) = x^{2} e^{x}\\).\n\nPartie A - Étude de la fonction \\(f\\)\n\n1) Calculer \\(f'(x)\\).\n\n2) Déterminer les limites de \\(f\\) en \\(+\\infty\\) et en \\(-\\infty\\).\n\n3) Dresser le tableau de variations de \\(f\\).\n\nPartie B - Interprétation graphique\n\n4) Tracer la courbe représentative de \\(f\\) dans un repère orthonormé \\((O, \\vec{i}, \\vec{j})\\).\n\n5) Soit \\(T\\) la tangente à la courbe de \\(f\\) au point d'abscisse 0.\n\n   a) Montrer que \\(T\\) a pour équation \\(y = 2x + 1\\).\n\n   b) Placer la tangente \\(T\\) sur le graphique tracé à la question précédente.\n\n6) Soit \\(A\\) le point de la courbe de \\(f\\) d'abscisse 1.\n\n   a) Calculer les coordonnées de \\(A\\).\n\n   b) Montrer que la tangente à la courbe de \\(f\\) au point \\(A\\) a pour équation \\(y = (2 + e)x - e\\).\n\n7) Comparer graphiquement la courbe de \\(f\\) et ses tangentes aux points d'abscisses 0 et 1.",
+    "statement_lang": "fr",
+    "attempts_log": [
+      {
+        "attempt": 1,
+        "stage": "verify",
+        "accepted": true,
+        "rejection_reason": null,
+        "statement": "Soit \\(f\\) la fonction définie sur \\(\\mathbb{R}\\) par \\(f(x) = x^{2} e^{x}\\).\n\nPartie A - Étude de la fonction \\(f\\)\n\n1) Calculer \\(f'(x)\\).\n\n2) Déterminer les limites de \\(f\\) en \\(+\\infty\\) et en \\(-\\infty\\).\n\n3) Dresser le tableau de variations de \\(f\\).\n\nPartie B - Interprétation graphique\n\n4) Tracer la courbe représentative de \\(f\\) dans un repère orthonormé \\((O, \\vec{i}, \\vec{j})\\).\n\n5) Soit \\(T\\) la tangente à la courbe de \\(f\\) au point d'abscisse 0.\n\n   a) Montrer que \\(T\\) a pour équation \\(y = 2x + 1\\).\n\n   b) Placer la tangente \\(T\\) sur le graphique tracé à la question précédente.\n\n6) Soit \\(A\\) le point de la courbe de \\(f\\) d'abscisse 1.\n\n   a) Calculer les coordonnées de \\(A\\).\n\n   b) Montrer que la tangente à la courbe de \\(f\\) au point \\(A\\) a pour équation \\(y = (2 + e)x - e\\).\n\n7) Comparer graphiquement la courbe de \\(f\\) et ses tangentes aux points d'abscisses 0 et 1.",
+        "failed_gate_details": {}
+      }
+    ],
+    "claims_checked": 0,
+    "claims_problems": []
+  },
+  {
+    "couple": 2,
+    "section": "mathematiques",
+    "topic": "Statistiques — séries à deux caractères, régression et corrélation",
+    "arm": "baseline",
+    "lang": "fr",
+    "status": "REJECTED",
+    "verified": false,
+    "attempts": 3,
+    "first_attempt_ok": false,
+    "repairs": 0,
+    "repair_success": 0,
+    "first_failure": "length; closed_world",
+    "latency_s": 492.5,
+    "statement": "",
+    "statement_lang": null,
+    "attempts_log": [
+      {
+        "attempt": 1,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "length; closed_world",
+        "statement": "Une étude économique a été réalisée sur l'évolution conjointe du nombre d'heures travaillées et du salaire horaire brut en dinars dans une entreprise entre 2011 et 2016. Les données sont regroupées dans le tableau suivant où \\(x_i\\) représente le nombre d'années depuis 2011 et \\(y_i\\) le salaire horaire brut en dinars correspondant.\n\n\\begin{tabular}{|c|c|c|c|c|c|c|}\n\\hline\n\\(x_i\\) & 1 & 2 & 9 & 10 & 11\n\\hline\n\\(y_i\\) & 4 & 6 & 26 & 29 & 34\n\\hline\n\\end{tabular}\n\nDans la suite, on arrondira les résultats au millième.\n\n\\textbf{Partie A - Étude préliminaire}\n\n1) Calculer les moyennes \\(\\bar{x}\\) et \\(\\bar{y}\\) des séries statistiques \\((x_i)\\) et \\((y_i)\\).\n\n2) Représenter en annexe le nuage de points \\(M_i(x_i, y_i)\\) associé à ces données.\n\n\\textbf{Partie B - Ajustement affine}\n\n3) Montrer que la droite de régression de \\(y\\) en \\(x\\) est donnée par l'équation \\(y = ax + b\\), où \\(a\\) et \\(b\\) sont à déterminer.\n\n4) En déduire une estimation du salaire horaire brut en 2017, c'est-à-dire lorsque \\(x = 12\\).\n\n\\textbf{Partie C - Interprétation}\n\n5) Interpréter le coefficient directeur \\(a\\) trouvé à la question précédente.",
+        "failed_gate_details": {
+          "length": {
+            "n_questions": 5,
+            "n_words": 198,
+            "min_questions": 6,
+            "min_words": 130
+          },
+          "closed_world": {
+            "problems": [
+              "references a figure/table/tree ('ci-dessous') that is not included in the statement"
+            ]
+          }
+        }
+      },
+      {
+        "attempt": 2,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "length; closed_world",
+        "statement": "Une étude socio-économique a été réalisée sur une série de données liant le nombre d'années d'études \\(x\\) à la rémunération annuelle moyenne en dinars \\(y\\) pour un échantillon de travailleurs d'une entreprise. Les données sont présentées dans le tableau suivant :\n\\begin{center}\n\\begin{tabular}{|c|c|c|c|c|}\\hline\n\\(x_i\\) & 2 & 5 & 7 & 9 \\ \\hline\ny_i & 5 & 10 & 13 & 17 \\ \\hline\n\\end{tabular}\n\\end{center}\nDans la suite, on arrondira les résultats au millième.\n\n\\textbf{Partie A - Analyse des données}\n\n1) Calculer les moyennes \\(\\bar{x}\\) et \\(\\bar{y}\\) de la série statistique \\((x_i, y_i)\\).\n\n\\textbf{Partie B - Ajustement linéaire}\n\n2) Calculer la covariance de la série statistique \\((x_i, y_i)\\).\n\n3) En déduire le coefficient de corrélation linéaire entre les variables \\(x\\) et \\(y\\).\n\n\\textbf{Partie C - Interprétation}\n\n4) Déterminer les coefficients \\(a\\) et \\(b\\) de la droite de régression de \\(y\\) en \\(x\\) par la méthode des moindres carrés.\n\n5) Interpréter le coefficient directeur de la droite de régression obtenue.",
+        "failed_gate_details": {
+          "length": {
+            "n_questions": 5,
+            "n_words": 172,
+            "min_questions": 6,
+            "min_words": 130
+          },
+          "closed_world": {
+            "problems": [
+              "references a figure/table/tree ('ci-dessous') that is not included in the statement"
+            ]
+          }
+        }
+      },
+      {
+        "attempt": 3,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "length",
+        "statement": "On considère une série statistique double \\((x_i, y_i)\\) représentant l'évolution de deux variables liées à une entreprise entre 2016 et 2020. Les valeurs de \\(x_i\\) correspondent aux années depuis 2016 (donc \\(x_i = 1, 2, 3, 4, 5\\)), et les valeurs de \\(y_i\\) sont données par la table suivante :\n\n\\begin{tabular}{|c|c|}\\hline\\(x_i\\) & \\(y_i\\)\n \\hline 1 & 1\n \\hline 2 & 4\n \\hline 3 & 7\n \\hline 4 & 8\n \\hline 5 & 11\n \\hline \\end{tabular}\n\nLes valeurs de \\(y_i\\) sont associées à des pertes financières en milliers de dinars pour chaque année. Les valeurs de \\(x_i\\) sont associées à des années depuis 2016.\n\n\\textbf{Partie A - Analyse des données}\n\n1) Calculer la moyenne des valeurs de \\(x\\) notée \\(\\bar{x}\\).\n\n2) Calculer la moyenne des valeurs de \\(y\\) notée \\(\\bar{y}\\).\n\n\\textbf{Partie B - Ajustement affine}\n\n3) En utilisant les résultats de la Partie A, déterminer l'équation de la droite de régression de \\(y\\) en \\(x\\) par la méthode des moindres carrés : \\(y = ax + b\\).\n\n4) En déduire que la droite de régression passe par le point moyen \\(G(\\bar{x}, \\bar{y})\\).\n\n\\textbf{Partie C - Interprétation}\n\n5) À l'aide de la droite de régression trouvée, estimer les pertes financières en milliers de dinars pour l'année 2021 (correspondant à \\(x = 6\\)).",
+        "failed_gate_details": {
+          "length": {
+            "n_questions": 5,
+            "n_words": 222,
+            "min_questions": 6,
+            "min_words": 130
+          }
+        }
+      }
+    ],
+    "claims_checked": null,
+    "claims_problems": []
+  },
+  {
+    "couple": 2,
+    "section": "mathematiques",
+    "topic": "Statistiques — séries à deux caractères, régression et corrélation",
+    "arm": "full",
+    "lang": "fr",
+    "status": "REJECTED",
+    "verified": false,
+    "attempts": 3,
+    "first_attempt_ok": false,
+    "repairs": 3,
+    "repair_success": 0,
+    "first_failure": "consistency; length",
+    "latency_s": 661.6,
+    "statement": "",
+    "statement_lang": null,
+    "attempts_log": [
+      {
+        "attempt": 1,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "consistency; length",
+        "statement": "Une étude socio-économique a été réalisée sur un échantillon de 6 entreprises, enregistrant simultanément deux indicateurs : le chiffre d'affaires mensuel en milliers de dinars, noté \\(x\\), et le nombre de salariés, noté \\(y\\). Les données sont les suivantes : pour les entreprises de rangs \\(x_i=1,2,3,4,5,6\\), le chiffre d'affaires mensuel en milliers de dinars est respectivement \\(1\\), \\(3\\), \\(4\\), \\(6\\), \\(9\\), \\(10\\), et le nombre de salariés est respectivement \\(4\\), \\(8\\), \\(8\\), \\(9\\), \\(14\\), \\(14\\). Dans la suite, on arrondira les résultats aux millièmes près.\n\n\\textbf{Partie A - Analyse des données}\n\n1) Calculer la moyenne des chiffres d'affaires mensuels \\(x\\) et la moyenne des nombres de salariés \\(y\\).\n\n\\textbf{Partie B - Étude de la corrélation}\n\n2) Calculer la covariance entre \\(x\\) et \\(y\\).\n\n\\textbf{Partie C - Droite de régression}\n\n3) Déterminer l'équation de la droite de régression de \\(y\\) en \\(x\\) par la méthode des moindres carrés. On donnera la valeur exacte de \\(a\\) et \\(b\\).\n\n\\textbf{Partie D - Interprétation}\n\n4) À partir de la droite de régression trouvée, estimer le nombre de salariés pour un chiffre d'affaires mensuel de \\(7\\) milliers de dinars.",
+        "failed_gate_details": {
+          "consistency": {
+            "missing_anchors": [
+              "y = a x + b"
+            ],
+            "semantic_matches": []
+          },
+          "length": {
+            "n_questions": 4,
+            "n_words": 195,
+            "min_questions": 6,
+            "min_words": 130
+          }
+        }
+      },
+      {
+        "attempt": 1,
+        "stage": "repair",
+        "accepted": false,
+        "rejection_reason": "consistency; length; bac_structure",
+        "statement": "Une étude socio-économique a été réalisée sur un échantillon de 6 entreprises, enregistrant simultanément deux indicateurs : le chiffre d'affaires mensuel en milliers de dinars, noté \\(x\\), et le nombre de salariés, noté \\(y\\). Les données sont les suivantes : pour les entreprises de rangs \\(x_i=1,2,3,4,5,6\\), le chiffre d'affaires mensuel en milliers de dinars est respectivement \\(1\\), \\(3\\), \\(4\\), \\(6\\), \\(9\\), \\(10\\), et le nombre de salariés est respectivement \\(4\\), \\(8\\), \\(8\\), \\(9\\), \\(14\\), \\(14\\). Dans la suite, on arrondira les résultats aux millièmes près.",
+        "failed_gate_details": {
+          "consistency": {
+            "missing_anchors": [
+              "y = a x + b"
+            ],
+            "semantic_matches": []
+          },
+          "length": {
+            "n_questions": 6,
+            "n_words": 93,
+            "min_questions": 6,
+            "min_words": 130
+          },
+          "bac_structure": {
+            "has_parts": false,
+            "progression_cues": 0,
+            "has_synthesis": false
+          }
+        }
+      },
+      {
+        "attempt": 2,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "consistency; length; bac_structure; closed_world",
+        "statement": "Une entreprise étudie l'évolution de son chiffre d'affaires mensuel en fonction du nombre de clients inscrits dans ses services. Les données collectées sur cinq mois sont présentées dans le tableau suivant : \\(\\begin{array}{|c|c|}\\hline x & 1 & 2 & 5 & 11 \\\\ \\hline y & -3 & -3 & -8 & -12 \\\\ \\hline \\end{array}\\) où \\(x\\) représente le nombre de clients inscrits et \\(y\\) le chiffre d'affaires en milliers de dinars.\n\n\\textbf{Partie A : Étude préliminaire}\n\n1) Calculer la moyenne des valeurs de \\(x\\) et celle des valeurs de \\(y\\).\n\n\\textbf{Partie B : Ajustement affine}\n\n2) Déterminer l'équation de la droite de régression de \\(y\\) en \\(x\\) par la méthode des moindres carrés. Cette droite est notée \\(D\\).\n\n\\textbf{Partie C : Interprétation et estimation}\n\n3) a) Quelle est la valeur estimée du chiffre d'affaires lorsque le nombre de clients inscrits est de 7 ?\nb) À partir de quelle valeur de \\(x\\) peut-on estimer que le chiffre d'affaires sera inférieur à -10 milliers de dinars ?",
+        "failed_gate_details": {
+          "consistency": {
+            "missing_anchors": [
+              "y = a x + b"
+            ],
+            "semantic_matches": []
+          },
+          "length": {
+            "n_questions": 4,
+            "n_words": 167,
+            "min_questions": 6,
+            "min_words": 130
+          },
+          "bac_structure": {
+            "has_parts": true,
+            "progression_cues": 2,
+            "has_synthesis": false
+          },
+          "closed_world": {
+            "problems": [
+              "references a figure/table/tree ('ci-dessous') that is not included in the statement"
+            ]
+          }
+        }
+      },
+      {
+        "attempt": 2,
+        "stage": "repair",
+        "accepted": false,
+        "rejection_reason": "consistency; closed_world",
+        "statement": "Une entreprise étudie l'évolution de son chiffre d'affaires mensuel en fonction du nombre de clients inscrits dans ses services. Les données collectées sur cinq mois sont présentées dans le tableau suivant : \\(\\begin{array}{|c|c|}\\hline x & 1 & 2 & 5 & 11 \\\\ \\hline y & -3 & -3 & -8 & -12 \\\\ \\hline \\end{array}\\) où \\(x\\) représente le nombre de clients inscrits et \\(y\\) le chiffre d'affaires en milliers de dinars. \\textbf{Partie A : Étude préliminaire} 1) Calculer la moyenne des valeurs de \\(x\\) et celle des valeurs de \\(y\\). 2) Calculer la covariance entre les variables \\(x\\) et \\(y\\). 3) Calculer la variance des valeurs de \\(x\\). \\textbf{Partie B : Ajustement affine} 4) Déterminer l'équation de la droite de régression de \\(y\\) en \\(x\\) par la méthode des moindres carrés. Cette droite est notée \\(D\\). \\textbf{Partie C : Interprétation et estimation} 5) a) Quelle est la valeur estimée du chiffre d'affaires lorsque le nombre de clients inscrits est de 7 ? b) À partir de quelle valeur de \\(x\\) peut-on estimer que le chiffre d'affaires sera inférieur à -10 milliers de dinars ? 6) Calculer le coefficient de corrélation linéaire entre \\(x\\) et \\(y\\).",
+        "failed_gate_details": {
+          "consistency": {
+            "missing_anchors": [
+              "y = a x + b"
+            ],
+            "semantic_matches": []
+          },
+          "closed_world": {
+            "problems": [
+              "references a figure/table/tree ('ci-dessous') that is not included in the statement"
+            ]
+          }
+        }
+      },
+      {
+        "attempt": 3,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "length; closed_world",
+        "statement": "Une étude économique a été réalisée sur la relation entre le nombre d'années d'études d'une population et son revenu annuel. Les données recueillies sont présentées dans le tableau suivant, où \\(x_i\\) représente le nombre d'années d'études et \\(y_i\\) le revenu annuel en milliers de dinars. On considère la série statistique \\((x_i, y_i)\\) définie par les couples \\((1,0)\\), \\((2,-3)\\), \\((3,-2)\\), \\((6,-6)\\), \\((10,-10)\\).\n\nDans la suite, on arrondira les résultats aux centièmes près.\n\nPartie A - Étude préliminaire\n1) Représenter en annexe le nuage de points associé à la série statistique \\((x_i, y_i)\\).\n2) Calculer le coefficient de corrélation linéaire \\(r\\) de la série \\((x_i, y_i)\\) et interpréter le résultat.\n\nPartie B - Ajustement affine\n1) Établir l'équation réduite \\(y = ax + b\\) de la droite d'ajustement affine de \\(y\\) en \\(x\\) obtenue par la méthode des moindres carrés.\n2) Déterminer les moyennes \\(\\bar{x}\\) et \\(\\bar{y}\\) de la série \\((x_i, y_i)\\). Justifier la réponse.\n\nPartie C - Interprétation\n1) À partir de la droite d'ajustement affine trouvée en Partie B, estimer le revenu annuel pour une personne ayant 8 ans d'études. Justifier votre réponse.",
+        "failed_gate_details": {
+          "length": {
+            "n_questions": 5,
+            "n_words": 204,
+            "min_questions": 6,
+            "min_words": 130
+          },
+          "closed_world": {
+            "problems": [
+              "references a figure/table/tree ('ci-dessous') that is not included in the statement"
+            ]
+          }
+        }
+      },
+      {
+        "attempt": 3,
+        "stage": "repair",
+        "accepted": false,
+        "rejection_reason": "consistency; length; bac_structure; closed_world",
+        "statement": "Une étude économique a été réalisée sur la relation entre le nombre d'années d'études d'une population et son revenu annuel. Les données recueillies sont présentées dans le tableau suivant, où \\(x_i\\) représente le nombre d'années d'études et \\(y_i\\) le revenu annuel en milliers de dinars. On considère la série statistique \\((x_i, y_i)\\) définie par les couples \\((1,0)\\), \\((2,-3)\\), \\((3,-2)\\), \\((6,-6)\\), \\((10,-10)\\).\n\nDans la suite, on arrondira les résultats aux centièmes près.",
+        "failed_gate_details": {
+          "consistency": {
+            "missing_anchors": [
+              "y = a x + b"
+            ],
+            "semantic_matches": []
+          },
+          "length": {
+            "n_questions": 6,
+            "n_words": 85,
+            "min_questions": 6,
+            "min_words": 130
+          },
+          "bac_structure": {
+            "has_parts": false,
+            "progression_cues": 0,
+            "has_synthesis": false
+          },
+          "closed_world": {
+            "problems": [
+              "references a figure/table/tree ('ci-dessous') that is not included in the statement"
+            ]
+          }
+        }
+      }
+    ],
+    "claims_checked": null,
+    "claims_problems": []
+  },
+  {
+    "couple": 3,
+    "section": "sciences-experimentales",
+    "topic": "Analyse — fonctions réciproques et bijection",
+    "arm": "baseline",
+    "lang": "fr",
+    "status": "ACCEPTED",
+    "verified": true,
+    "attempts": 3,
+    "first_attempt_ok": false,
+    "repairs": 0,
+    "repair_success": 0,
+    "first_failure": "length",
+    "latency_s": 560.6,
+    "statement": "On considère la fonction \\(f\\) définie pour tout \\(x \\in \\mathbb{R}\\) par \\(f(x) = 4x^3 - 3\\). Cette fonction est utilisée dans diverses applications scientifiques, notamment dans la modélisation de phénomènes physiques. Dans cette étude, nous allons analyser les propriétés de cette fonction et de sa bijection réciproque.\n\nPartie A - Étude de la fonction \\(f\\)\n\n1) a) Montrer que \\(f\\) est continue sur \\(\\mathbb{R}\\).\n\nb) Montrer que \\(f\\) est strictement croissante sur \\(\\mathbb{R}\\).\n\nc) En déduire que \\(f\\) réalise une bijection de \\(\\mathbb{R}\\) sur un intervalle \\(J\\) que l'on précisera.\n\nPartie B - Fonction réciproque\n\n2) a) Préciser l'expression de \\(f^{-1}(x)\\).\n\nb) Montrer que \\(f^{-1}\\) est également strictement croissante sur \\(J\\).\n\nc) Calculer \\(f^{-1}(105)\\).\n\nPartie C - Interprétation géométrique\n\n3) a) Tracer la courbe représentative de \\(f\\) et de \\(f^{-1}\\) dans un même repère orthogonal.\n\nb) Déterminer les coordonnées du point d'intersection entre la courbe de \\(f\\) et celle de \\(f^{-1}\\).\n\nc) Expliquer pourquoi ces courbes sont symétriques par rapport à la droite d'équation \\(y = x\\).",
+    "statement_lang": "fr",
+    "attempts_log": [
+      {
+        "attempt": 1,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "length",
+        "statement": "On considère la fonction \\(f\\) définie pour tout \\(x \\in [0\\,;\\,+\\infty[\\) par \\(f(x) = 4 x^{2} - 2\\). Cette fonction est utilisée pour modéliser la croissance d'une population de bactéries dans un milieu de culture. La variable \\(x\\) représente le temps en heures depuis le début de l'expérience, et \\(f(x)\\) représente la taille de la population en unités logaritmiques.\n\nPartie A - Étude de la fonction \\(f\\)\n1) Montrer que \\(f\\) est continue et strictement croissante sur \\([0\\,;\\,+\\infty[\\).\n2) En déduire que \\(f\\) réalise une bijection de \\([0\\,;\\,+\\infty[\\) sur un intervalle \\(J\\) que l'on précisera.\n\nPartie B - Fonction réciproque\n3) Déterminer l'expression de la fonction réciproque \\(f^{-1}\\) de \\(f\\).\n4) Calculer \\(f^{-1}(34)\\). Interpréter ce résultat dans le contexte de l'expérience.",
+        "failed_gate_details": {
+          "length": {
+            "n_questions": 4,
+            "n_words": 131,
+            "min_questions": 6,
+            "min_words": 130
+          }
+        }
+      },
+      {
+        "attempt": 2,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "length",
+        "statement": "On considère une entreprise qui fabrique des composants électroniques. La production quotidienne de ces composants est modélisée par la fonction \\(f\\) définie sur \\(\\mathbb{R}\\) par \\(f(x) = 2x\\), où \\(x\\) représente le nombre de heures de travail consacrées à la production et \\(f(x)\\) le nombre de composants produits en milliers.\n\nPartie A - Étude de la fonction \\(f\\)\n\n1. Montrer que \\(f\\) est une fonction strictement croissante sur \\(\\mathbb{R}\\).\n\n2. Justifier que \\(f\\) réalise une bijection de \\(\\mathbb{R}\\) sur un intervalle \\(J\\) que l'on précisera.\n\nPartie B - Fonction réciproque\n\n3. Trouver l'expression de la fonction réciproque \\(f^{-1}\\) de \\(f\\).\n\n4. Montrer que \\(f^{-1}\\) est également une fonction strictement croissante sur \\(J\\).\n\nPartie C - Application\n\n5. Calculer \\(f^{-1}(2)\\) et interpréter le résultat dans le contexte de l'entreprise.",
+        "failed_gate_details": {
+          "length": {
+            "n_questions": 5,
+            "n_words": 136,
+            "min_questions": 6,
+            "min_words": 130
+          }
+        }
+      },
+      {
+        "attempt": 3,
+        "stage": "verify",
+        "accepted": true,
+        "rejection_reason": null,
+        "statement": "On considère la fonction \\(f\\) définie pour tout \\(x \\in \\mathbb{R}\\) par \\(f(x) = 4x^3 - 3\\). Cette fonction est utilisée dans diverses applications scientifiques, notamment dans la modélisation de phénomènes physiques. Dans cette étude, nous allons analyser les propriétés de cette fonction et de sa bijection réciproque.\n\nPartie A - Étude de la fonction \\(f\\)\n\n1) a) Montrer que \\(f\\) est continue sur \\(\\mathbb{R}\\).\n\nb) Montrer que \\(f\\) est strictement croissante sur \\(\\mathbb{R}\\).\n\nc) En déduire que \\(f\\) réalise une bijection de \\(\\mathbb{R}\\) sur un intervalle \\(J\\) que l'on précisera.\n\nPartie B - Fonction réciproque\n\n2) a) Préciser l'expression de \\(f^{-1}(x)\\).\n\nb) Montrer que \\(f^{-1}\\) est également strictement croissante sur \\(J\\).\n\nc) Calculer \\(f^{-1}(105)\\).\n\nPartie C - Interprétation géométrique\n\n3) a) Tracer la courbe représentative de \\(f\\) et de \\(f^{-1}\\) dans un même repère orthogonal.\n\nb) Déterminer les coordonnées du point d'intersection entre la courbe de \\(f\\) et celle de \\(f^{-1}\\).\n\nc) Expliquer pourquoi ces courbes sont symétriques par rapport à la droite d'équation \\(y = x\\).",
+        "failed_gate_details": {}
+      }
+    ],
+    "claims_checked": 1,
+    "claims_problems": []
+  },
+  {
+    "couple": 3,
+    "section": "sciences-experimentales",
+    "topic": "Analyse — fonctions réciproques et bijection",
+    "arm": "full",
+    "lang": "fr",
+    "status": "ACCEPTED",
+    "verified": true,
+    "attempts": 1,
+    "first_attempt_ok": true,
+    "repairs": 1,
+    "repair_success": 1,
+    "first_failure": "consistency; length",
+    "latency_s": 275.8,
+    "statement": "On considère la fonction \\( f : \\mathbb{R} \\to \\mathbb{R}\\), définie par \\( x \\mapsto 4 x + 2 \\). Cette fonction est utilisée pour modéliser la transformation d'une certaine grandeur physique en une autre. Dans ce contexte, nous allons étudier les propriétés de cette fonction et de sa bijection réciproque.\n\n\\textbf{Partie A - Étude de la fonction \\(f\\)}\n\n1) Montrer que \\(f\\) est une fonction croissante sur \\(\\mathbb{R}\\).\n\n2) Montrer que \\(f\\) est une bijection de \\(\\mathbb{R}\\) sur un intervalle \\(J\\) que l'on précisera.\n\n\\textbf{Partie B - Fonction réciproque}\n\n3) Préciser l'expression de \\(f^{-1}(x)\\).\n\n4) Montrer que \\(f^{-1}\\) est également une bijection de \\(J\\) sur \\(\\mathbb{R}\\).\n\n\\textbf{Partie C - Application}\n\n5) Déterminer \\(f^{-1}(14)\\). On donnera la valeur exacte.\n\n6) Calculer \\(f(f^{-1}(14))\\) et interpréter le résultat.",
+    "statement_lang": "fr",
+    "attempts_log": [
+      {
+        "attempt": 1,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "consistency; length",
+        "statement": "On considère la fonction \\(f : \\mathbb{R} \\to \\mathbb{R}\\), définie par \\(f(x) = 4x + 2\\). Cette fonction est utilisée pour modéliser la transformation d'une certaine grandeur physique en une autre. Dans ce contexte, nous allons étudier les propriétés de cette fonction et de sa bijection réciproque.\n\n\\textbf{Partie A - Étude de la fonction \\(f\\)}\n\n1) Montrer que \\(f\\) est une fonction croissante sur \\(\\mathbb{R}\\).\n\n2) Montrer que \\(f\\) est une bijection de \\(\\mathbb{R}\\) sur un intervalle \\(J\\) que l'on précisera.\n\n\\textbf{Partie B - Fonction réciproque}\n\n3) Préciser l'expression de \\(f^{-1}(x)\\).\n\n4) Montrer que \\(f^{-1}\\) est également une bijection de \\(J\\) sur \\(\\mathbb{R}\\).\n\n\\textbf{Partie C - Application}\n\n5) Déterminer \\(f^{-1}(14)\\). On donnera la valeur exacte.",
+        "failed_gate_details": {
+          "consistency": {
+            "missing_anchors": [
+              "x \\mapsto 4 x + 2"
+            ],
+            "semantic_matches": []
+          },
+          "length": {
+            "n_questions": 5,
+            "n_words": 126,
+            "min_questions": 6,
+            "min_words": 130
+          }
+        }
+      },
+      {
+        "attempt": 1,
+        "stage": "repair",
+        "accepted": true,
+        "rejection_reason": null,
+        "statement": "On considère la fonction \\( f : \\mathbb{R} \\to \\mathbb{R}\\), définie par \\( x \\mapsto 4 x + 2 \\). Cette fonction est utilisée pour modéliser la transformation d'une certaine grandeur physique en une autre. Dans ce contexte, nous allons étudier les propriétés de cette fonction et de sa bijection réciproque.\n\n\\textbf{Partie A - Étude de la fonction \\(f\\)}\n\n1) Montrer que \\(f\\) est une fonction croissante sur \\(\\mathbb{R}\\).\n\n2) Montrer que \\(f\\) est une bijection de \\(\\mathbb{R}\\) sur un intervalle \\(J\\) que l'on précisera.\n\n\\textbf{Partie B - Fonction réciproque}\n\n3) Préciser l'expression de \\(f^{-1}(x)\\).\n\n4) Montrer que \\(f^{-1}\\) est également une bijection de \\(J\\) sur \\(\\mathbb{R}\\).\n\n\\textbf{Partie C - Application}\n\n5) Déterminer \\(f^{-1}(14)\\). On donnera la valeur exacte.\n\n6) Calculer \\(f(f^{-1}(14))\\) et interpréter le résultat.",
+        "failed_gate_details": {}
+      }
+    ],
+    "claims_checked": 0,
+    "claims_problems": []
+  },
+  {
+    "couple": 4,
+    "section": "sciences-informatiques",
+    "topic": "Géométrie — nombres complexes",
+    "arm": "baseline",
+    "lang": "fr",
+    "status": "ACCEPTED",
+    "verified": true,
+    "attempts": 1,
+    "first_attempt_ok": true,
+    "repairs": 0,
+    "repair_success": 0,
+    "first_failure": null,
+    "latency_s": 304.7,
+    "statement": "Soit $z_1 = 3 - i$ et $z_2 = i$. Le plan complexe est muni d'un repère orthonormé direct $(O, \\vec{u}, \\vec{v})$. On considère les points $A$ et $B$ d'affixes respectives $z_1$ et $z_2$.\n\nPartie A : Étude des affixes et des symétries\n1) Calculer l'affixe $z$ du point $C$, image du point $A$ par la rotation de centre $O$ et d'angle $\\frac{\\pi}{2}$ dans le sens trigonométrique.\n2) Calculer l'affixe $w$ du point $D$, image du point $B$ par la symétrie axiale d'axe $(OA)$.\n\nPartie B : Interprétation géométrique\n3) Montrer que le quadrilatère $ABDC$ est un losange.\n4) Calculer le module de $z$ et de $w$.\n\nPartie C : Division complexe\n5) Soit $z = z_1 \\div z_2$. Donner $z$ sous forme algébrique $a + i\\,b$. Détailler les calculs.\n6) En déduire que le point $E$, d'affixe $z$, est le milieu du segment $[AD]$.\n7) Calculer le module de $z$ et interpréter géométriquement ce résultat.",
+    "statement_lang": "fr",
+    "attempts_log": [
+      {
+        "attempt": 1,
+        "stage": "verify",
+        "accepted": true,
+        "rejection_reason": null,
+        "statement": "Soit $z_1 = 3 - i$ et $z_2 = i$. Le plan complexe est muni d'un repère orthonormé direct $(O, \\vec{u}, \\vec{v})$. On considère les points $A$ et $B$ d'affixes respectives $z_1$ et $z_2$.\n\nPartie A : Étude des affixes et des symétries\n1) Calculer l'affixe $z$ du point $C$, image du point $A$ par la rotation de centre $O$ et d'angle $\\frac{\\pi}{2}$ dans le sens trigonométrique.\n2) Calculer l'affixe $w$ du point $D$, image du point $B$ par la symétrie axiale d'axe $(OA)$.\n\nPartie B : Interprétation géométrique\n3) Montrer que le quadrilatère $ABDC$ est un losange.\n4) Calculer le module de $z$ et de $w$.\n\nPartie C : Division complexe\n5) Soit $z = z_1 \\div z_2$. Donner $z$ sous forme algébrique $a + i\\,b$. Détailler les calculs.\n6) En déduire que le point $E$, d'affixe $z$, est le milieu du segment $[AD]$.\n7) Calculer le module de $z$ et interpréter géométriquement ce résultat.",
+        "failed_gate_details": {}
+      }
+    ],
+    "claims_checked": 0,
+    "claims_problems": []
+  },
+  {
+    "couple": 4,
+    "section": "sciences-informatiques",
+    "topic": "Géométrie — nombres complexes",
+    "arm": "full",
+    "lang": "fr",
+    "status": "ACCEPTED",
+    "verified": true,
+    "attempts": 1,
+    "first_attempt_ok": true,
+    "repairs": 0,
+    "repair_success": 0,
+    "first_failure": null,
+    "latency_s": 352.9,
+    "statement": "On considère l'équation \\(z^2 + 9 = 0\\) dans l'ensemble \\(\\mathbb{C}\\) des nombres complexes.\n\nPartie A - Étude de l'équation\n\n1) Préciser l'ensemble des solutions de l'équation \\(z^2 + 9 = 0\\) dans \\(\\mathbb{C}\\).\n\nPartie B - Interprétation géométrique\n\n2) Soit \\(M\\) un point du plan complexe d'affixe \\(z\\). Déterminer l'ensemble des points \\(M\\) tels que \\(z\\) soit une solution de l'équation \\(z^2 + 9 = 0\\).\n\nPartie C - Applications\n\n3) Dans le plan complexe muni d'un repère orthonormé direct \\((O, \\vec{u}, \\vec{v})\\), on considère les points \\(A\\) et \\(B\\) d'affixes respectives \\(3i\\) et \\(-3i\\).\n\na) Placer les points \\(A\\) et \\(B\\) dans le repère.\n\nb) Montrer que les points \\(A\\) et \\(B\\) sont symétriques par rapport à l'origine du repère.\n\nc) Soit \\(C\\) un point du plan complexe d'affixe \\(z\\). Montrer que \\(z\\) est une solution de l'équation \\(z^2 + 9 = 0\\) si et seulement si \\(C\\) appartient au cercle de centre \\(O\\) et de rayon \\(3\\).\n\nd) Soit \\(D\\) un point du plan complexe tel que \\(|z_D| = 3\\). Montrer que \\(D\\) est l'image d'un des points \\(A\\) ou \\(B\\) par une rotation d'angle \\(\\theta\\) autour de l'origine du repère.",
+    "statement_lang": "fr",
+    "attempts_log": [
+      {
+        "attempt": 1,
+        "stage": "verify",
+        "accepted": true,
+        "rejection_reason": null,
+        "statement": "On considère l'équation \\(z^2 + 9 = 0\\) dans l'ensemble \\(\\mathbb{C}\\) des nombres complexes.\n\nPartie A - Étude de l'équation\n\n1) Préciser l'ensemble des solutions de l'équation \\(z^2 + 9 = 0\\) dans \\(\\mathbb{C}\\).\n\nPartie B - Interprétation géométrique\n\n2) Soit \\(M\\) un point du plan complexe d'affixe \\(z\\). Déterminer l'ensemble des points \\(M\\) tels que \\(z\\) soit une solution de l'équation \\(z^2 + 9 = 0\\).\n\nPartie C - Applications\n\n3) Dans le plan complexe muni d'un repère orthonormé direct \\((O, \\vec{u}, \\vec{v})\\), on considère les points \\(A\\) et \\(B\\) d'affixes respectives \\(3i\\) et \\(-3i\\).\n\na) Placer les points \\(A\\) et \\(B\\) dans le repère.\n\nb) Montrer que les points \\(A\\) et \\(B\\) sont symétriques par rapport à l'origine du repère.\n\nc) Soit \\(C\\) un point du plan complexe d'affixe \\(z\\). Montrer que \\(z\\) est une solution de l'équation \\(z^2 + 9 = 0\\) si et seulement si \\(C\\) appartient au cercle de centre \\(O\\) et de rayon \\(3\\).\n\nd) Soit \\(D\\) un point du plan complexe tel que \\(|z_D| = 3\\). Montrer que \\(D\\) est l'image d'un des points \\(A\\) ou \\(B\\) par une rotation d'angle \\(\\theta\\) autour de l'origine du repère.",
+        "failed_gate_details": {}
+      }
+    ],
+    "claims_checked": 0,
+    "claims_problems": []
+  },
+  {
+    "couple": 5,
+    "section": "sciences-techniques",
+    "topic": "Probabilités — loi exponentielle",
+    "arm": "baseline",
+    "lang": "fr",
+    "status": "REJECTED",
+    "verified": false,
+    "attempts": 3,
+    "first_attempt_ok": false,
+    "repairs": 0,
+    "repair_success": 0,
+    "first_failure": "consistency; length",
+    "latency_s": 154.7,
+    "statement": "",
+    "statement_lang": null,
+    "attempts_log": [
+      {
+        "attempt": 1,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "consistency; length",
+        "statement": "Une entreprise fabrique des composants électroniques dont la durée de vie est modélisée par une loi exponentielle. La durée de vie \\(X\\) (en années) d'un composant suit une loi exponentielle de paramètre \\(\\lambda = \\frac{3}{4}\\).\n\nPartie A : Étude de la durée de vie\n\n1) Calculer la probabilité que le composant fonctionne pendant moins d'une année.\n2) Déterminer la probabilité que le composant fonctionne pendant plus d'une année.\n\nPartie B : Exploitation des résultats\n\n3) Calculer l'espérance de la durée de vie du composant. Interpréter ce résultat.",
+        "failed_gate_details": {
+          "consistency": {
+            "missing_anchors": [
+              "P(X \\le 1)"
+            ],
+            "semantic_matches": []
+          },
+          "length": {
+            "n_questions": 3,
+            "n_words": 90,
+            "min_questions": 4,
+            "min_words": 80
+          }
+        }
+      },
+      {
+        "attempt": 2,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "consistency; length",
+        "statement": "Une entreprise fabrique des composants électroniques dont la durée de vie \\(X\\) (en années) suit une loi exponentielle de paramètre \\(\\lambda = \\frac{5}{4}\\).\n\nPartie A : Étude de la durée de vie\n\n1) Calculer la probabilité que le composant fonctionne pendant au maximum \\(2\\) ans.\n\n2) Calculer la probabilité que le composant fonctionne pendant plus de \\(2\\) ans.\n\nPartie B : Interprétation statistique\n\n3) Déterminer l'espérance de la durée de vie du composant. Interpréter ce résultat.",
+        "failed_gate_details": {
+          "consistency": {
+            "missing_anchors": [
+              "P(X \\le 2)"
+            ],
+            "semantic_matches": []
+          },
+          "length": {
+            "n_questions": 3,
+            "n_words": 76,
+            "min_questions": 4,
+            "min_words": 80
+          }
+        }
+      },
+      {
+        "attempt": 3,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "consistency; length",
+        "statement": "Une entreprise produit des composants électroniques dont la durée de vie, en années, est modélisée par une variable aléatoire \\(X\\) suivant une loi exponentielle de paramètre \\(\\lambda = \\frac{3}{5}\\).\n\nPartie A : Étude de la durée de vie des composants\n\n1) Calculer la probabilité que la durée de vie d'un composant soit inférieure ou égale à 1 an.\n\n2) En déduire la probabilité que la durée de vie d'un composant soit supérieure à 1 an.\n\nPartie B : Exploitation des résultats\n\n3) Déterminer l'espérance de la durée de vie des composants. On donnera la valeur exacte.",
+        "failed_gate_details": {
+          "consistency": {
+            "missing_anchors": [
+              "P(X \\le 1)"
+            ],
+            "semantic_matches": []
+          },
+          "length": {
+            "n_questions": 3,
+            "n_words": 98,
+            "min_questions": 4,
+            "min_words": 80
+          }
+        }
+      }
+    ],
+    "claims_checked": null,
+    "claims_problems": []
+  },
+  {
+    "couple": 5,
+    "section": "sciences-techniques",
+    "topic": "Probabilités — loi exponentielle",
+    "arm": "full",
+    "lang": "fr",
+    "status": "ACCEPTED",
+    "verified": true,
+    "attempts": 2,
+    "first_attempt_ok": false,
+    "repairs": 2,
+    "repair_success": 1,
+    "first_failure": "consistency; length",
+    "latency_s": 339.3,
+    "statement": "Une entreprise fabrique des composants électroniques dont la durée de vie, en années, est modélisée par une variable aléatoire X suivant une loi exponentielle de paramètre \\(\\lambda = \\frac{5}{2}\\).\n\nPartie A : Étude de la durée de vie des composants\n\n1) Calculer la probabilité que le composant fonctionne pendant moins de 2 ans, c'est-à-dire calculer \\(P(X \\le 2)\\).\n\n2) En déduire la probabilité que le composant fonctionne pendant plus de 2 ans, c'est-à-dire calculer \\(P(X > 2)\\).\n\n3) Calculer la probabilité que le composant fonctionne entre 1 et 3 ans.\n\nPartie B : Interprétation statistique\n\n4) Donner l'espérance de la durée de vie du composant.",
+    "statement_lang": "fr",
+    "attempts_log": [
+      {
+        "attempt": 1,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "consistency; length",
+        "statement": "Une entreprise fabrique des composants électroniques dont la durée de vie, en années, est modélisée par une variable aléatoire \\(X\\) suivant une loi exponentielle de paramètre \\(\\lambda = \\frac{3}{5}\\).\n\nPartie A - Étude de la durée de vie\n\n1. Calculer la probabilité que le composant fonctionne pendant au maximum 3 ans, c'est-à-dire \\(P(X \\leq 3)\\).\n\n2. En déduire la probabilité que le composant fonctionne pendant plus de 3 ans, c'est-à-dire \\(P(X > 3)\\).\n\nPartie B - Interprétation de l'espérance\n\n3. Préciser l'espérance de la durée de vie du composant, notée \\(E(X)\\).",
+        "failed_gate_details": {
+          "consistency": {
+            "missing_anchors": [
+              "P(X \\le 3)"
+            ],
+            "semantic_matches": []
+          },
+          "length": {
+            "n_questions": 3,
+            "n_words": 100,
+            "min_questions": 4,
+            "min_words": 80
+          }
+        }
+      },
+      {
+        "attempt": 1,
+        "stage": "repair",
+        "accepted": false,
+        "rejection_reason": "consistency",
+        "statement": "Une entreprise fabrique des composants électroniques dont la durée de vie, en années, est modélisée par une variable aléatoire X suivant une loi exponentielle de paramètre \\(\\lambda = \\frac{3}{5}\\).\n\nPartie A - Étude de la durée de vie\n\n1. Calculer la probabilité que le composant fonctionne pendant au maximum 3 ans, c'est-à-dire \\(P(X \\leq 3)\\).\n\n2. En déduire la probabilité que le composant fonctionne pendant plus de 3 ans, c'est-à-dire \\(P(X > 3)\\).\n\n3. Calculer la probabilité que le composant fonctionne entre 2 et 4 ans, c'est-à-dire \\(P(2 < X < 4)\\).\n\nPartie B - Interprétation de l'espérance\n\n4. Préciser l'espérance de la durée de vie du composant, notée \\(E(X)\\).",
+        "failed_gate_details": {
+          "consistency": {
+            "missing_anchors": [
+              "P(X \\le 3)"
+            ],
+            "semantic_matches": []
+          }
+        }
+      },
+      {
+        "attempt": 2,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "consistency; length",
+        "statement": "Une entreprise fabrique des composants électroniques dont la durée de vie, en années, est modélisée par une variable aléatoire \\(X\\) suivant une loi exponentielle de paramètre \\(\\lambda = \\frac{5}{2}\\).\n\nPartie A : Étude de la durée de vie des composants\n\n1) Calculer la probabilité que le composant fonctionne pendant moins de 2 ans.\n\n2) En déduire la probabilité que le composant fonctionne pendant plus de 2 ans.\n\nPartie B : Interprétation statistique\n\n3) Donner l'espérance de la durée de vie du composant.",
+        "failed_gate_details": {
+          "consistency": {
+            "missing_anchors": [
+              "P(X \\le 2)"
+            ],
+            "semantic_matches": []
+          },
+          "length": {
+            "n_questions": 3,
+            "n_words": 82,
+            "min_questions": 4,
+            "min_words": 80
+          }
+        }
+      },
+      {
+        "attempt": 2,
+        "stage": "repair",
+        "accepted": true,
+        "rejection_reason": null,
+        "statement": "Une entreprise fabrique des composants électroniques dont la durée de vie, en années, est modélisée par une variable aléatoire X suivant une loi exponentielle de paramètre \\(\\lambda = \\frac{5}{2}\\).\n\nPartie A : Étude de la durée de vie des composants\n\n1) Calculer la probabilité que le composant fonctionne pendant moins de 2 ans, c'est-à-dire calculer \\(P(X \\le 2)\\).\n\n2) En déduire la probabilité que le composant fonctionne pendant plus de 2 ans, c'est-à-dire calculer \\(P(X > 2)\\).\n\n3) Calculer la probabilité que le composant fonctionne entre 1 et 3 ans.\n\nPartie B : Interprétation statistique\n\n4) Donner l'espérance de la durée de vie du composant.",
+        "failed_gate_details": {}
+      }
+    ],
+    "claims_checked": 0,
+    "claims_problems": []
+  },
+  {
+    "couple": 6,
+    "section": "economie-et-gestion",
+    "topic": "Analyse — fonction exponentielle",
+    "arm": "baseline",
+    "lang": "fr",
+    "status": "REJECTED",
+    "verified": false,
+    "attempts": 3,
+    "first_attempt_ok": false,
+    "repairs": 0,
+    "repair_success": 0,
+    "first_failure": "llm_json_parse_failed",
+    "latency_s": 585.0,
+    "statement": "",
+    "statement_lang": null,
+    "attempts_log": [
+      {
+        "attempt": 1,
+        "stage": "llm_parse",
+        "rejection_reason": "llm_json_parse_failed",
+        "raw_snippet": "{\n  \"exercise_statement\": \"Soit \\\\(f\\\\) la fonction définie sur \\\\(\\\\mathbb{R}\\\\) par \\\\(f(x) = x^{2} e^{x}\\\\). On désigne par \\\\((C_f)\\\\) sa courbe représentative dans un repère orthonormé du plan.\\\\n\\\\n\\\\textbf{Partie A : Étude de la fonction \\\\(f\\\\)}\\\\n\\\\n1) a) Justifier que \\\\(\\\\lim_{x\\\\to-\\\\infty} f(x) = 0\\\\) et interpréter graphiquement ce résultat.\\\\n\\\\nb) Déterminer \\\\(\\\\lim_{x\\\\to+\\\\infty"
+      },
+      {
+        "attempt": 2,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "length",
+        "statement": "Une entreprise produit un certain type de biens dont le coût total de production est modélisé par la fonction \\(C(x) = e^{2x} - 11e^x + 30\\), où \\(x\\) représente le nombre de biens produits. On cherche à déterminer les niveaux de production \\(x\\) pour lesquels le coût total de production est nul.\n\n\\textbf{Partie A - Étude préliminaire}\n\n1) Montrer que résoudre l'équation \\(C(x) = 0\\) revient à résoudre l'équation \\(e^{2x} - 11e^x + 30 = 0\\).\n\n2) Soit \\(y = e^x\\). Exprimer l'équation précédente en fonction de \\(y\\).\n\n\\textbf{Partie B - Résolution de l'équation}\n\n3) Résoudre dans \\(\\mathbb{R}\\) l'équation quadratique obtenue en Partie A, question 2).\n\n4) Retrouver les valeurs de \\(x\\) correspondant aux solutions trouvées en Partie B, question 3).\n\n\\textbf{Partie C - Interprétation économique}\n\n5) Interpréter les résultats obtenus en termes de niveau de production pour lesquels le coût total de production est nul.",
+        "failed_gate_details": {
+          "length": {
+            "n_questions": 5,
+            "n_words": 151,
+            "min_questions": 6,
+            "min_words": 130
+          }
+        }
+      },
+      {
+        "attempt": 3,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "consistency",
+        "statement": "Une entreprise produit des biens selon un modèle économique où la quantité de biens produits décroît exponentiellement avec le temps en raison de facteurs de dégradation et d'usure. On considère une fonction \\(h\\) définie sur \\(\\mathbb{R}\\) par \\(h(t) = e^{-t}\\), où \\(t\\) représente le temps en années depuis le début de la production. Cette fonction \\(h\\) modélise la fraction de biens restants par rapport à la quantité initiale produite.\n\nPartie A : Étude de la fonction \\(h\\)\n\n1) a) Justifier que \\(\\lim_{t \\to -\\infty} h(t) = +\\infty\\).\n\nb) Déterminer \\(\\lim_{t \\to +\\infty} h(t)\\).\n\n2) a) Montrer que la fonction \\(h\\) est dérivable sur \\(\\mathbb{R}\\) et donner l'expression de sa dérivée \\(h'\\).\n\nb) Dresser le tableau de variations de la fonction \\(h\\).\n\nPartie B : Interprétation économique\n\n3) a) Interpréter graphiquement le résultat obtenu à la question 1.b).\n\nb) À partir de la dérivée de \\(h\\), déterminer le moment où la production commence à diminuer de manière significative.\n\nPartie C : Intégration et aire sous la courbe\n\n4) a) Calculer \\(\\int_0^1 h(t) \\, dt\\).\n\nb) Interpréter ce calcul dans le contexte économique de l'entreprise.\n\nc) Calculer \\(\\int_0^{+\\infty} h(t) \\, dt\\).\n\nd) Interpréter ce calcul dans le contexte économique de l'entreprise.",
+        "failed_gate_details": {
+          "consistency": {
+            "missing_anchors": [
+              "\\displaystyle\\lim_{x \\to +\\infty} e^{- x}"
+            ],
+            "semantic_matches": []
+          }
+        }
+      }
+    ],
+    "claims_checked": null,
+    "claims_problems": []
+  },
+  {
+    "couple": 6,
+    "section": "economie-et-gestion",
+    "topic": "Analyse — fonction exponentielle",
+    "arm": "full",
+    "lang": "fr",
+    "status": "ACCEPTED",
+    "verified": true,
+    "attempts": 3,
+    "first_attempt_ok": false,
+    "repairs": 2,
+    "repair_success": 0,
+    "first_failure": "consistency",
+    "latency_s": 788.5,
+    "statement": "Soit $f$ la fonction définie sur $\\mathbb{R}$ par $f(x) = x^{2} + e^{3 x}$. On désigne par $(C_f)$ sa courbe représentative dans un repère orthonormé du plan.\n\nPartie A - Étude de la fonction $f$\n\n1) a) Montrer que $f$ est dérivable sur $\\mathbb{R}$.\n   b) Calculer $f'(x)$.\n\n2) a) Déterminer les limites de $f$ en $-\\infty$ et $+\\infty$.\n   b) En déduire les branches infinies de $(C_f)$.\n\nPartie B - Variations et extremums de la fonction $f$\n\n3) a) Dresser le tableau de variations de $f$.\n   b) En déduire les extremums locaux de $f$.\n\nPartie C - Étude de la courbe $(C_f)$\n\n4) a) Montrer que la tangente $(T)$ à $(C_f)$ au point d'abscisse $0$ a pour équation $y = 3x + 1$.\n   b) Tracer la courbe $(C_f)$ et la tangente $(T)$ dans un repère orthonormé.\n\n5) Soit $a > 0$.\n   a) Montrer que $f(a) > 0$.\n   b) En déduire que $(C_f)$ ne coupe pas l'axe des abscisses.\n\nPartie D - Intégration\n\n6) a) Montrer que $f$ admet une primitive $F$ sur $\\mathbb{R}$.\n   b) Déterminer une expression possible de $F(x)$.\n\n7) Calculer $\\int_{0}^{1} f(x) \\, dx$.",
+    "statement_lang": "fr",
+    "attempts_log": [
+      {
+        "attempt": 1,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "consistency",
+        "statement": "Une entreprise produit des articles selon un modèle économique basé sur la demande et la production. La demande en articles est modélisée par une fonction exponentielle. On considère la fonction \\(f\\) définie sur \\(\\mathbb{R}\\) par \\(f(x) = e^{2x} - 7e^x + 12\\).\n\nPartie A - Étude de la fonction \\(f\\)\n\n1) Montrer que \\(f(x)\\) peut être factorisée sous la forme \\(f(x) = (e^x - 3)(e^x - 4)\\).\n\n2) Déterminer les valeurs de \\(x\\) pour lesquelles \\(f(x) = 0\\).\n\n3) Étudier le signe de \\(f(x)\\) suivant les valeurs de \\(x\\).\n\nPartie B - Interprétation économique\n\n4) Dans le contexte de l'entreprise, quelle est la signification des valeurs de \\(x\\) trouvées à la question 2 ?\n\n5) Quelle est la conséquence sur la demande lorsque \\(x < \\ln 3\\) ?\n\n6) Quelle est la conséquence sur la demande lorsque \\(x > \\ln 4\\) ?\n\nPartie C - Intégration et aire\n\n7) Calculer l'intégrale \\(\\int_{\\ln 3}^{\\ln 4} f(x)\\,dx\\).\n\n8) Interpréter géométriquement le résultat de la question 7.",
+        "failed_gate_details": {
+          "consistency": {
+            "missing_anchors": [
+              "e^{2x} - 7\\,e^{x} + 12 = 0"
+            ],
+            "semantic_matches": []
+          }
+        }
+      },
+      {
+        "attempt": 1,
+        "stage": "repair",
+        "accepted": false,
+        "rejection_reason": "consistency",
+        "statement": "Une entreprise produit des articles selon un modèle économique basé sur la demande et la production. La demande en articles est modélisée par une fonction exponentielle. On considère la fonction \\(f\\) définie sur \\(\\mathbb{R}\\) par \\(f(x) = e^{2x} - 7\\,e^{x} + 12\\).\n\nPartie A - Étude de la fonction \\(f\\)\n\n1) Montrer que \\(f(x)\\) peut être factorisée sous la forme \\(f(x) = (e^x - 3)(e^x - 4)\\).\n2) Déterminer les valeurs de \\(x\\) pour lesquelles \\(f(x) = 0\\).\n3) Étudier le signe de \\(f(x)\\) suivant les valeurs de \\(x\\).\n\nPartie B - Interprétation économique\n\n4) Dans le contexte de l'entreprise, quelle est la signification des valeurs de \\(x\\) trouvées à la question 2 ?\n5) Quelle est la conséquence sur la demande lorsque \\(x < \\ln 3\\) ?\n6) Quelle est la conséquence sur la demande lorsque \\(x > \\ln 4\\) ?\n\nPartie C - Intégration et aire\n\n7) Calculer l'intégrale \\(\\int_{\\ln 3}^{\\ln 4} f(x)\\,dx\\).\n8) Interpréter géométriquement le résultat de la question 7.",
+        "failed_gate_details": {
+          "consistency": {
+            "missing_anchors": [
+              "e^{2x} - 7\\,e^{x} + 12 = 0"
+            ],
+            "semantic_matches": []
+          }
+        }
+      },
+      {
+        "attempt": 2,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "consistency",
+        "statement": "Une entreprise produit des biens dont le coût marginal est modélisé par la fonction \\( f(x) = x e^{-x} \\), où \\( x \\) représente la quantité produite en milliers d'unités. On désigne par \\( (C_f) \\) la courbe représentative de cette fonction dans un repère orthonormé.\n\nPartie A - Étude de la fonction \\( f \\)\n1) Déterminer le domaine de définition de la fonction \\( f \\).\n2) Calculer \\( f'(x) \\), la dérivée de \\( f \\).\n3) Établir le tableau de variations de \\( f \\) en utilisant \\( f'(x) \\).\n4) Déterminer les limites de \\( f \\) en \\( -\\infty \\) et en \\( +\\infty \\).\n\nPartie B - Interprétation économique\n5) Quelle est la limite de \\( f(x) \\) lorsque \\( x \\) tend vers \\( +\\infty \\) ? Que représente cette limite dans le contexte de l'entreprise ?\n6) À partir du tableau de variations de \\( f \\), déterminer le nombre de biens pour lequel le coût marginal est minimal.\n7) Calculer la valeur minimale du coût marginal.\n\nPartie C - Intégration\n8) Montrer que \\( F(x) = - (x + 1) e^{-x} \\) est une primitive de \\( f \\).\n9) Calculer l'intégrale \\( \\int_{0}^{a} f(x) \\, dx \\) où \\( a > 0 \\).\n10) Interpréter graphiquement et économiquement le résultat de la question précédente.",
+        "failed_gate_details": {
+          "consistency": {
+            "missing_anchors": [
+              "\\displaystyle\\lim_{x \\to +\\infty} x e^{- x}"
+            ],
+            "semantic_matches": []
+          }
+        }
+      },
+      {
+        "attempt": 2,
+        "stage": "repair",
+        "accepted": false,
+        "rejection_reason": "consistency; length",
+        "statement": "Une entreprise produit des biens dont le coût marginal est modélisé par la fonction \\( f(x) = x e^{-x} \\), où \\( x \\) représente la quantité produite en milliers d'unités. On désigne par \\( (C_f) \\) la courbe représentative de cette fonction dans un repère orthonormé.\n\nPartie A - Étude de la fonction \\( f \\)\n1) Déterminer le domaine de définition de la fonction \\( f \\).\n2) Calculer \\( f'(x) \\), la dérivée de \\( f \\).\n3) Établir le tableau de variations de \\( f \\) en utilisant \\( f'(x) \\).\n4) Déterminer les limites de \\( f \\) en \\( -\\infty \\) et en \\( +\\infty \\).\n\nPartie B - Interprétation économique\n5) Quelle est la limite de \\( f(x) \\) lorsque \\( x \\) tend vers \\( +\\infty \\) ? Que représente cette limite dans le contexte de l'entreprise ?\n6) À partir du tableau de variations de \\( f \\), déterminer le nombre de biens pour lequel le coût marginal est minimal.\n7) Calculer la valeur minimale du coût marginal.\n\nPartie C - Intégration\n8) Montrer que \\( F(x) = - (x + 1) e^{-x} \\) est une primitive de \\( f \\).\n9) Calculer l'intégrale \\( \\int_{0}^{a} f(x) \\, dx \\) où \\( a > 0 \\).\n10) Interpréter graphiquement et économiquement le résultat de la question précédente.",
+        "failed_gate_details": {
+          "consistency": {
+            "missing_anchors": [
+              "\\displaystyle\\lim_{x \\to +\\infty} x e^{- x}"
+            ],
+            "semantic_matches": []
+          },
+          "length": {
+            "n_questions": 1,
+            "n_words": 189,
+            "min_questions": 6,
+            "min_words": 130
+          }
+        }
+      },
+      {
+        "attempt": 3,
+        "stage": "verify",
+        "accepted": true,
+        "rejection_reason": null,
+        "statement": "Soit $f$ la fonction définie sur $\\mathbb{R}$ par $f(x) = x^{2} + e^{3 x}$. On désigne par $(C_f)$ sa courbe représentative dans un repère orthonormé du plan.\n\nPartie A - Étude de la fonction $f$\n\n1) a) Montrer que $f$ est dérivable sur $\\mathbb{R}$.\n   b) Calculer $f'(x)$.\n\n2) a) Déterminer les limites de $f$ en $-\\infty$ et $+\\infty$.\n   b) En déduire les branches infinies de $(C_f)$.\n\nPartie B - Variations et extremums de la fonction $f$\n\n3) a) Dresser le tableau de variations de $f$.\n   b) En déduire les extremums locaux de $f$.\n\nPartie C - Étude de la courbe $(C_f)$\n\n4) a) Montrer que la tangente $(T)$ à $(C_f)$ au point d'abscisse $0$ a pour équation $y = 3x + 1$.\n   b) Tracer la courbe $(C_f)$ et la tangente $(T)$ dans un repère orthonormé.\n\n5) Soit $a > 0$.\n   a) Montrer que $f(a) > 0$.\n   b) En déduire que $(C_f)$ ne coupe pas l'axe des abscisses.\n\nPartie D - Intégration\n\n6) a) Montrer que $f$ admet une primitive $F$ sur $\\mathbb{R}$.\n   b) Déterminer une expression possible de $F(x)$.\n\n7) Calculer $\\int_{0}^{1} f(x) \\, dx$.",
+        "failed_gate_details": {}
+      }
+    ],
+    "claims_checked": 1,
+    "claims_problems": []
+  },
+  {
+    "couple": 7,
+    "section": "lettres",
+    "topic": "Statistiques — séries à deux caractères, régression et corrélation",
+    "arm": "baseline",
+    "lang": "fr",
+    "status": "REJECTED",
+    "verified": false,
+    "attempts": 3,
+    "first_attempt_ok": false,
+    "repairs": 0,
+    "repair_success": 0,
+    "first_failure": "length",
+    "latency_s": 466.5,
+    "statement": "",
+    "statement_lang": null,
+    "attempts_log": [
+      {
+        "attempt": 1,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "length",
+        "statement": "On dispose d'une série statistique double \\((x_i, y_i)\\) représentant l'évolution du nombre de touristes étrangers en Tunisie et le nombre de nuitées hôtelières correspondantes entre 2016 et 2020. Les données sont les suivantes : pour les années 2016 à 2020, de rangs \\(x_i=1,2,3,4,5\\), les nombres de touristes étrangers (en milliers) sont respectivement \\(1\\), \\(6\\), \\(9\\), \\(10\\) et les nombres de nuitées hôtelières (en milliers) sont respectivement \\(0\\), \\(-3\\), \\(-6\\), \\(-8\\). Dans la suite, on arrondira les résultats aux centièmes si nécessaire.\n\n\\textbf{Partie A - Étude préliminaire}\n\n1) Représenter en annexe le nuage de points de la série statistique \\((x_i, y_i)\\).\n\n2) Calculer la moyenne des \\(x_i\\) et celle des \\(y_i\\). Justifier la réponse.\n\n\\textbf{Partie B - Ajustement affine}\n\n3) Calculer les coefficients \\(a\\) et \\(b\\) de la droite de régression de \\(y\\) en \\(x\\) par la méthode des moindres carrés.\n\n4) Donner l'équation de la droite de régression de \\(y\\) en \\(x\\).\n\n\\textbf{Partie C - Interprétation}\n\n5) Estimer le nombre de nuitées hôtelières en 2021 si le nombre de touristes étrangers est de \\(11\\) milliers.",
+        "failed_gate_details": {
+          "length": {
+            "n_questions": 5,
+            "n_words": 189,
+            "min_questions": 6,
+            "min_words": 130
+          }
+        }
+      },
+      {
+        "attempt": 2,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "closed_world",
+        "statement": "Une étude socio-économique a été menée sur une population de 40 individus afin d'analyser la relation entre leur âge et leur revenu mensuel. Les données collectées sont présentées dans le tableau suivant, où $x$ représente l'âge de chaque individu en années et $y$ son revenu mensuel en dinars.\n\n\\begin{center}\n\\begin{tabular}{|c|c|c|c|c|}\\hline\n$x$ & 1 & 2 & 8 & 10\n \\hline\n$y$ & -2 & -3 & -16 & -19\n \\hline\n\\end{tabular}\n\\end{center}\n\nDans la suite de cet exercice, on arrondira les résultats aux millièmes près lorsqu'il sera nécessaire.\n\n\\textbf{Partie A - Analyse des données}\n\n1) Représenter en annexe le nuage de points associé à la série statistique $(x_i, y_i)$ dans un repère orthogonal.\n\n2) Calculer la moyenne des âges $\\bar{x}$ et la moyenne des revenus $\\bar{y}$. On donnera la valeur exacte.\n\n\\textbf{Partie B - Ajustement affine}\n\n3) Établir l'équation réduite $y = ax + b$ de la droite d'ajustement affine de $y$ en $x$ obtenue par la méthode des moindres carrés.\n\n4) Placer la droite d'ajustement obtenue sur le graphique de la Partie A.\n\n\\textbf{Partie C - Interprétation}\n\n5) À partir de l'équation de la droite d'ajustement, estimer le revenu mensuel d'un individu de 15 ans.\n\n6) Interpréter le coefficient directeur de la droite d'ajustement.",
+        "failed_gate_details": {
+          "closed_world": {
+            "problems": [
+              "references a figure/table/tree ('ci-dessous') that is not included in the statement"
+            ]
+          }
+        }
+      },
+      {
+        "attempt": 3,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "closed_world",
+        "statement": "Une étude statistique a été menée sur deux caractéristiques notées $x$ et $y$. Les résultats de cette étude sont présentés dans le tableau suivant :\n\n\\begin{tabular}{|c|c|}\\hline\n$x$ & $y$\n \\hline\n1 & -1\n \\hline\n6 & -7\n \\hline\n8 & -8\n \\hline\n9 & -9\n \\hline\n11 & -13\n \\hline\\end{tabular}\n\nDans la suite, on arrondira les résultats aux trois décimales près.\n\n\\textbf{Partie A : Étude préliminaire}\n\n1) Calculer la moyenne $\\bar{x}$ des valeurs de $x$ et la moyenne $\\bar{y}$ des valeurs de $y$.\n\n2) Calculer la covariance des séries $(x_i)$ et $(y_i)$.\n\n3) Calculer le coefficient de corrélation linéaire entre les séries $(x_i)$ et $(y_i)$. Interpréter ce résultat.\n\n\\textbf{Partie B : Ajustement affine}\n\n4) Établir l'équation réduite $y = ax + b$ de la droite d'ajustement affine de $y$ en $x$. Justifier la réponse.\n\n5) Placer le point moyen $G$ et tracer la droite d'ajustement affine dans un repère orthogonal.\n\n\\textbf{Partie C : Interprétation}\n\n6) À partir de la droite d'ajustement affine, estimer la valeur de $y$ lorsque $x = 10$. Interpréter ce résultat.",
+        "failed_gate_details": {
+          "closed_world": {
+            "problems": [
+              "references a figure/table/tree ('ci-dessous') that is not included in the statement"
+            ]
+          }
+        }
+      }
+    ],
+    "claims_checked": null,
+    "claims_problems": []
+  },
+  {
+    "couple": 7,
+    "section": "lettres",
+    "topic": "Statistiques — séries à deux caractères, régression et corrélation",
+    "arm": "full",
+    "lang": "fr",
+    "status": "REJECTED",
+    "verified": false,
+    "attempts": 3,
+    "first_attempt_ok": false,
+    "repairs": 3,
+    "repair_success": 0,
+    "first_failure": "bac_structure; closed_world",
+    "latency_s": 812.8,
+    "statement": "",
+    "statement_lang": null,
+    "attempts_log": [
+      {
+        "attempt": 1,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "bac_structure; closed_world",
+        "statement": "Une étude économique a été menée sur les coûts de production et les bénéfices réalisés par une entreprise sur six périodes consécutives. Les données collectées sont présentées dans le tableau suivant :\n\n\\begin{tabular}{|c|c|}\\hline\\(x\\) & \\(y\\)\n \\hline 2 & 5\n \\hline 4 & 9\n \\hline 6 & 10\n \\hline 7 & 12\n \\hline 9 & 14\n \\hline 10 & 13\n \\hline\\end{tabular}\nDans ce tableau, \\(x\\) représente le coût de production en milliers de dinars et \\(y\\) le bénéfice réalisé en milliers de dinars.\n\n1. Représenter en annexe le nuage de points associé à la série statistique \\((x_i, y_i)\\) et justifier graphiquement qu'un ajustement affine entre \\(x\\) et \\(y\\) est approprié.\n\n2. Déterminer le point moyen \\(G(\\bar{x}, \\bar{y})\\) de la série statistique \\((x_i, y_i)\\).\n\n3. Déterminer l'équation de la droite de régression de \\(y\\) en \\(x\\) par la méthode des moindres carrés : \\(y = ax + b\\).\n\n4. En déduire la valeur de \\(a\\) et de \\(b\\) dans l'équation précédente.\n\n5. Interpréter le coefficient de corrélation entre \\(x\\) et \\(y\\).\n\n6. Estimer le bénéfice \\(y\\) lorsque le coût de production \\(x\\) est de 8 milliers de dinars.",
+        "failed_gate_details": {
+          "bac_structure": {
+            "has_parts": false,
+            "progression_cues": 6,
+            "has_synthesis": true
+          },
+          "closed_world": {
+            "problems": [
+              "references a figure/table/tree ('ci-dessous') that is not included in the statement"
+            ]
+          }
+        }
+      },
+      {
+        "attempt": 1,
+        "stage": "repair",
+        "accepted": false,
+        "rejection_reason": "consistency; length; closed_world",
+        "statement": "Une étude économique a été menée sur les coûts de production et les bénéfices réalisés par une entreprise sur six périodes consécutives. Les données collectées sont présentées dans le tableau suivant : \\begin{tabular}{|c|c|}\\hline\\(x\\) & \\(y\\) \\hline 2 & 5 \\hline 4 & 9 \\hline 6 & 10 \\hline 7 & 12 \\hline 9 & 14 \\hline 10 & 13 \\hline\\end{tabular} Dans ce tableau, \\(x\\) représente le coût de production en milliers de dinars et \\(y\\) le bénéfice réalisé en milliers de dinars. \\textbf{Partie A :} Représenter en annexe le nuage de points associé à la série statistique \\((x_i, y_i)\\) et déterminer graphiquement si un ajustement affine entre \\(x\\) et \\(y\\) est approprié. \\textbf{Partie B :} \\textit{1.} Déterminer le point moyen \\(G(\bar{x}, \bar{y})\\) de la série statistique \\((x_i, y_i)\\). \\textit{2.} Déterminer l'équation de la droite de régression de \\(y\\) en \\(x\\) par la méthode des moindres carrés : \\(y = ax + b\\). \\textit{3.} En déduire la valeur de \\(a\\) et de \\(b\\) dans l'équation précédente. \\textit{4.} Estimer le bénéfice \\(y\\) lorsque le coût de production \\(x\\) est de 8 milliers de dinars.",
+        "failed_gate_details": {
+          "consistency": {
+            "missing_anchors": [
+              "\\bar x"
+            ],
+            "semantic_matches": []
+          },
+          "length": {
+            "n_questions": 5,
+            "n_words": 191,
+            "min_questions": 6,
+            "min_words": 130
+          },
+          "closed_world": {
+            "problems": [
+              "references a figure/table/tree ('ci-dessous') that is not included in the statement"
+            ]
+          }
+        }
+      },
+      {
+        "attempt": 2,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "length; closed_world",
+        "statement": "Une étude économique a été réalisée sur les coûts de production et les bénéfices d'une entreprise au cours de quatre périodes différentes. Les données collectées sont présentées dans le tableau suivant, où $x$ représente le coût de production (en milliers de dinars) et $y$ le bénéfice (en milliers de dinars) correspondant à chaque période.\n\n\\begin{tabular}{|c|c|c|c|c|} \\hline $x$ & 4 & 9 & 10 & 11\n \\hline $y$ & 10 & 25 & 27 & 32\n \\hline \\end{tabular}\n\nDans la suite de cet exercice, on arrondira les résultats aux centièmes si nécessaire.\n\n\\textbf{Partie A - Étude des moyennes}\n\n1. Calculer les moyennes $\\bar{x}$ et $\\bar{y}$ de la série statistique $(x_i, y_i)$ pour $i = 1, 2, 3, 4$.\n\n\\textbf{Partie B - Étude de la corrélation}\n\n2. Calculer le coefficient de corrélation linéaire $r$ entre les variables $x$ et $y$. Interpréter ce résultat.\n\n\\textbf{Partie C - Droite de régression}\n\n3. Trouver les coefficients $a$ et $b$ de la droite de régression de $y$ en $x$.\n\n4. Écrire l'équation de la droite de régression de $y$ en $x$ obtenue par la méthode des moindres carrés.\n\n\\textbf{Partie D - Application}\n\n5. Utiliser la droite de régression pour estimer le bénéfice lorsque le coût de production est de 12 milliers de dinars.",
+        "failed_gate_details": {
+          "length": {
+            "n_questions": 5,
+            "n_words": 211,
+            "min_questions": 6,
+            "min_words": 130
+          },
+          "closed_world": {
+            "problems": [
+              "references a figure/table/tree ('ci-dessous') that is not included in the statement"
+            ]
+          }
+        }
+      },
+      {
+        "attempt": 2,
+        "stage": "repair",
+        "accepted": false,
+        "rejection_reason": "consistency; solvable; length; bac_structure; closed_world",
+        "statement": "Une étude économique a été réalisée sur les coûts de production et les bénéfices d'une entreprise au cours de quatre périodes différentes. Les données collectées sont présentées dans le tableau suivant, où $x$ représente le coût de production (en milliers de dinars) et $y$ le bénéfice (en milliers de dinars) correspondant à chaque période. \\begin{tabular}{|c|c|c|c|c|} \\hline $x$ & 4 & 9 & 10 & 11\n \\hline $y$ & 10 & 25 & 27 & 32\n \\hline \\end{tabular} Dans la suite de cet exercice, on arrondira les résultats aux centièmes si nécessaire.",
+        "failed_gate_details": {
+          "consistency": {
+            "missing_anchors": [
+              "\\bar x",
+              "\\bar y"
+            ],
+            "semantic_matches": []
+          },
+          "solvable": {
+            "n_final": 1,
+            "n_skeleton": 2,
+            "dangling_ref": false
+          },
+          "length": {
+            "n_questions": 1,
+            "n_words": 91,
+            "min_questions": 6,
+            "min_words": 130
+          },
+          "bac_structure": {
+            "has_parts": false,
+            "progression_cues": 0,
+            "has_synthesis": false
+          },
+          "closed_world": {
+            "problems": [
+              "references a figure/table/tree ('ci-dessous') that is not included in the statement"
+            ]
+          }
+        }
+      },
+      {
+        "attempt": 3,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "consistency; closed_world",
+        "statement": "Une étude économique a été réalisée sur la relation entre le nombre d'heures de formation professionnelles suivies par des employés et leur salaire annuel. Les données recueillies pour cinq employés sont présentées dans le tableau suivant :\n\n\\begin{tabular}{|c|c|c|}\\hline\\textbf{Nombre d'heures de formation} & \\textbf{Salaire annuel (en milliers de dinars)}\n \\hline 1 & 7\n \\hline 6 & 21\n \\hline 9 & 30\n \\hline 10 & 34\n \\hline 11 & 38\n \\hline\\end{tabular}\nDans la suite, on arrondira les résultats au millième près.\n\n\\textbf{Partie A - Étude descriptive}\n1) Déterminer les moyennes \\(\\bar{x}\\) et \\(\\bar{y}\\) des variables \\(x\\) (nombre d'heures de formation) et \\(y\\) (salaire annuel).\n2) Calculer le coefficient de corrélation linéaire entre \\(x\\) et \\(y\\). Interpréter ce résultat.\n\n\\textbf{Partie B - Modèle de régression}\n3) Déterminer les coefficients \\(a\\) et \\(b\\) de la droite de régression de \\(y\\) en \\(x\\).\n4) En déduire l'équation de la droite de régression de \\(y\\) en \\(x\\).\n5) Calculer la valeur estimée du salaire annuel pour un employé ayant suivi 8 heures de formation.\n\n\\textbf{Partie C - Analyse et interprétation}\n6) Interpréter le coefficient de corrélation obtenu en Partie A et le coefficient directeur de la droite de régression obtenue en Partie B.",
+        "failed_gate_details": {
+          "consistency": {
+            "missing_anchors": [
+              "(x_i, y_i)"
+            ],
+            "semantic_matches": []
+          },
+          "closed_world": {
+            "problems": [
+              "references a figure/table/tree ('ci-dessous') that is not included in the statement"
+            ]
+          }
+        }
+      },
+      {
+        "attempt": 3,
+        "stage": "repair",
+        "accepted": false,
+        "rejection_reason": "consistency; closed_world",
+        "statement": "Une étude économique a été réalisée sur la relation entre le nombre d'heures de formation professionnelles suivies par des employés et leur salaire annuel. Les données recueillies pour cinq employés sont présentées dans le tableau suivant : \\begin{tabular}{|c|c|}\\hline\\textbf{Nombre d'heures de formation} & \\textbf{Salaire annuel (en milliers de dinars)}\n \\hline 1 & 7\n \\hline 6 & 21\n \\hline 9 & 30\n \\hline 10 & 34\n \\hline 11 & 38\n \\hline\\end{tabular} Dans la suite, on arrondira les résultats au millième près. \\textbf{Partie A - Étude descriptive} 1) Déterminer les moyennes \\(\\bar{x}\\) et \\(\\bar{y}\\) des variables \\(x\\) (nombre d'heures de formation) et \\(y\\) (salaire annuel). 2) Calculer le coefficient de corrélation linéaire entre \\(x\\) et \\(y\\). Interpréter ce résultat. \\textbf{Partie B - Modèle de régression} 3) Déterminer les coefficients \\(a\\) et \\(b\\) de la droite de régression de \\(y\\) en \\(x\\). 4) En déduire l'équation de la droite de régression de \\(y\\) en \\(x\\). 5) Calculer la valeur estimée du salaire annuel pour un employé ayant suivi 8 heures de formation. \\textbf{Partie C - Analyse et interprétation} 6) Interpréter le coefficient de corrélation obtenu en Partie A et le coefficient directeur de la droite de régression obtenue en Partie B.",
+        "failed_gate_details": {
+          "consistency": {
+            "missing_anchors": [
+              "(x_i, y_i)"
+            ],
+            "semantic_matches": []
+          },
+          "closed_world": {
+            "problems": [
+              "references a figure/table/tree ('ci-dessous') that is not included in the statement"
+            ]
+          }
+        }
+      }
+    ],
+    "claims_checked": null,
+    "claims_problems": []
+  },
+  {
+    "couple": 8,
+    "section": "mathematiques",
+    "topic": "Analyse — fonction exponentielle",
+    "arm": "baseline",
+    "lang": "fr",
+    "status": "ACCEPTED",
+    "verified": true,
+    "attempts": 1,
+    "first_attempt_ok": true,
+    "repairs": 0,
+    "repair_success": 0,
+    "first_failure": null,
+    "latency_s": 285.2,
+    "statement": "Soit la fonction \\(f\\) définie sur \\(\\mathbb{R}\\) par \\(f(x) = e^{-x}\\). On considère le problème suivant : étudier le comportement de \\(f\\) lorsque \\(x\\) tend vers \\(+\\infty\\).\n\n\\textbf{Partie A - Étude de la fonction \\(f\\)}\n\n1) Montrer que la fonction \\(f\\) est continue sur \\(\\mathbb{R}\\).\n\n2) Étudier les variations de la fonction \\(f\\) sur \\(\\mathbb{R}\\).\n\n\\textbf{Partie B - Comportement asymptotique}\n\n1) Calculer la limite \\(\\displaystyle\\lim_{x \\to +\\infty} e^{-x}\\). Détailler les calculs.\n\n2) Interpréter géométriquement le résultat obtenu à la question précédente.\n\n\\textbf{Partie C - Intégration}\n\n1) Soit \\(I\\) la primitive de \\(f\\) sur \\(\\mathbb{R}\\) telle que \\(I(0) = 0\\). Montrer que \\(I(x) = -e^{-x} + C\\), où \\(C\\) est une constante réelle.\n\n2) Calculer la valeur de \\(C\\) en utilisant la condition initiale \\(I(0) = 0\\).\n\n\\textbf{Partie D - Application géométrique}\n\n1) Soit \\(A\\) le point d'abscisse \\(0\\) sur la courbe représentative de \\(f\\) et \\(B\\) le point d'abscisse \\(1\\) sur la même courbe. Calculer les coordonnées de \\(A\\) et de \\(B\\).\n\n2) Calculer l'aire du domaine délimité par la courbe de \\(f\\), l'axe des abscisses et les droites d'équation \\(x = 0\\) et \\(x = 1\\).\n\n\\textbf{Partie E - Interprétation}\n\n1) Interpréter le résultat de la question 2 de la Partie C dans le contexte de l'étude de la fonction \\(f\\).",
+    "statement_lang": "fr",
+    "attempts_log": [
+      {
+        "attempt": 1,
+        "stage": "verify",
+        "accepted": true,
+        "rejection_reason": null,
+        "statement": "Soit la fonction \\(f\\) définie sur \\(\\mathbb{R}\\) par \\(f(x) = e^{-x}\\). On considère le problème suivant : étudier le comportement de \\(f\\) lorsque \\(x\\) tend vers \\(+\\infty\\).\n\n\\textbf{Partie A - Étude de la fonction \\(f\\)}\n\n1) Montrer que la fonction \\(f\\) est continue sur \\(\\mathbb{R}\\).\n\n2) Étudier les variations de la fonction \\(f\\) sur \\(\\mathbb{R}\\).\n\n\\textbf{Partie B - Comportement asymptotique}\n\n1) Calculer la limite \\(\\displaystyle\\lim_{x \\to +\\infty} e^{-x}\\). Détailler les calculs.\n\n2) Interpréter géométriquement le résultat obtenu à la question précédente.\n\n\\textbf{Partie C - Intégration}\n\n1) Soit \\(I\\) la primitive de \\(f\\) sur \\(\\mathbb{R}\\) telle que \\(I(0) = 0\\). Montrer que \\(I(x) = -e^{-x} + C\\), où \\(C\\) est une constante réelle.\n\n2) Calculer la valeur de \\(C\\) en utilisant la condition initiale \\(I(0) = 0\\).\n\n\\textbf{Partie D - Application géométrique}\n\n1) Soit \\(A\\) le point d'abscisse \\(0\\) sur la courbe représentative de \\(f\\) et \\(B\\) le point d'abscisse \\(1\\) sur la même courbe. Calculer les coordonnées de \\(A\\) et de \\(B\\).\n\n2) Calculer l'aire du domaine délimité par la courbe de \\(f\\), l'axe des abscisses et les droites d'équation \\(x = 0\\) et \\(x = 1\\).\n\n\\textbf{Partie E - Interprétation}\n\n1) Interpréter le résultat de la question 2 de la Partie C dans le contexte de l'étude de la fonction \\(f\\).",
+        "failed_gate_details": {}
+      }
+    ],
+    "claims_checked": 0,
+    "claims_problems": []
+  },
+  {
+    "couple": 8,
+    "section": "mathematiques",
+    "topic": "Analyse — fonction exponentielle",
+    "arm": "full",
+    "lang": "fr",
+    "status": "ACCEPTED",
+    "verified": true,
+    "attempts": 2,
+    "first_attempt_ok": false,
+    "repairs": 2,
+    "repair_success": 1,
+    "first_failure": "consistency; claims",
+    "latency_s": 498.7,
+    "statement": "Soit la fonction $f$ définie sur $\\mathbb{R}$ par $f(x) = e^{-x}$.\n\nLe but de cet exercice est d'étudier la fonction $f$ et de calculer certaines de ses limites.\n\n\\textbf{Partie A - Étude de la fonction $f$}\n\n1) Montrer que la fonction $f$ est continue sur $\\mathbb{R}$.\n\n2) Calculer la dérivée de la fonction $f$.\n\n3) Dresser le tableau de variations de la fonction $f$.\n\n\\textbf{Partie B - Limites de la fonction $f$}\n\n1) Calculer la limite $\\displaystyle\\lim_{x \\to -\\infty} f(x)$.\n\n2) Calculer la limite $\\displaystyle\\lim_{x \\to +\\infty} e^{- x}$. Détailler les calculs.\n\n\\textbf{Partie C - Interprétation géométrique}\n\n1) Tracer la courbe représentative de la fonction $f$ dans un repère orthonormal.\n\n2) En utilisant les résultats précédents, déterminer les équations des asymptotes à la courbe représentative de $f$.\n\n3) Interpréter graphiquement les résultats obtenus dans la Partie B.",
+    "statement_lang": "fr",
+    "attempts_log": [
+      {
+        "attempt": 1,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "consistency; claims",
+        "statement": "Soit la fonction $f$ définie sur $\\mathbb{R}$ par $f(x) = e^{2x} - 9e^x + 20$. On considère le problème suivant :\n\n\\textbf{Partie A - Étude de la fonction $f$}\n\n1) Déterminer le domaine de définition de la fonction $f$.\n2) Calculer la dérivée de la fonction $f$.\n3) Dresser le tableau de variations de la fonction $f$.\n4) Déterminer les limites de la fonction $f$ en $+\\infty$ et en $-\\infty$.\n\n\\textbf{Partie B - Résolution d'équations}\n\n5) Résoudre l'équation $f(x) = 0$ dans $\\mathbb{R}$.\n6) Montrer que pour tout $x \\in \\mathbb{R}$, $f(x) > 0$.\n7) En déduire que l'équation $f(x) = 0$ admet exactement deux solutions réelles.\n\n\\textbf{Partie C - Interprétation graphique}\n\n8) Tracer la courbe représentative de la fonction $f$ dans un repère orthonormé.\n9) Sur le graphique, indiquer les points d'intersection de la courbe avec l'axe des abscisses.\n10) Donner une interprétation géométrique des solutions de l'équation $f(x) = 0$.",
+        "failed_gate_details": {
+          "consistency": {
+            "missing_anchors": [
+              "e^{2x} - 9\\,e^{x} + 20 = 0"
+            ],
+            "semantic_matches": []
+          },
+          "claims": {
+            "problems": [
+              "claims f(x) > 0 on the stated domain, but at x = 1.5 the difference is -0.2496"
+            ],
+            "checked": 1,
+            "claim_items": 2,
+            "functions": {
+              "f": "exp(2*x) - 9*exp(x) + 20"
+            }
+          }
+        }
+      },
+      {
+        "attempt": 1,
+        "stage": "repair",
+        "accepted": false,
+        "rejection_reason": "consistency",
+        "statement": "Soit la fonction $f$ définie sur $\\mathbb{R}$ par $f(x) = e^{2x} - 9e^x + 20$. On considère le problème suivant : \\textbf{Partie A - Étude de la fonction $f$} 1) Déterminer le domaine de définition de la fonction $f$. 2) Calculer la dérivée de la fonction $f$. 3) Dresser le tableau de variations de la fonction $f$. 4) Déterminer les limites de la fonction $f$ en $+\\infty$ et en $-\\infty$. \\textbf{Partie B - Résolution d'équations} 5) Résoudre l'équation $f(x) = 0$ dans $\\mathbb{R}$. 6) Étudier le signe de la fonction $f$ sur $\\mathbb{R}$. 7) En déduire que l'équation $f(x) = 0$ admet exactement deux solutions réelles. \\textbf{Partie C - Interprétation graphique} 8) Tracer la courbe représentative de la fonction $f$ dans un repère orthonormé. 9) Sur le graphique, indiquer les points d'intersection de la courbe avec l'axe des abscisses. 10) Donner une interprétation géométrique des solutions de l'équation $f(x) = 0$.",
+        "failed_gate_details": {
+          "consistency": {
+            "missing_anchors": [
+              "e^{2x} - 9\\,e^{x} + 20 = 0"
+            ],
+            "semantic_matches": []
+          }
+        }
+      },
+      {
+        "attempt": 2,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "consistency",
+        "statement": "Soit la fonction $f$ définie sur $\\mathbb{R}$ par $f(x) = e^{-x}$.\n\nLe but de cet exercice est d'étudier la fonction $f$ et de calculer certaines de ses limites.\n\n\\textbf{Partie A - Étude de la fonction $f$}\n\n1) Montrer que la fonction $f$ est continue sur $\\mathbb{R}$.\n\n2) Calculer la dérivée de la fonction $f$.\n\n3) Dresser le tableau de variations de la fonction $f$.\n\n\\textbf{Partie B - Limites de la fonction $f$}\n\n1) Calculer la limite $\\displaystyle\\lim_{x \\to -\\infty} f(x)$.\n\n2) Calculer la limite $\\displaystyle\\lim_{x \\to +\\infty} f(x)$. Détailler les calculs.\n\n\\textbf{Partie C - Interprétation géométrique}\n\n1) Tracer la courbe représentative de la fonction $f$ dans un repère orthonormal.\n\n2) En utilisant les résultats précédents, déterminer les équations des asymptotes à la courbe représentative de $f$.\n\n3) Interpréter graphiquement les résultats obtenus dans la Partie B.",
+        "failed_gate_details": {
+          "consistency": {
+            "missing_anchors": [
+              "\\displaystyle\\lim_{x \\to +\\infty} e^{- x}"
+            ],
+            "semantic_matches": []
+          }
+        }
+      },
+      {
+        "attempt": 2,
+        "stage": "repair",
+        "accepted": true,
+        "rejection_reason": null,
+        "statement": "Soit la fonction $f$ définie sur $\\mathbb{R}$ par $f(x) = e^{-x}$.\n\nLe but de cet exercice est d'étudier la fonction $f$ et de calculer certaines de ses limites.\n\n\\textbf{Partie A - Étude de la fonction $f$}\n\n1) Montrer que la fonction $f$ est continue sur $\\mathbb{R}$.\n\n2) Calculer la dérivée de la fonction $f$.\n\n3) Dresser le tableau de variations de la fonction $f$.\n\n\\textbf{Partie B - Limites de la fonction $f$}\n\n1) Calculer la limite $\\displaystyle\\lim_{x \\to -\\infty} f(x)$.\n\n2) Calculer la limite $\\displaystyle\\lim_{x \\to +\\infty} e^{- x}$. Détailler les calculs.\n\n\\textbf{Partie C - Interprétation géométrique}\n\n1) Tracer la courbe représentative de la fonction $f$ dans un repère orthonormal.\n\n2) En utilisant les résultats précédents, déterminer les équations des asymptotes à la courbe représentative de $f$.\n\n3) Interpréter graphiquement les résultats obtenus dans la Partie B.",
+        "failed_gate_details": {}
+      }
+    ],
+    "claims_checked": 0,
+    "claims_problems": []
+  },
+  {
+    "couple": 9,
+    "section": "sciences-experimentales",
+    "topic": "Analyse — suites définies par une intégrale",
+    "arm": "baseline",
+    "lang": "fr",
+    "status": "REJECTED",
+    "verified": false,
+    "attempts": 3,
+    "first_attempt_ok": false,
+    "repairs": 0,
+    "repair_success": 0,
+    "first_failure": "consistency",
+    "latency_s": 411.6,
+    "statement": "",
+    "statement_lang": null,
+    "attempts_log": [
+      {
+        "attempt": 1,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "consistency",
+        "statement": "On considère la fonction \\(f\\) définie sur \\([0,1]\\) par \\(f(x) = x(x + 1)\\). On définit la suite \\((I_n)\\) pour tout entier naturel \\(n\\) par \\(I_n = \\displaystyle\\int_0^1 x^n f(x)\\,dx\\).\n\nPartie A - Étude de la fonction \\(f\\)\n\n1) Montrer que \\(f\\) est continue et positive sur \\([0,1]\\).\n\n2) Calculer \\(\\displaystyle\\int_0^1 f(x)\\,dx\\). Interpréter géométriquement ce résultat.\n\nPartie B - Étude de la suite \\((I_n)\\)\n\n1) Pour tout entier naturel \\(n\\), exprimer \\(I_n\\) en fonction de \\(n\\).\n\n2) Calculer \\(I_0\\), \\(I_2\\) et \\(I_3\\).\n\n3) Montrer que pour tout entier naturel \\(n\\), \\(I_{n+1} < I_n\\).\n\n4) En déduire que la suite \\((I_n)\\) est décroissante.\n\nPartie C - Interprétation et conclusion\n\n1) Déterminer la limite de la suite \\((I_n)\\) lorsque \\(n\\) tend vers \\(+\\infty\\).\n\n2) Interpréter cette limite géométriquement.",
+        "failed_gate_details": {
+          "consistency": {
+            "missing_anchors": [
+              "I_n = \\displaystyle\\int_0^1 x^n \\left(x + 1\\right)\\,dx"
+            ],
+            "semantic_matches": []
+          }
+        }
+      },
+      {
+        "attempt": 2,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "consistency",
+        "statement": "On considère la suite \\((I_n)_{n \\in \\mathbb{N}}\\) définie par \\(I_n = \\displaystyle\\int_0^1 x^n \\left(1 - \\frac{x}{2}\\right)\\,dx\\). Cette suite est liée à divers problèmes de physique et de mathématiques. Dans cet exercice, nous allons étudier ses propriétés et calculer certaines de ses valeurs.\n\n\\textbf{Partie A - Étude de la suite \\((I_n)\\)}\n\n1) Montrer que pour tout \\(n \\in \\mathbb{N}\\), \\(I_n \\geq 0\\).\n\n2) Montrer que pour tout \\(n \\in \\mathbb{N}\\), \\(I_{n+1} \\leq I_n\\).\n\n\\textbf{Partie B - Calcul des premiers termes de la suite \\((I_n)\\)}\n\n3) Calculer \\(I_1\\).\n\n4) Calculer \\(I_2\\).\n\n5) Calculer \\(I_4\\).\n\n\\textbf{Partie C - Interprétation géométrique}\n\n6) Interpréter géométriquement le calcul de \\(I_1\\) et \\(I_2\\) en termes d'aires sous les courbes des fonctions correspondantes.",
+        "failed_gate_details": {
+          "consistency": {
+            "missing_anchors": [
+              "(I_n)_{n \\in \\mathbb{N}} la suite définie par \\(I_n = \\displaystyle\\int_0^1 x^n \\left(1 - \\frac{x}{2}\\right)\\,dx"
+            ],
+            "semantic_matches": []
+          }
+        }
+      },
+      {
+        "attempt": 3,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "consistency",
+        "statement": "On considère la suite \\((I_n)\\) définie pour tout entier naturel \\(n\\) par \\(I_n = \\displaystyle\\int_0^1 x^n \\left(x e^{x}\\right)\\,dx\\). Cette suite est liée à l'étude d'une fonction particulière dont on va analyser certaines propriétés.\n\n\\textbf{Partie A - Étude de la suite \\((I_n)\\)}\n\n1) Calculer \\(I_0\\). Interpréter géométriquement ce résultat.\n\n2) Calculer \\(I_1\\). Interpréter ce résultat en termes de fonction.\n\n3) Calculer \\(I_2\\). Comparer cette valeur avec celles obtenues précédemment.\n\n\\textbf{Partie B - Propriétés de la suite \\((I_n)\\)}\n\n4) Montrer que pour tout entier naturel \\(n\\), \\(I_n \\geq 0\\).\n\n5) Montrer que pour tout entier naturel \\(n\\), \\(I_{n+1} \\leq I_n\\). En déduire que la suite \\((I_n)\\) est décroissante.\n\n6) En utilisant les résultats précédents, montrer que la suite \\((I_n)\\) converge vers une limite \\(L\\).\n\n\\textbf{Partie C - Intégration par parties}\n\n7) Pour tout entier naturel \\(n\\), on pose \\(J_n = \\displaystyle\\int_0^1 x^n e^x \\, dx\\). Montrer que \\(I_n = \\frac{1}{n+1} J_n\\).\n\n8) En utilisant l'intégration par parties, montrer que pour tout entier naturel \\(n\\), \\(J_n = e - \\displaystyle\\int_0^1 (n+1)x^n e^x \\, dx\\).\n\n9) En déduire une relation entre \\(J_n\\) et \\(J_{n+1}\\).\n\n\\textbf{Partie D - Interprétation et synthèse}\n\n10) À partir des résultats obtenus, conjecturer la valeur de \\(L\\). Justifier votre conjecture.",
+        "failed_gate_details": {
+          "consistency": {
+            "missing_anchors": [
+              "n \\in \\mathbb{N}"
+            ],
+            "semantic_matches": []
+          }
+        }
+      }
+    ],
+    "claims_checked": null,
+    "claims_problems": []
+  },
+  {
+    "couple": 9,
+    "section": "sciences-experimentales",
+    "topic": "Analyse — suites définies par une intégrale",
+    "arm": "full",
+    "lang": "fr",
+    "status": "ACCEPTED",
+    "verified": true,
+    "attempts": 3,
+    "first_attempt_ok": false,
+    "repairs": 3,
+    "repair_success": 1,
+    "first_failure": "consistency",
+    "latency_s": 773.0,
+    "statement": "On considère la suite \\((I_n)\\) définie pour tout entier naturel \\(n \\in \\mathbb{N}\\) par \\(I_n = \\displaystyle\\int_0^1 x^n \\left(\\frac{1}{x + 1}\\right)\\,dx\\). Cette suite est liée à l'étude d'une fonction particulière qui apparaît fréquemment en mathématiques. Dans cette étude, nous allons examiner divers aspects de cette suite.\n\nPartie A : Étude de la suite \\((I_n)\\)\n\n1) Calculer \\(I_0\\).\n\n2) Montrer que, pour tout entier naturel \\(n \\in \\mathbb{N}\\), \\(I_{n+1} + I_{n+2} = \\frac{1}{n+1}\\).\n\n3) En déduire que, pour tout entier naturel \\(n \\in \\mathbb{N}\\), \\(I_n \\leq \\frac{1}{n+1}\\).\n\n4) Montrer que la suite \\((I_n)\\) est décroissante.\n\n5) En déduire que la suite \\((I_n)\\) est convergente.\n\nPartie B : Calculs spécifiques\n\n6) Calculer \\(I_2\\).\n\n7) Calculer \\(I_3\\).\n\nPartie C : Interprétation et synthèse\n\n8) En utilisant les résultats précédents, interpréter géométriquement \\(I_n\\) comme l'aire sous une certaine courbe.",
+    "statement_lang": "fr",
+    "attempts_log": [
+      {
+        "attempt": 1,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "consistency",
+        "statement": "On considère la suite \\((I_n)_{n \\in \\mathbb{N}}\\) définie par \\(I_n = \\displaystyle\\int_0^1 x^n \\left(x + 1\\right)\\,dx\\). Cette suite est liée à l'étude d'une certaine fonction \\(f\\) définie sur \\([0,1]\\) par \\(f(x) = x(x + 1)\\).\n\nPartie A - Étude de la fonction \\(f\\) et de la suite \\((I_n)\\)\n\n1) Montrer que pour tout \\(n \\in \\mathbb{N}\\), \\(I_n \\geq 0\\).\n\n2) Montrer que pour tout \\(n \\in \\mathbb{N}\\), \\(I_n \\leq 1\\).\n\n3) Calculer \\(I_0\\), \\(I_1\\), et \\(I_2\\).\n\nPartie B - Propriétés de la suite \\((I_n)\\)\n\n4) Montrer que pour tout \\(n \\in \\mathbb{N}\\), \\(I_{n+1} = \\dfrac{1}{n+2} - I_n\\).\n\n5) En déduire que pour tout \\(n \\in \\mathbb{N}\\), \\(I_{n+1} < I_n\\).\n\n6) Montrer que la suite \\((I_n)\\) est décroissante.\n\n7) En déduire que la suite \\((I_n)\\) converge vers une limite \\(L\\).\n\nPartie C - Interprétation et synthèse\n\n8) Calculer \\(I_3\\) et interpréter géométriquement le résultat.",
+        "failed_gate_details": {
+          "consistency": {
+            "missing_anchors": [
+              "(I_n)_{n \\in \\mathbb{N}} la suite définie par \\(I_n = \\displaystyle\\int_0^1 x^n \\left(x + 1\\right)\\,dx"
+            ],
+            "semantic_matches": []
+          }
+        }
+      },
+      {
+        "attempt": 1,
+        "stage": "repair",
+        "accepted": false,
+        "rejection_reason": "consistency; length; bac_structure",
+        "statement": "On considère la suite \\((I_n)_{n \\in \\mathbb{N}}\\) définie par \\(I_n = \\displaystyle\\int_0^1 x^n \\left(x + 1\\right)\\,dx\\). Cette suite est liée à l'étude d'une certaine fonction \\(f\\) définie sur \\([0,1]\\) par \\(f(x) = x(x + 1)\\).",
+        "failed_gate_details": {
+          "consistency": {
+            "missing_anchors": [
+              "(I_n)_{n \\in \\mathbb{N}} la suite définie par \\(I_n = \\displaystyle\\int_0^1 x^n \\left(x + 1\\right)\\,dx"
+            ],
+            "semantic_matches": []
+          },
+          "length": {
+            "n_questions": 8,
+            "n_words": 47,
+            "min_questions": 6,
+            "min_words": 130
+          },
+          "bac_structure": {
+            "has_parts": false,
+            "progression_cues": 0,
+            "has_synthesis": false
+          }
+        }
+      },
+      {
+        "attempt": 2,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "consistency",
+        "statement": "Soit la fonction $f$ définie sur $[0, 1]$ par $f(x) = x(x^2 + 1)$. On considère la suite $(I_n)$ définie pour tout entier naturel $n$ par $I_n = \\int_0^1 x^n f(x)\\,dx$.\n\nPartie A : Étude de la suite $(I_n)$\n\n1) Pour $n = 1$, calculer $I_1$ et justifier la réponse.\n\n2) Pour $n = 2$, calculer $I_2$ et justifier la réponse.\n\n3) Pour $n = 4$, calculer $I_4$ et justifier la réponse.\n\nPartie B : Propriétés de la suite $(I_n)$\n\n4) Montrer que pour tout entier naturel $n$, $I_n \\geq 0$.\n\n5) Montrer que pour tout entier naturel $n$, $I_n \\leq \\frac{1}{n+1}$.\n\n6) En déduire que la suite $(I_n)$ est décroissante.\n\n7) En utilisant les résultats précédents, démontrer que la suite $(I_n)$ est convergente.\n\nPartie C : Interprétation géométrique\n\n8) Interpréter géométriquement les valeurs de $I_1$, $I_2$ et $I_4$.",
+        "failed_gate_details": {
+          "consistency": {
+            "missing_anchors": [
+              "I_n = \\displaystyle\\int_0^1 x^n \\left(x^{2} + 1\\right)\\,dx",
+              "n \\in \\mathbb{N}"
+            ],
+            "semantic_matches": []
+          }
+        }
+      },
+      {
+        "attempt": 2,
+        "stage": "repair",
+        "accepted": false,
+        "rejection_reason": "consistency; length",
+        "statement": "Soit la fonction $f$ définie sur $[0, 1]$ par $f(x) = x(x^2 + 1)$. On considère la suite $(I_n)$ définie pour tout entier naturel $n$ par $I_n = \\displaystyle\\int_0^1 x^n f(x)\\,dx$.\n\nPartie A : Étude de la suite $(I_n)$\n\n1) Pour $n = 1$, calculer $I_1$ et justifier la réponse.\n\n2) Pour $n = 2$, calculer $I_2$ et justifier la réponse.\n\n3) Pour $n = 4$, calculer $I_4$ et justifier la réponse.\n\nPartie B : Propriétés de la suite $(I_n)$\n\n4) Montrer que pour tout entier naturel $n$, $I_n \\geq 0$.\n\n5) Montrer que pour tout entier naturel $n$, $I_n \\leq \\frac{1}{n+1}$.\n\n6) En déduire que la suite $(I_n)$ est décroissante.\n\n7) En utilisant les résultats précédents, démontrer que la suite $(I_n)$ est convergente.\n\nPartie C : Interprétation géométrique\n\n8) Interpréter géométriquement les valeurs de $I_1$, $I_2$ et $I_4$.",
+        "failed_gate_details": {
+          "consistency": {
+            "missing_anchors": [
+              "I_n = \\displaystyle\\int_0^1 x^n \\left(x^{2} + 1\\right)\\,dx",
+              "n \\in \\mathbb{N}"
+            ],
+            "semantic_matches": []
+          },
+          "length": {
+            "n_questions": 3,
+            "n_words": 156,
+            "min_questions": 6,
+            "min_words": 130
+          }
+        }
+      },
+      {
+        "attempt": 3,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "consistency",
+        "statement": "On considère la suite \\((I_n)\\) définie pour tout entier naturel \\(n\\) par \\(I_n = \\displaystyle\\int_0^1 x^n \\left(\\frac{1}{x + 1}\\right)\\,dx\\). Cette suite est liée à l'étude d'une fonction particulière qui apparaît fréquemment en mathématiques. Dans cette étude, nous allons examiner divers aspects de cette suite.\n\nPartie A : Étude de la suite \\((I_n)\\)\n\n1) Calculer \\(I_0\\).\n\n2) Montrer que, pour tout entier naturel \\(n\\), \\(I_{n+1} + I_{n+2} = \\frac{1}{n+1}\\).\n\n3) En déduire que, pour tout entier naturel \\(n\\), \\(I_n \\leq \\frac{1}{n+1}\\).\n\n4) Montrer que la suite \\((I_n)\\) est décroissante.\n\n5) En déduire que la suite \\((I_n)\\) est convergente.\n\nPartie B : Calculs spécifiques\n\n6) Calculer \\(I_2\\).\n\n7) Calculer \\(I_3\\).\n\nPartie C : Interprétation et synthèse\n\n8) En utilisant les résultats précédents, interpréter géométriquement \\(I_n\\) comme l'aire sous une certaine courbe.",
+        "failed_gate_details": {
+          "consistency": {
+            "missing_anchors": [
+              "n \\in \\mathbb{N}"
+            ],
+            "semantic_matches": []
+          }
+        }
+      },
+      {
+        "attempt": 3,
+        "stage": "repair",
+        "accepted": true,
+        "rejection_reason": null,
+        "statement": "On considère la suite \\((I_n)\\) définie pour tout entier naturel \\(n \\in \\mathbb{N}\\) par \\(I_n = \\displaystyle\\int_0^1 x^n \\left(\\frac{1}{x + 1}\\right)\\,dx\\). Cette suite est liée à l'étude d'une fonction particulière qui apparaît fréquemment en mathématiques. Dans cette étude, nous allons examiner divers aspects de cette suite.\n\nPartie A : Étude de la suite \\((I_n)\\)\n\n1) Calculer \\(I_0\\).\n\n2) Montrer que, pour tout entier naturel \\(n \\in \\mathbb{N}\\), \\(I_{n+1} + I_{n+2} = \\frac{1}{n+1}\\).\n\n3) En déduire que, pour tout entier naturel \\(n \\in \\mathbb{N}\\), \\(I_n \\leq \\frac{1}{n+1}\\).\n\n4) Montrer que la suite \\((I_n)\\) est décroissante.\n\n5) En déduire que la suite \\((I_n)\\) est convergente.\n\nPartie B : Calculs spécifiques\n\n6) Calculer \\(I_2\\).\n\n7) Calculer \\(I_3\\).\n\nPartie C : Interprétation et synthèse\n\n8) En utilisant les résultats précédents, interpréter géométriquement \\(I_n\\) comme l'aire sous une certaine courbe.",
+        "failed_gate_details": {}
+      }
+    ],
+    "claims_checked": 0,
+    "claims_problems": []
+  },
+  {
+    "couple": 10,
+    "section": "sciences-informatiques",
+    "topic": "Analyse — fonction exponentielle",
+    "arm": "baseline",
+    "lang": "fr",
+    "status": "REJECTED",
+    "verified": false,
+    "attempts": 3,
+    "first_attempt_ok": false,
+    "repairs": 0,
+    "repair_success": 0,
+    "first_failure": "consistency; length",
+    "latency_s": 349.1,
+    "statement": "",
+    "statement_lang": null,
+    "attempts_log": [
+      {
+        "attempt": 1,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "consistency; length",
+        "statement": "Soit la fonction $f$ définie sur $\\mathbb{R}$ par $f(x) = x e^{-x}$.\n\nPartie A - Étude de la fonction $f$\n\n1) Déterminer le domaine de définition de $f$.\n\n2) Calculer la dérivée $f'(x)$ de la fonction $f$.\n\n3) Dresser le tableau de variations de la fonction $f$.\n\nPartie B - Étude des limites de la fonction $f$\n\n4) Montrer que $\\lim\\limits_{x \\to +\\infty} f(x) = 0$. Justifier la réponse.\n\n5) Montrer que $\\lim\\limits_{x \\to -\\infty} f(x) = -\\infty$. Justifier la réponse.\n\n6) Déterminer la limite de $f$ en $0$.\n\nPartie C - Interprétation graphique\n\n7) En utilisant les résultats précédents, tracer la courbe représentative de $f$ dans un repère orthonormal.\n\n8) Expliquer pourquoi la courbe représentative de $f$ admet une asymptote horizontale en $+\\infty$.",
+        "failed_gate_details": {
+          "consistency": {
+            "missing_anchors": [
+              "\\displaystyle\\lim_{x \\to +\\infty} x e^{- x}"
+            ],
+            "semantic_matches": []
+          },
+          "length": {
+            "n_questions": 8,
+            "n_words": 128,
+            "min_questions": 6,
+            "min_words": 130
+          }
+        }
+      },
+      {
+        "attempt": 2,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "consistency; length",
+        "statement": "Soit la fonction $f$ définie sur $\\mathbb{R}$ par $f(x) = x e^{-x}$.\n\n\\textbf{Partie A - Étude de la fonction $f$}\n\n1) Déterminer les limites suivantes :\n a) $\\lim\\limits_{x \\to -\\infty} f(x)$\n b) $\\lim\\limits_{x \\to +\\infty} f(x)$\n\n\\textbf{Partie B - Interprétation graphique}\n\n2) On note $(C)$ la courbe représentative de la fonction $f$ dans un repère orthonormé.\n a) Déterminer une équation de la tangente $(T)$ à la courbe $(C)$ au point d'abscisse $0$.\n b) En utilisant les résultats de la Partie A, décrire le comportement de la courbe $(C)$ lorsque $x$ tend vers $+\\infty$.\n c) Interpréter géométriquement le résultat obtenu à la question 1.b).\n\n\\textbf{Partie C - Primitives}\n\n3) Montrer que la fonction $F$ définie sur $\\mathbb{R}$ par $F(x) = (-x-1)e^{-x} + C$, où $C$ est une constante réelle, est une primitive de $f$.",
+        "failed_gate_details": {
+          "consistency": {
+            "missing_anchors": [
+              "\\displaystyle\\lim_{x \\to +\\infty} x e^{- x}"
+            ],
+            "semantic_matches": []
+          },
+          "length": {
+            "n_questions": 5,
+            "n_words": 145,
+            "min_questions": 6,
+            "min_words": 130
+          }
+        }
+      },
+      {
+        "attempt": 3,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "consistency",
+        "statement": "Soit la fonction $f$ définie sur $\\mathbb{R}$ par $f(x) = e^{2x} - 5e^x + 6$. On désigne par $(C)$ la courbe représentative de $f$ dans un repère orthonormal \\((O, \\vec{i}, \\vec{j})\\).\n\n\\textbf{Partie A : Étude de la fonction $f$}\n\n1) Déterminer les limites de $f$ en $+\\infty$ et en $-\\infty$.\n\n2) Montrer que $f$ est dérivable sur $\\mathbb{R}$ et calculer $f'(x)$.\n\n3) Étudier le signe de $f'(x)$ et dresser le tableau de variations de $f$.\n\n\\textbf{Partie B : Étude des zéros de la fonction $f$}\n\n4) Déterminer l'ensemble des solutions de l'équation $f(x) = 0$ dans $\\mathbb{R}$. On donnera la valeur exacte.\n\n5) Dans le plan muni du repère \\((O, \\vec{i}, \\vec{j})\\), construire la courbe $(C)$ et indiquer les points d'intersection avec les axes.\n\n\\textbf{Partie C : Interprétation géométrique}\n\n6) Soit $M$ un point de la courbe $(C)$ d'abscisse $x$. Montrer que la tangente à $(C)$ au point $M$ coupe l'axe des ordonnées en un point dont on précisera les coordonnées.\n\n7) En déduire que pour tout $x \\in \\mathbb{R}$, la tangente à $(C)$ au point d'abscisse $x$ coupe l'axe des ordonnées en un point dont on précisera les coordonnées.",
+        "failed_gate_details": {
+          "consistency": {
+            "missing_anchors": [
+              "e^{2x} - 5\\,e^{x} + 6 = 0"
+            ],
+            "semantic_matches": []
+          }
+        }
+      }
+    ],
+    "claims_checked": null,
+    "claims_problems": []
+  },
+  {
+    "couple": 10,
+    "section": "sciences-informatiques",
+    "topic": "Analyse — fonction exponentielle",
+    "arm": "full",
+    "lang": "fr",
+    "status": "ACCEPTED",
+    "verified": true,
+    "attempts": 1,
+    "first_attempt_ok": true,
+    "repairs": 0,
+    "repair_success": 0,
+    "first_failure": null,
+    "latency_s": 309.7,
+    "statement": "On considère la fonction \\(f\\) définie sur \\(\\mathbb{R}\\) par \\(f(x) = e^{2x} - 6e^x + 8\\). Soit \\((C)\\) sa courbe représentative dans un repère orthonormé \\((O,\\vec{i},\\vec{j})\\) (l'unité graphique est 1 cm).\n\n\\textbf{Partie A - Étude de la fonction \\(f\\)}\n\n1. a) Montrer que \\(f\\) est dérivable sur \\(\\mathbb{R}\\) et donner l'expression de \\(f'(x)\\).\n\nb) Déterminer les limites de \\(f\\) en \\(+\\infty\\) et en \\(-\\infty\\).\n\n2. a) Dresser le tableau de variations de \\(f\\).\n\nb) En déduire le signe de \\(f(x)\\) pour \\(x\\in\\mathbb{R}\\).\n\n\\textbf{Partie B - Étude de l'équation \\(f(x) = 0\\)}\n\n1. a) Montrer que l'équation \\(e^{2x} - 6e^x + 8 = 0\\) admet deux solutions distinctes notées \\(a\\) et \\(b\\) avec \\(a < b\\).\n\nb) Déterminer les valeurs exactes de \\(a\\) et \\(b\\).\n\nc) Interpréter géométriquement les résultats obtenus.",
+    "statement_lang": "fr",
+    "attempts_log": [
+      {
+        "attempt": 1,
+        "stage": "verify",
+        "accepted": true,
+        "rejection_reason": null,
+        "statement": "On considère la fonction \\(f\\) définie sur \\(\\mathbb{R}\\) par \\(f(x) = e^{2x} - 6e^x + 8\\). Soit \\((C)\\) sa courbe représentative dans un repère orthonormé \\((O,\\vec{i},\\vec{j})\\) (l'unité graphique est 1 cm).\n\n\\textbf{Partie A - Étude de la fonction \\(f\\)}\n\n1. a) Montrer que \\(f\\) est dérivable sur \\(\\mathbb{R}\\) et donner l'expression de \\(f'(x)\\).\n\nb) Déterminer les limites de \\(f\\) en \\(+\\infty\\) et en \\(-\\infty\\).\n\n2. a) Dresser le tableau de variations de \\(f\\).\n\nb) En déduire le signe de \\(f(x)\\) pour \\(x\\in\\mathbb{R}\\).\n\n\\textbf{Partie B - Étude de l'équation \\(f(x) = 0\\)}\n\n1. a) Montrer que l'équation \\(e^{2x} - 6e^x + 8 = 0\\) admet deux solutions distinctes notées \\(a\\) et \\(b\\) avec \\(a < b\\).\n\nb) Déterminer les valeurs exactes de \\(a\\) et \\(b\\).\n\nc) Interpréter géométriquement les résultats obtenus.",
+        "failed_gate_details": {}
+      }
+    ],
+    "claims_checked": 0,
+    "claims_problems": []
+  },
+  {
+    "couple": 11,
+    "section": "sciences-techniques",
+    "topic": "Analyse — fonction logarithme népérien",
+    "arm": "baseline",
+    "lang": "fr",
+    "status": "ACCEPTED",
+    "verified": true,
+    "attempts": 2,
+    "first_attempt_ok": false,
+    "repairs": 0,
+    "repair_success": 0,
+    "first_failure": "consistency",
+    "latency_s": 479.4,
+    "statement": "On considère la fonction $f$ définie sur $]0, +\\infty[$ par $f(x) = x \\ln(x)$.\n\n\\textbf{Partie A - Étude de la fonction $f$}\n\n1) Étudier les variations de la fonction $f$ sur son intervalle de définition.\n\n2) Montrer que $f$ admet une asymptote en $0$. Déterminer cette asymptote.\n\n3) Calculer $\\lim_{x \\to +\\infty} f(x)$ et interpréter géométriquement le résultat.\n\n\\textbf{Partie B - Étude de la limite en $0$}\n\n4) En utilisant l'expression $x \\ln(x) = \\ln(x) e^{\\ln(x)}$, montrer que $\\lim_{x \\to 0^{+}} x \\ln(x) = 0$.\n\n5) En déduire que $f$ est continue en $0$.\n\n\\textbf{Partie C - Interprétation graphique}\n\n6) Tracer la courbe représentative de $f$ dans un repère orthonormé, en tenant compte des résultats précédents.\n\n7) Soit $g$ la fonction définie sur $]0, +\\infty[$ par $g(x) = \\frac{f(x)}{x}$. Étudier les variations de $g$ et dresser son tableau de variations.\n\n\\textbf{Partie D - Application}\n\n8) Dans un repère orthonormé, on considère la courbe représentative de $f$. Soit $M$ un point de cette courbe d'abscisse $a > 0$. On appelle $T$ la tangente à la courbe au point $M$. Montrer que la tangente $T$ admet une équation de la forme $y = ax + b$ et déterminer les coefficients $a$ et $b$ en fonction de $a$.",
+    "statement_lang": "fr",
+    "attempts_log": [
+      {
+        "attempt": 1,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "consistency",
+        "statement": "Soit la fonction $f$ définie sur $]0, +\\infty[$ par $f(x) = x \\ln(x)$.\n\n\\textbf{Partie A - Étude de la fonction $f$}\n\n1) Déterminer le domaine de définition de la fonction $f$.\n\n2) Calculer la limite de $f(x)$ lorsque $x$ tend vers $0^+$ et interpréter ce résultat.\n\n3) Calculer la dérivée de $f$ et dresser le tableau de variations de $f$.\n\n\\textbf{Partie B - Interprétation graphique}\n\n4) Soit $(C_f)$ la courbe représentative de la fonction $f$ dans un repère orthonormé. Déterminer les coordonnées du point d'intersection de $(C_f)$ avec l'axe des ordonnées et justifier.\n\n5) En utilisant le tableau de variations de $f$, tracer la courbe $(C_f)$ dans le repère orthonormé.\n\n\\textbf{Partie C - Application}\n\n6) Soit $g$ la fonction définie sur $]0, +\\infty[$ par $g(x) = x^2 \\ln(x)$. Comparer les variations de $g$ et de $f$.\n\n7) Montrer que pour tout $x > 0$, $g(x) = x \\cdot f(x)$ et utiliser cette relation pour retrouver la limite de $g(x)$ lorsque $x$ tend vers $0^+$.\n\n8) Interpréter géométriquement le résultat obtenu pour la limite de $g(x)$ lorsque $x$ tend vers $0^+$.",
+        "failed_gate_details": {
+          "consistency": {
+            "missing_anchors": [
+              "\\displaystyle\\lim_{x \\to 0^{+}} x \\ln{\\left(x \\right)}"
+            ],
+            "semantic_matches": []
+          }
+        }
+      },
+      {
+        "attempt": 2,
+        "stage": "verify",
+        "accepted": true,
+        "rejection_reason": null,
+        "statement": "On considère la fonction $f$ définie sur $]0, +\\infty[$ par $f(x) = x \\ln(x)$.\n\n\\textbf{Partie A - Étude de la fonction $f$}\n\n1) Étudier les variations de la fonction $f$ sur son intervalle de définition.\n\n2) Montrer que $f$ admet une asymptote en $0$. Déterminer cette asymptote.\n\n3) Calculer $\\lim_{x \\to +\\infty} f(x)$ et interpréter géométriquement le résultat.\n\n\\textbf{Partie B - Étude de la limite en $0$}\n\n4) En utilisant l'expression $x \\ln(x) = \\ln(x) e^{\\ln(x)}$, montrer que $\\lim_{x \\to 0^{+}} x \\ln(x) = 0$.\n\n5) En déduire que $f$ est continue en $0$.\n\n\\textbf{Partie C - Interprétation graphique}\n\n6) Tracer la courbe représentative de $f$ dans un repère orthonormé, en tenant compte des résultats précédents.\n\n7) Soit $g$ la fonction définie sur $]0, +\\infty[$ par $g(x) = \\frac{f(x)}{x}$. Étudier les variations de $g$ et dresser son tableau de variations.\n\n\\textbf{Partie D - Application}\n\n8) Dans un repère orthonormé, on considère la courbe représentative de $f$. Soit $M$ un point de cette courbe d'abscisse $a > 0$. On appelle $T$ la tangente à la courbe au point $M$. Montrer que la tangente $T$ admet une équation de la forme $y = ax + b$ et déterminer les coefficients $a$ et $b$ en fonction de $a$.",
+        "failed_gate_details": {}
+      }
+    ],
+    "claims_checked": 1,
+    "claims_problems": []
+  },
+  {
+    "couple": 11,
+    "section": "sciences-techniques",
+    "topic": "Analyse — fonction logarithme népérien",
+    "arm": "full",
+    "lang": "fr",
+    "status": "ACCEPTED",
+    "verified": true,
+    "attempts": 3,
+    "first_attempt_ok": false,
+    "repairs": 3,
+    "repair_success": 1,
+    "first_failure": "consistency",
+    "latency_s": 805.6,
+    "statement": "Soit la fonction $f$ définie sur $\\mathbb{R}$ par $f(x) = \\ln{(x^{2} + 4)}$. Dans un repère orthonormé du plan, on note $\\Gamma$ la courbe représentative de la fonction $f$. Partie A - Étude de la fonction $f$ 1) Déterminer le domaine de définition de la fonction $f$. 2) Calculer $\\lim_{x\\to +\\infty} f(x)$ et $\\lim_{x\\to -\\infty} f(x)$. Interpréter ces résultats graphiquement. 3) Calculer $f'(x)$ pour tout $x \\in \\mathbb{R}$. 4) Étudier les variations de la fonction $f$ et dresser son tableau de variations. Partie B - Étude des asymptotes et des branches infinies de $\\Gamma$ 5) Montrer que la courbe $\\Gamma$ admet une asymptote oblique en $+\\infty$ et en $-\\infty$. Donner les équations de ces asymptotes. 6) Calculer $\\lim_{x\\to 0} f(x)$. Interpréter ce résultat graphiquement. 7) Montrer que la courbe $\\Gamma$ admet une branche infinie au voisinage de $0$. Donner l'équation de cette branche infinie. Partie C - Construction de la courbe $\\Gamma$ 8) Représenter la courbe $\\Gamma$ dans le repère orthonormé, en tenant compte des résultats précédents.",
+    "statement_lang": "fr",
+    "attempts_log": [
+      {
+        "attempt": 1,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "consistency",
+        "statement": "Soit la fonction $f$ définie sur $]0, +\\infty[$ par $f(x) = x \\ln(x)$.\n\nOn désigne par $(C_f)$ sa courbe représentative dans un repère orthonormé du plan.\n\n\\textbf{Partie A - Étude de la fonction $f$}\n\n1) a) Montrer que $f$ est dérivable sur $]0, +\\infty[$ et donner l'expression de $f'(x)$.\n\nb) Étudier les variations de $f$.\n\n\\textbf{Partie B - Limites}\n\n2) a) Calculer $\\lim_{x \\to 0^{+}} f(x)$.\n\nb) Calculer $\\lim_{x \\to +\\infty} f(x)$.\n\nc) Interpréter graphiquement les résultats obtenus aux questions précédentes.\n\n\\textbf{Partie C - Intégration}\n\n3) Soit $g$ la fonction définie sur $]0, +\\infty[$ par $g(x) = \\int_1^x f(t) dt$.\na) Montrer que $g$ est dérivable sur $]0, +\\infty[$ et donner l'expression de $g'(x)$.\n\nb) Étudier les variations de $g$.\n\nc) Calculer $\\lim_{x \\to 0^{+}} g(x)$ et $\\lim_{x \\to +\\infty} g(x)$.\n\nd) Interpréter graphiquement les résultats obtenus aux questions précédentes.",
+        "failed_gate_details": {
+          "consistency": {
+            "missing_anchors": [
+              "\\displaystyle\\lim_{x \\to 0^{+}} x \\ln{\\left(x \\right)}"
+            ],
+            "semantic_matches": []
+          }
+        }
+      },
+      {
+        "attempt": 1,
+        "stage": "repair",
+        "accepted": false,
+        "rejection_reason": "length",
+        "statement": "Soit la fonction $f$ définie sur $]0, +\\infty[$ par $f(x) = x \\ln(x)$.\n\nOn désigne par $(C_f)$ sa courbe représentative dans un repère orthonormé du plan.\n\n\\textbf{Partie A - Étude de la fonction $f$}\n\n1) a) Montrer que $f$ est dérivable sur $]0, +\\infty[$ et donner l'expression de $f'(x)$.\nb) Étudier les variations de $f$.\n\n\\textbf{Partie B - Limites}\n\n2) a) Calculer $\\displaystyle\\lim_{x \\to 0^{+}} x \\ln{\\left(x \\right)}$.\nb) Calculer $\\lim_{x \\to +\\infty} f(x)$.\nc) Interpréter graphiquement les résultats obtenus aux questions précédentes.\n\n\\textbf{Partie C - Intégration}\n\n3) Soit $g$ la fonction définie sur $]0, +\\infty[$ par $g(x) = \\int_1^x f(t) dt$.\na) Montrer que $g$ est dérivable sur $]0, +\\infty[$ et donner l'expression de $g'(x)$.\nb) Étudier les variations de $g$.\nc) Calculer $\\lim_{x \\to 0^{+}} g(x)$ et $\\lim_{x \\to +\\infty} g(x)$.\nd) Interpréter graphiquement les résultats obtenus aux questions précédentes.",
+        "failed_gate_details": {
+          "length": {
+            "n_questions": 2,
+            "n_words": 161,
+            "min_questions": 6,
+            "min_words": 130
+          }
+        }
+      },
+      {
+        "attempt": 2,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "consistency; no_leakage",
+        "statement": "On considère la fonction $f$ définie sur $]0, +\\infty[$ par $f(x) = 2\\ln(x) - \\ln(4)$.\n\n\\textbf{Partie A - Étude de la fonction $f$}\n\n1) Résoudre l'équation $f(x) = 0$ dans $]0, +\\infty[$.\n\n2) a) Calculer $\\lim\\limits_{x \\to 0^+} f(x)$ et interpréter ce résultat.\n   b) Calculer $\\lim\\limits_{x \\to +\\infty} f(x)$ et interpréter ce résultat.\n\n3) a) Montrer que pour tout $x > 0$, $f'(x) = \\frac{2}{x}$.\n   b) Dresser le tableau de variations de $f$.\n\n\\textbf{Partie B - Interprétation graphique}\n\n4) Soit $(C_f)$ la courbe représentative de $f$ dans un repère orthonormé. Tracer $(C_f)$ en utilisant les résultats précédents.\n\n\\textbf{Partie C - Application}\n\n5) Soit $g$ la fonction définie sur $]0, +\\infty[$ par $g(x) = e^{f(x)}$.\n   a) Exprimer $g(x)$ en fonction de $x$.\n   b) Calculer $\\lim\\limits_{x \\to 0^+} g(x)$ et $\\lim\\limits_{x \\to +\\infty} g(x)$.\n   c) Montrer que $g$ est strictement croissante sur $]0, +\\infty[$.",
+        "failed_gate_details": {
+          "consistency": {
+            "missing_anchors": [
+              "2\\ln(x) = \\ln(4)"
+            ],
+            "semantic_matches": []
+          },
+          "no_leakage": {
+            "leaked_numbers": [],
+            "answer_phrase": true
+          }
+        }
+      },
+      {
+        "attempt": 2,
+        "stage": "repair",
+        "accepted": false,
+        "rejection_reason": "no_leakage",
+        "statement": "On considère la fonction $f$ définie sur $]0, +\\infty[$ par $f(x) = 2\\ln(x) - \\ln(4)$.\n\n\\textbf{Partie A - Étude de la fonction $f$}\n\n1) Résoudre l'équation $2\\ln(x) = \\ln(4)$ dans $]0, +\\infty[$.\n\n2) a) Calculer $\\lim\\limits_{x \\to 0^+} f(x)$ et interpréter ce résultat.\n   b) Calculer $\\lim\\limits_{x \\to +\\infty} f(x)$ et interpréter ce résultat.\n\n3) a) Montrer que pour tout $x > 0$, $f'(x) = \\frac{2}{x}$.\n   b) Dresser le tableau de variations de $f$.\n\n\\textbf{Partie B - Interprétation graphique}\n\n4) Soit $(C_f)$ la courbe représentative de $f$ dans un repère orthonormé. Tracer $(C_f)$ en utilisant les résultats précédents.\n\n\\textbf{Partie C - Application}\n\n5) Soit $g$ la fonction définie sur $]0, +\\infty[$ par $g(x) = e^{f(x)}$.\n   a) Exprimer $g(x)$ en fonction de $x$.\n   b) Calculer $\\lim\\limits_{x \\to 0^+} g(x)$ et $\\lim\\limits_{x \\to +\\infty} g(x)$.\n   c) Montrer que $g$ est strictement croissante sur $]0, +\\infty[$.",
+        "failed_gate_details": {
+          "no_leakage": {
+            "leaked_numbers": [],
+            "answer_phrase": true
+          }
+        }
+      },
+      {
+        "attempt": 3,
+        "stage": "verify",
+        "accepted": false,
+        "rejection_reason": "no_leakage",
+        "statement": "Soit la fonction \\(f\\) définie sur \\(\\mathbb{R}\\) par \\(f(x) = \\ln{\\left(x^{2} + 4 \\right)}\\). Dans un repère orthonormé du plan, on note \\(\\Gamma\\) la courbe représentative de la fonction \\(f\\).\n\nPartie A - Étude de la fonction \\(f\\)\n\n1) Déterminer le domaine de définition de la fonction \\(f\\).\n\n2) Calculer \\(\\lim_{x\\to +\\infty} f(x)\\) et \\(\\lim_{x\\to -\\infty} f(x)\\). Interpréter ces résultats graphiquement.\n\n3) Montrer que pour tout \\(x \\in \\mathbb{R}\\), \\(f'(x) = \\frac{2x}{x^2 + 4}\\).\n\n4) Étudier les variations de la fonction \\(f\\) et dresser son tableau de variations.\n\nPartie B - Étude des asymptotes et des branches infinies de \\(\\Gamma\\)\n\n5) Montrer que la courbe \\(\\Gamma\\) admet une asymptote oblique en \\(+\\infty\\) et en \\(-\\infty\\). Donner les équations de ces asymptotes.\n\n6) Calculer \\(\\lim_{x\\to 0} f(x)\\). Interpréter ce résultat graphiquement.\n\n7) Montrer que la courbe \\(\\Gamma\\) admet une branche infinie au voisinage de \\(0\\). Donner l'équation de cette branche infinie.\n\nPartie C - Construction de la courbe \\(\\Gamma\\)\n\n8) Représenter la courbe \\(\\Gamma\\) dans le repère orthonormé, en tenant compte des résultats précédents.",
+        "failed_gate_details": {
+          "no_leakage": {
+            "leaked_numbers": [],
+            "answer_phrase": true
+          }
+        }
+      },
+      {
+        "attempt": 3,
+        "stage": "repair",
+        "accepted": true,
+        "rejection_reason": null,
+        "statement": "Soit la fonction $f$ définie sur $\\mathbb{R}$ par $f(x) = \\ln{(x^{2} + 4)}$. Dans un repère orthonormé du plan, on note $\\Gamma$ la courbe représentative de la fonction $f$. Partie A - Étude de la fonction $f$ 1) Déterminer le domaine de définition de la fonction $f$. 2) Calculer $\\lim_{x\\to +\\infty} f(x)$ et $\\lim_{x\\to -\\infty} f(x)$. Interpréter ces résultats graphiquement. 3) Calculer $f'(x)$ pour tout $x \\in \\mathbb{R}$. 4) Étudier les variations de la fonction $f$ et dresser son tableau de variations. Partie B - Étude des asymptotes et des branches infinies de $\\Gamma$ 5) Montrer que la courbe $\\Gamma$ admet une asymptote oblique en $+\\infty$ et en $-\\infty$. Donner les équations de ces asymptotes. 6) Calculer $\\lim_{x\\to 0} f(x)$. Interpréter ce résultat graphiquement. 7) Montrer que la courbe $\\Gamma$ admet une branche infinie au voisinage de $0$. Donner l'équation de cette branche infinie. Partie C - Construction de la courbe $\\Gamma$ 8) Représenter la courbe $\\Gamma$ dans le repère orthonormé, en tenant compte des résultats précédents.",
+        "failed_gate_details": {}
+      }
+    ],
+    "claims_checked": 0,
+    "claims_problems": []
+  }
+]

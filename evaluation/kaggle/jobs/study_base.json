@@ -1,0 +1,15 @@
+{
+  "slug": "mathtutorai-study-base",
+  "run_id": "study_base",
+  "budget_min": 200,
+  "seed": 42,
+  "vllm": {"model": "Qwen/Qwen2.5-14B-Instruct-AWQ", "tp": 2, "max_model_len": 16384, "gpu_util": 0.9,
+           "versions": ["0.32.0", "latest"], "extra": ["--max-num-seqs", "48"]},
+  "steps": [
+    {"name": "strong_s2", "cmd": "python -X utf8 scripts/prefill_bank.py --arm strong_prompt --seeds 2 --workers {workers} --out {out}/gen_strong_prompt.jsonl --no-bank"},
+    {"name": "no_claims_s2", "cmd": "python -X utf8 scripts/prefill_bank.py --arm no_claims --seeds 2 --workers {workers} --out {out}/gen_no_claims.jsonl --no-bank"},
+    {"name": "no_repair_s2", "cmd": "python -X utf8 scripts/prefill_bank.py --arm no_repair --seeds 2 --workers {workers} --out {out}/gen_no_repair.jsonl --no-bank"},
+    {"name": "strong_s3", "cmd": "python -X utf8 scripts/prefill_bank.py --arm strong_prompt --seeds 3 --workers {workers} --out {out}/gen_strong_prompt.jsonl --no-bank"},
+    {"name": "strong_s4", "cmd": "python -X utf8 scripts/prefill_bank.py --arm strong_prompt --seeds 4 --workers {workers} --out {out}/gen_strong_prompt.jsonl --no-bank"}
+  ]
+}

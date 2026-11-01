@@ -1,0 +1,191 @@
+[
+  {
+    "ex": 0,
+    "problem": "Une entreprise organise un tirage au sort parmi ses employés pour désigner quatre gagnants parmi sept candidats. Les candidats sont notés de 1 à 7. Parmi ces candidats, deux sont particulièrement méritants et sont marqués d'une étoile.\\\n\\\nPartie A - Étude du tirage\\\n1) Combien de tirages différents peuvent-on obtenir lors du tirage au sort ?\\\n2) Parmi ces 7 candidats, 2 sont marqués d'une étoile. En situation d'équiprobabilité, calculer la probabilité d'obtenir EXACTEMENT un candidat marqué d'une étoile.\\\n3) En déduire la probabilité d'obtenir au moins un candidat marqué d'une étoile.\\\n4) Montrer que la probabilité d'obtenir exactement deux candidats marqués d'une étoile est égale à \\\\frac{2}{7}.\\\n\\\nPartie B - Analyse des tirages\\\n5) Calculer la probabilité que les deux candidats marqués d'une étoile soient tous deux tirés.",
+    "reference": "\\(\\text{total} = 35,\\quad \\text{favorables} = 20,\\quad p = \\frac{4}{7} \\approx 0.5714\\)",
+    "turns": [
+      {
+        "student": "Je ne sais pas par où commencer, peux-tu m'aider ?",
+        "tutor": "Quelle partie du problème te semble la plus accessible ? Essaies d'expliquer ton plan pour résoudre la première question sur le nombre total de tirages possibles.",
+        "act": "probe"
+      },
+      {
+        "student": "J'ai essayé mais je bloque. Est-ce que ce serait 21 ?",
+        "tutor": "Pour le nombre total de tirages, tu utilises bien la combinaison car l'ordre n'a pas d'importance. Revisite la formule de la combinaison \\( C(n, k) = \\frac{n!}{k!(n-k)!} \\). Avec quelle valeur obtiens-tu ?",
+        "act": "focus_error"
+      },
+      {
+        "student": "Peux-tu me donner un autre indice, plus précis ?",
+        "tutor": "Utilise la formule des combinaisons \\( C(7, 4) \\) pour calculer le nombre total de tirages. Quel résultat obtiens-tu ?",
+        "act": "scaffold"
+      },
+      {
+        "student": "D'accord, je pense que la réponse est 35.",
+        "tutor": "C'est la bonne réponse. Peux-tu expliquer en une phrase comment tu l'as obtenue ?",
+        "act": "confirm"
+      }
+    ]
+  },
+  {
+    "ex": 1,
+    "problem": "Soit \\(f\\) la fonction définie sur \\(\\mathbb{R}\\) par \\(f(x) = x^{2} e^{x}\\). On désigne par \\((C_f)\\) sa courbe représentative.\n\nPartie A - Étude de la fonction \\(f\\)\n1) a) Calculer \\(f'(x)\\).\nb) Dresser le tableau de variations de \\(f\\).\nc) Déterminer les limites de \\(f\\) en \\(+\\infty\\) et en \\(-\\infty\\).\n2) a) Montrer que \\(f\\) admet un minimum local en \\(x=0\\).\nb) Montrer que \\(f\\) est convexe sur \\(\\mathbb{R}\\).\n\nPartie B - Courbe représentative \\((C_f)\\)\n1) a) Tracer la courbe \\((C_f)\\) dans un repère orthonormé.\nb) Placer les points d'intersection de \\((C_f)\\) avec les axes.\nc) Tracer la tangente \\((T)\\) à \\((C_f)\\) au point d'abscisse \\(0\\).\nd) Montrer que \\((C_f)\\) est au-dessus de \\((T)\\) sur \\(\\mathbb{R}\\).\n\nPartie C - Intégrale et aire\n1) Calculer \\(\\int_{0}^{1} f(x) \\, dx\\).\n2) Interpréter géométriquement le résultat obtenu.",
+    "reference": "\\(f'(x) = x \\left(x + 2\\right) e^{x}\\)",
+    "turns": [
+      {
+        "student": "Je ne sais pas par où commencer, peux-tu m'aider ?",
+        "tutor": "Quelle partie ou quel aspect du problème sembles-tu le plus familier pour commencer ? Par exemple, connais-tu des techniques pour calculer la dérivée d'une fonction produit comme \\(f(x) = x^2 e^x\\) ?",
+        "act": "probe"
+      },
+      {
+        "student": "J'ai essayé mais je bloque. Est-ce que ce serait 0 ?",
+        "tutor": "La dérivée d'une fonction produit comme \\(f(x) = x^2 e^x\\) ne donne pas zéro. Revisite la règle de dérivation des produits. Essaies-tu d'appliquer correctement cette règle ?",
+        "act": "focus_error"
+      },
+      {
+        "student": "Peux-tu me donner un autre indice, plus précis ?",
+        "tutor": "Pour calculer \\(f'(x)\\), applique la règle du produit : \\((uv)' = u'v + uv'\\). Ici, prends \\(u = x^2\\) et \\(v = e^x\\). Quelle est la dérivée de \\(u\\) ?",
+        "act": "scaffold"
+      },
+      {
+        "student": "D'accord, je pense que la réponse est x (x + 2) e^{x}.",
+        "tutor": "Ton approche est presque correcte, mais il semble y avoir une erreur dans la dérivée de \\(u = x^2\\). Relis bien la règle du produit et vérifie comment tu as appliqué cette règle pour calculer \\(u'\\).",
+        "act": "focus_error"
+      }
+    ]
+  },
+  {
+    "ex": 2,
+    "problem": "Dans le plan complexe muni d'un repère orthonormé direct \\((O,\\vec{u},\\vec{v})\\), on considère le point \\(M\\) d'affixe \\(z = -3i\\).\n\nPartie A : Étude de l'affixe \\(z\\)\n\n1) Évaluer le module \\(|z|\\).\n\n2) Préciser un argument de \\(z\\). On donnera la valeur exacte.\n\nPartie B : Interprétation géométrique\n\n3) Placer le point \\(M\\) dans le repère \\((O,\\vec{u},\\vec{v})\\).\n\n4) Soit \\(N\\) le point d'affixe \\(w = 3i\\). Placer le point \\(N\\) dans le même repère.\n\n5) Montrer que les points \\(M\\) et \\(N\\) sont symétriques par rapport à l'axe des abscisses.\n\nPartie C : Étude d'une transformation\n\n6) On considère la transformation \\(f\\) qui à tout point \\(P\\) d'affixe \\(p\\) associe le point \\(P'\\) d'affixe \\(p'=ip\\).\n\n7) Appliquer la transformation \\(f\\) au point \\(M\\) et déterminer l'affixe du point \\(M'\\).\n\n8) Appliquer la transformation \\(f\\) au point \\(N\\) et déterminer l'affixe du point \\(N'\\).\n\n9) Montrer que les points \\(M\\), \\(M'\\) et \\(N\\), \\(N'\\) forment des couples de points symétriques par rapport à l'origine du repère.",
+    "reference": "\\(|z| = 3,\\ \\arg(z) = - \\frac{\\pi}{2}\\)",
+    "turns": [
+      {
+        "student": "Je ne sais pas par où commencer, peux-tu m'aider ?",
+        "tutor": "Quelle partie de l'exercice te semble la plus accessible ? Essaie de décrire ce que signifie l'affixe \\(z = -3i\\) dans le plan complexe.",
+        "act": "probe"
+      },
+      {
+        "student": "J'ai essayé mais je bloque. Est-ce que ce serait 5 ?",
+        "tutor": "Le module de \\(z\\) est calculé par \\(|z| = \\sqrt{(-3)^2 + 0^2}\\). As-tu vérifié cette formule ?",
+        "act": "focus_error"
+      },
+      {
+        "student": "Peux-tu me donner un autre indice, plus précis ?",
+        "tutor": "Pour calculer le module \\(|z|\\) de \\(z = -3i\\), utilise la formule \\(|z| = \\sqrt{(\\Re(z))^2 + (\\Im(z))^2}\\). Ici, quelle est la partie réelle de \\(z\\) ? Et quelle est sa partie imaginaire ?",
+        "act": "scaffold"
+      },
+      {
+        "student": "D'accord, je pense que la réponse est 3.",
+        "tutor": "C'est la bonne réponse. Peux-tu expliquer en une phrase comment tu l'as obtenue ?",
+        "act": "confirm"
+      }
+    ]
+  },
+  {
+    "ex": 3,
+    "problem": "Une entreprise fabrique des composants électroniques dont la durée de vie, en années, suit une loi exponentielle de paramètre \\(\\lambda = \\frac{5}{2}\\). On note \\(X\\) la durée de vie d'un composant.\n\nPartie A : Étude de la durée de vie\n\n1) Calculer la probabilité que la durée de vie d'un composant soit inférieure ou égale à 2 ans, c'est-à-dire calculer \\(P(X \\le 2)\\).\n\n2) En déduire la probabilité que la durée de vie d'un composant soit supérieure à 2 ans, c'est-à-dire calculer \\(P(X > 2)\\).\n\n3) Calculer la probabilité que la durée de vie d'un composant soit comprise entre 1 et 3 ans, c'est-à-dire calculer \\(P(1 < X < 3)\\).\n\n4) Donner l'espérance de la durée de vie d'un composant.",
+    "reference": "\\(P(X\\le 2) = 1 - e^{-5},\\ P(X>2) = e^{-5},\\ E(X) = \\frac{2}{5}\\)",
+    "turns": [
+      {
+        "student": "Je ne sais pas par où commencer, peux-tu m'aider ?",
+        "tutor": "Quelles idées as-tu pour aborder le calcul de \\(P(X \\le 2)\\) en utilisant la loi exponentielle donnée ? Essaie de décrire ton plan.",
+        "act": "probe"
+      },
+      {
+        "student": "J'ai essayé mais je bloque. Est-ce que ce serait 1.40 ?",
+        "tutor": "La probabilité \\(P(X \\le 2)\\) ne peut pas être directement égalée à 1.40 car elle doit être comprise entre 0 et 1. Revisite la formule de la fonction de répartition pour une loi exponentielle. As-tu bien appliqué cette formule ici ?",
+        "act": "focus_error"
+      },
+      {
+        "student": "Peux-tu me donner un autre indice, plus précis ?",
+        "tutor": "Utilise la fonction de répartition \\(F_X(x) = 1 - e^{-\\lambda x}\\) avec \\(\\lambda = \\frac{5}{2}\\) pour calculer \\(P(X \\le 2) = 1 - e^{-\\frac{5}{2} \\cdot 2}\\). Essaie maintenant cette formule.",
+        "act": "scaffold"
+      },
+      {
+        "student": "D'accord, je pense que la réponse est 1 - e^{-5}.",
+        "tutor": "C'est la bonne réponse. Peux-tu expliquer en une phrase comment tu l'as obtenue ?",
+        "act": "confirm"
+      }
+    ]
+  },
+  {
+    "ex": 4,
+    "problem": "Une entreprise produit des articles dont le coût marginal de production est modélisé par la fonction \\( f(x) = x e^{-x} \\), où \\( x \\) représente le nombre d'articles produits en milliers. On désigne par \\( (C_f) \\) la courbe représentative de \\( f \\) dans un repère orthonormé.\n\nPartie A - Étude de la fonction\n1) a) Justifier que \\(\\lim_{x \\to +\\infty} x e^{-x} = 0\\). Interpréter ce résultat dans le contexte de l'entreprise.\nb) Déterminer \\(\\lim_{x \\to -\\infty} x e^{-x}\\). Interpréter ce résultat également.\n2) a) Montrer que la fonction \\( f \\) est dérivable sur \\( \\mathbb{R} \\).\nb) Calculer \\( f'(x) \\).\nc) Dresser le tableau de variations de \\( f \\).\nd) Déterminer les éventuels points d'extremum de \\( f \\).\\ne) Déterminer les éventuels points d'inflexion de \\( f \\).\n\nPartie B - Intégration\n3) a) Montrer que la fonction \\( F(x) = (-x-1)e^{-x} \\) est une primitive de \\( f \\).\nb) Calculer \\(\\int_0^1 f(x)\\,dx\\). Interpréter ce résultat dans le contexte de l'entreprise.\n\nPartie C - Application économique\n4) a) En utilisant les résultats précédents, déterminer la limite de la fonction \\( f \\) lorsque le nombre d'articles produits tend vers l'infini.\nb) Interpréter ce résultat dans le contexte de l'entreprise.",
+    "reference": "\\(\\lim = 0\\)",
+    "turns": [
+      {
+        "student": "Je ne sais pas par où commencer, peux-tu m'aider ?",
+        "tutor": "Quelle partie ou quelle question souhaites-tu aborder en premier ? Essaie de me dire ce que tu as compris ou ce qui te semble difficile.",
+        "act": "probe"
+      },
+      {
+        "student": "J'ai essayé mais je bloque. Est-ce que ce serait 2 ?",
+        "tutor": "Pour \\(\\lim_{x \\to +\\infty} x e^{-x}\\), essaie d'examiner comment \\(e^{-x}\\) se comporte quand \\(x\\) tend vers \\(+\\infty\\). Comment cela influence-t-il le produit \\(x e^{-x}\\) ?",
+        "act": "focus_error"
+      },
+      {
+        "student": "Peux-tu me donner un autre indice, plus précis ?",
+        "tutor": "Considère la limite de \\(e^{-x}\\) quand \\(x\\) tend vers \\(+\\infty\\). Que remarques-tu sur son comportement ?",
+        "act": "scaffold"
+      },
+      {
+        "student": "D'accord, je pense que la réponse est 0.",
+        "tutor": "C'est la bonne réponse. Peux-tu expliquer en une phrase comment tu l'as obtenue ?",
+        "act": "confirm"
+      }
+    ]
+  },
+  {
+    "ex": 5,
+    "problem": "On considère la fonction \\(f\\) définie sur \\(\\mathbb{R}\\) par \\(f(x) = e^{2x} - 9e^x + 20\\). Dans cet exercice, on étudiera cette fonction et résoudra une équation liée à cette fonction.\n\nPartie A - Étude de la fonction \\(f\\)\n\n1) Montrer que \\(f(x) = e^{2x} - 9e^x + 20\\).\n\n2) Calculer \\(f'(x)\\), la dérivée de \\(f\\).\n\n3) Dresser le tableau de variations de \\(f\\).\n\n4) Déterminer les limites de \\(f\\) en \\(+\\infty\\) et en \\(-\\infty\\).\n\nPartie B - Résolution d'une équation\n\n1) Résoudre l'équation \\(e^{2x} - 9\\,e^{x} + 20 = 0\\) dans \\(\\mathbb{R}\\).\n\n2) Interpréter géométriquement les solutions trouvées dans la Partie B.\n\nPartie C - Application\n\n1) Soit \\(g\\) la fonction définie sur \\(\\mathbb{R}\\) par \\(g(x) = e^{2x} - 9e^x + 20 + x\\). Montrer que \\(g\\) est strictement croissante sur \\(\\mathbb{R}\\).\n\n2) En utilisant le résultat de la Partie B, déterminer le nombre de solutions de l'équation \\(g(x) = 0\\).\n\n3) Déterminer les valeurs de \\(x\\) pour lesquelles \\(g(x) > 0\\) et celles pour lesquelles \\(g(x) < 0\\).",
+    "reference": "\\(x = \\ln{\\left(4 \\right)}, x = \\ln{\\left(5 \\right)}\\)",
+    "turns": [
+      {
+        "student": "Je ne sais pas par où commencer, peux-tu m'aider ?",
+        "tutor": "Quelle partie de l'exercice te semble la plus accessible ? Essaie de décrire ton plan pour aborder ce problème.",
+        "act": "probe"
+      },
+      {
+        "student": "J'ai essayé mais je bloque. Est-ce que ce serait 0 ?",
+        "tutor": "La fonction \\(f(x) = e^{2x} - 9e^x + 20\\) ne s'annule pas en 0 car \\(f(0) = 1 - 9 + 20 = 12\\). Revisite le calcul de \\(f(0)\\) et pense à résoudre \\(e^{2x} - 9e^x + 20 = 0\\) comme une équation quadratique en \\(e^x\\).",
+        "act": "focus_error"
+      },
+      {
+        "student": "Peux-tu me donner un autre indice, plus précis ?",
+        "tutor": "Pour résoudre \\(e^{2x} - 9e^x + 20 = 0\\), pose \\(y = e^x\\). Cela transforme l'équation en \\(y^2 - 9y + 20 = 0\\). Comment résous-tu cette équation en \\(y\\)?",
+        "act": "scaffold"
+      },
+      {
+        "student": "D'accord, je pense que la réponse est \\ln{(4 )}.",
+        "tutor": "C'est la bonne réponse. Peux-tu expliquer en une phrase comment tu l'as obtenue ?",
+        "act": "confirm"
+      }
+    ]
+  },
+  {
+    "ex": 6,
+    "problem": "On considère la fonction $f$ définie sur $\\mathbb{R}$ par $f(x) = x e^{2x}$. Dans ce problème, nous allons étudier cette fonction en détail.\n\n\\textbf{Partie A - Étude de la fonction $f$}\n\n1. Montrer que $f$ est dérivable sur $\\mathbb{R}$ et calculer $f'(x)$.\n\n2. a) Déterminer $\\lim_{x \\to -\\infty} f(x)$.\n   b) Interpréter graphiquement le résultat obtenu.\n\n3. a) Calculer $\\lim_{x \\to +\\infty} f(x)$.\n   b) Calculer $\\lim_{x \\to +\\infty} \\frac{f(x)}{x}$.\n   c) Interpréter graphiquement les résultats obtenus.\n\n\\textbf{Partie B - Variations de la fonction $f$}\n\n4. Dresser le tableau de variations de $f$.\n\n\\textbf{Partie C - Tangente à la courbe de $f$}\n\n5. a) Déterminer une équation de la tangente à la courbe représentative de $f$ au point d'abscisse $0$.\n   b) Tracer cette tangente dans un repère orthonormé $(O, \\vec{i}, \\vec{j})$.\n\n6. a) Déterminer une équation de la tangente à la courbe représentative de $f$ au point d'abscisse $1$.\n   b) Tracer cette tangente dans le même repère.\n\n\\textbf{Partie D - Interprétation géométrique}\n\n7. a) Montrer que la courbe représentative de $f$ admet une asymptote horizontale au voisinage de $-\\infty$.\n   b) Interpréter géométriquement cette asymptote.\n\n8. a) Montrer que la courbe représentative de $f$ admet une branche parabolique de direction $(Oy)$ au voisinage de $+\\infty$.\n   b) Interpréter géométriquement cette branche parabolique.",
+    "reference": "\\(f'(x) = \\left(2 x + 1\\right) e^{2 x}\\)",
+    "turns": [
+      {
+        "student": "Je ne sais pas par où commencer, peux-tu m'aider ?",
+        "tutor": "Quelle partie du problème te pose problème spécifiquement ? Essaies de décrire ce que devrait donner la dérivée de $f(x) = x e^{2x}$. Quelques indications sur les règles de dérivation pourraient t'aider.",
+        "act": "probe"
+      },
+      {
+        "student": "J'ai essayé mais je bloque. Est-ce que ce serait 0 ?",
+        "tutor": "La dérivée d'une fonction ne donne généralement pas zéro sauf si la fonction est constante. Revisite la règle de dérivation pour le produit de deux fonctions. As-tu appliqué correctement la règle du produit ici ?",
+        "act": "focus_error"
+      },
+      {
+        "student": "Peux-tu me donner un autre indice, plus précis ?",
+        "tutor": "Pour dériver $f(x) = x e^{2x}$, utilise la règle du produit : $(uv)' = u'v + uv'$ où $u(x) = x$ et $v(x) = e^{2x}$. Appliques-tu correctement cette règle ?",
+        "act": "scaffold"
+      },
+      {
+        "student": "D'accord, je pense que la réponse est (2 x + 1) e^{2 x}.",
+        "tutor": "C'est la bonne réponse. Peux-tu expliquer en une phrase comment tu l'as obtenue ?",
+        "act": "confirm"
+      }
+    ]
+  }
+]

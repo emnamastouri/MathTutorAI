@@ -1,0 +1,452 @@
+{
+  "dev": {
+    "baseline": {
+      "changed_object": {
+        "k": 32,
+        "n": 32,
+        "rate": 1.0,
+        "wilson95": [
+          0.8928,
+          1.0
+        ]
+      },
+      "clean": {
+        "k": 8,
+        "n": 46,
+        "rate": 0.1739,
+        "wilson95": [
+          0.0909,
+          0.3072
+        ]
+      },
+      "corpus_copy": {
+        "k": 46,
+        "n": 46,
+        "rate": 1.0,
+        "wilson95": [
+          0.9229,
+          1.0
+        ]
+      },
+      "dropped_questions": {
+        "k": 5,
+        "n": 5,
+        "rate": 1.0,
+        "wilson95": [
+          0.5655,
+          1.0
+        ]
+      },
+      "leaked_answer": {
+        "k": 33,
+        "n": 46,
+        "rate": 0.7174,
+        "wilson95": [
+          0.5745,
+          0.8268
+        ]
+      },
+      "subtle_claim": {
+        "k": 40,
+        "n": 46,
+        "rate": 0.8696,
+        "wilson95": [
+          0.7433,
+          0.9388
+        ]
+      },
+      "wrong_claim": {
+        "k": 46,
+        "n": 46,
+        "rate": 1.0,
+        "wilson95": [
+          0.9229,
+          1.0
+        ]
+      },
+      "clean_closed_world_rejections": {
+        "k": 8,
+        "n": 46,
+        "rate": 0.1739,
+        "wilson95": [
+          0.0909,
+          0.3072
+        ]
+      }
+    },
+    "system": {
+      "changed_object": {
+        "k": 32,
+        "n": 32,
+        "rate": 1.0,
+        "wilson95": [
+          0.8928,
+          1.0
+        ]
+      },
+      "clean": {
+        "k": 0,
+        "n": 46,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0771
+        ]
+      },
+      "corpus_copy": {
+        "k": 46,
+        "n": 46,
+        "rate": 1.0,
+        "wilson95": [
+          0.9229,
+          1.0
+        ]
+      },
+      "dropped_questions": {
+        "k": 5,
+        "n": 5,
+        "rate": 1.0,
+        "wilson95": [
+          0.5655,
+          1.0
+        ]
+      },
+      "leaked_answer": {
+        "k": 46,
+        "n": 46,
+        "rate": 1.0,
+        "wilson95": [
+          0.9229,
+          1.0
+        ]
+      },
+      "subtle_claim": {
+        "k": 38,
+        "n": 46,
+        "rate": 0.8261,
+        "wilson95": [
+          0.6928,
+          0.9091
+        ]
+      },
+      "wrong_claim": {
+        "k": 46,
+        "n": 46,
+        "rate": 1.0,
+        "wilson95": [
+          0.9229,
+          1.0
+        ]
+      },
+      "clean_closed_world_rejections": {
+        "k": 0,
+        "n": 46,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0771
+        ]
+      }
+    }
+  },
+  "test": {
+    "baseline": {
+      "changed_object": {
+        "k": 31,
+        "n": 32,
+        "rate": 0.9688,
+        "wilson95": [
+          0.8426,
+          0.9945
+        ]
+      },
+      "clean": {
+        "k": 8,
+        "n": 46,
+        "rate": 0.1739,
+        "wilson95": [
+          0.0909,
+          0.3072
+        ]
+      },
+      "corpus_copy": {
+        "k": 46,
+        "n": 46,
+        "rate": 1.0,
+        "wilson95": [
+          0.9229,
+          1.0
+        ]
+      },
+      "dropped_questions": {
+        "k": 9,
+        "n": 9,
+        "rate": 1.0,
+        "wilson95": [
+          0.7008,
+          1.0
+        ]
+      },
+      "leaked_answer": {
+        "k": 34,
+        "n": 46,
+        "rate": 0.7391,
+        "wilson95": [
+          0.5974,
+          0.844
+        ]
+      },
+      "subtle_claim": {
+        "k": 41,
+        "n": 46,
+        "rate": 0.8913,
+        "wilson95": [
+          0.7696,
+          0.9527
+        ]
+      },
+      "wrong_claim": {
+        "k": 46,
+        "n": 46,
+        "rate": 1.0,
+        "wilson95": [
+          0.9229,
+          1.0
+        ]
+      },
+      "clean_closed_world_rejections": {
+        "k": 8,
+        "n": 46,
+        "rate": 0.1739,
+        "wilson95": [
+          0.0909,
+          0.3072
+        ]
+      }
+    },
+    "system": {
+      "changed_object": {
+        "k": 31,
+        "n": 32,
+        "rate": 0.9688,
+        "wilson95": [
+          0.8426,
+          0.9945
+        ]
+      },
+      "clean": {
+        "k": 0,
+        "n": 46,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0771
+        ]
+      },
+      "corpus_copy": {
+        "k": 46,
+        "n": 46,
+        "rate": 1.0,
+        "wilson95": [
+          0.9229,
+          1.0
+        ]
+      },
+      "dropped_questions": {
+        "k": 9,
+        "n": 9,
+        "rate": 1.0,
+        "wilson95": [
+          0.7008,
+          1.0
+        ]
+      },
+      "leaked_answer": {
+        "k": 46,
+        "n": 46,
+        "rate": 1.0,
+        "wilson95": [
+          0.9229,
+          1.0
+        ]
+      },
+      "subtle_claim": {
+        "k": 39,
+        "n": 46,
+        "rate": 0.8478,
+        "wilson95": [
+          0.7178,
+          0.9243
+        ]
+      },
+      "wrong_claim": {
+        "k": 46,
+        "n": 46,
+        "rate": 1.0,
+        "wilson95": [
+          0.9229,
+          1.0
+        ]
+      },
+      "clean_closed_world_rejections": {
+        "k": 0,
+        "n": 46,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0771
+        ]
+      }
+    }
+  },
+  "all": {
+    "baseline": {
+      "changed_object": {
+        "k": 63,
+        "n": 64,
+        "rate": 0.9844,
+        "wilson95": [
+          0.9167,
+          0.9972
+        ]
+      },
+      "clean": {
+        "k": 16,
+        "n": 92,
+        "rate": 0.1739,
+        "wilson95": [
+          0.11,
+          0.264
+        ]
+      },
+      "corpus_copy": {
+        "k": 92,
+        "n": 92,
+        "rate": 1.0,
+        "wilson95": [
+          0.9599,
+          1.0
+        ]
+      },
+      "dropped_questions": {
+        "k": 14,
+        "n": 14,
+        "rate": 1.0,
+        "wilson95": [
+          0.7847,
+          1.0
+        ]
+      },
+      "leaked_answer": {
+        "k": 67,
+        "n": 92,
+        "rate": 0.7283,
+        "wilson95": [
+          0.6296,
+          0.8086
+        ]
+      },
+      "subtle_claim": {
+        "k": 81,
+        "n": 92,
+        "rate": 0.8804,
+        "wilson95": [
+          0.7985,
+          0.9319
+        ]
+      },
+      "wrong_claim": {
+        "k": 92,
+        "n": 92,
+        "rate": 1.0,
+        "wilson95": [
+          0.9599,
+          1.0
+        ]
+      },
+      "clean_closed_world_rejections": {
+        "k": 16,
+        "n": 92,
+        "rate": 0.1739,
+        "wilson95": [
+          0.11,
+          0.264
+        ]
+      }
+    },
+    "system": {
+      "changed_object": {
+        "k": 63,
+        "n": 64,
+        "rate": 0.9844,
+        "wilson95": [
+          0.9167,
+          0.9972
+        ]
+      },
+      "clean": {
+        "k": 0,
+        "n": 92,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0401
+        ]
+      },
+      "corpus_copy": {
+        "k": 92,
+        "n": 92,
+        "rate": 1.0,
+        "wilson95": [
+          0.9599,
+          1.0
+        ]
+      },
+      "dropped_questions": {
+        "k": 14,
+        "n": 14,
+        "rate": 1.0,
+        "wilson95": [
+          0.7847,
+          1.0
+        ]
+      },
+      "leaked_answer": {
+        "k": 92,
+        "n": 92,
+        "rate": 1.0,
+        "wilson95": [
+          0.9599,
+          1.0
+        ]
+      },
+      "subtle_claim": {
+        "k": 77,
+        "n": 92,
+        "rate": 0.837,
+        "wilson95": [
+          0.7483,
+          0.8986
+        ]
+      },
+      "wrong_claim": {
+        "k": 92,
+        "n": 92,
+        "rate": 1.0,
+        "wilson95": [
+          0.9599,
+          1.0
+        ]
+      },
+      "clean_closed_world_rejections": {
+        "k": 0,
+        "n": 92,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0401
+        ]
+      }
+    }
+  }
+}

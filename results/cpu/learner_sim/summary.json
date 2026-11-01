@@ -1,0 +1,617 @@
+{
+  "label": "SIMULATION (simulated learners; not evidence about real students)",
+  "n_learners": 500,
+  "worlds": {
+    "shared_graph": "learners follow the same prerequisite graph the policy uses (best case)",
+    "no_graph": "learners have no prerequisites (the policy's gating can only cost)"
+  },
+  "params": {
+    "learn_if_prereqs": 0.3,
+    "learn_otherwise": 0.05,
+    "slip": 0.1,
+    "guess": 0.2,
+    "initially_known": 0.15
+  },
+  "sections": {
+    "shared_graph:mathematiques": {
+      "n_skills": 18,
+      "world": "shared_graph",
+      "T20": {
+        "bkt": {
+          "mean_mastered": 7.56,
+          "sd": 2.04
+        },
+        "random": {
+          "mean_mastered": 6.29,
+          "sd": 2.04
+        },
+        "fixed": {
+          "mean_mastered": 5.52,
+          "sd": 1.76
+        },
+        "bkt_minus_random": {
+          "mean": 1.27,
+          "ci95": [
+            1.15,
+            1.4
+          ],
+          "bkt_better_learners": 347,
+          "worse": 44
+        },
+        "bkt_minus_fixed": {
+          "mean": 2.04,
+          "ci95": [
+            1.91,
+            2.17
+          ],
+          "bkt_better_learners": 433,
+          "worse": 16
+        }
+      },
+      "T40": {
+        "bkt": {
+          "mean_mastered": 11.17,
+          "sd": 1.98
+        },
+        "random": {
+          "mean_mastered": 9.05,
+          "sd": 2.19
+        },
+        "fixed": {
+          "mean_mastered": 8.26,
+          "sd": 1.83
+        },
+        "bkt_minus_random": {
+          "mean": 2.12,
+          "ci95": [
+            1.97,
+            2.27
+          ],
+          "bkt_better_learners": 417,
+          "worse": 26
+        },
+        "bkt_minus_fixed": {
+          "mean": 2.92,
+          "ci95": [
+            2.78,
+            3.06
+          ],
+          "bkt_better_learners": 468,
+          "worse": 7
+        }
+      },
+      "T60": {
+        "bkt": {
+          "mean_mastered": 14.1,
+          "sd": 1.97
+        },
+        "random": {
+          "mean_mastered": 11.23,
+          "sd": 2.14
+        },
+        "fixed": {
+          "mean_mastered": 10.93,
+          "sd": 1.88
+        },
+        "bkt_minus_random": {
+          "mean": 2.87,
+          "ci95": [
+            2.7,
+            3.04
+          ],
+          "bkt_better_learners": 448,
+          "worse": 20
+        },
+        "bkt_minus_fixed": {
+          "mean": 3.17,
+          "ci95": [
+            3.01,
+            3.33
+          ],
+          "bkt_better_learners": 461,
+          "worse": 11
+        }
+      }
+    },
+    "shared_graph:economie-et-gestion": {
+      "n_skills": 14,
+      "world": "shared_graph",
+      "T20": {
+        "bkt": {
+          "mean_mastered": 6.46,
+          "sd": 1.73
+        },
+        "random": {
+          "mean_mastered": 5.15,
+          "sd": 1.89
+        },
+        "fixed": {
+          "mean_mastered": 4.05,
+          "sd": 1.6
+        },
+        "bkt_minus_random": {
+          "mean": 1.31,
+          "ci95": [
+            1.18,
+            1.43
+          ],
+          "bkt_better_learners": 355,
+          "worse": 44
+        },
+        "bkt_minus_fixed": {
+          "mean": 2.41,
+          "ci95": [
+            2.3,
+            2.52
+          ],
+          "bkt_better_learners": 469,
+          "worse": 2
+        }
+      },
+      "T40": {
+        "bkt": {
+          "mean_mastered": 9.73,
+          "sd": 1.92
+        },
+        "random": {
+          "mean_mastered": 7.61,
+          "sd": 2.12
+        },
+        "fixed": {
+          "mean_mastered": 6.72,
+          "sd": 1.75
+        },
+        "bkt_minus_random": {
+          "mean": 2.12,
+          "ci95": [
+            1.95,
+            2.29
+          ],
+          "bkt_better_learners": 400,
+          "worse": 40
+        },
+        "bkt_minus_fixed": {
+          "mean": 3.01,
+          "ci95": [
+            2.85,
+            3.16
+          ],
+          "bkt_better_learners": 465,
+          "worse": 16
+        }
+      },
+      "T60": {
+        "bkt": {
+          "mean_mastered": 12.3,
+          "sd": 1.79
+        },
+        "random": {
+          "mean_mastered": 9.39,
+          "sd": 2.0
+        },
+        "fixed": {
+          "mean_mastered": 9.3,
+          "sd": 1.87
+        },
+        "bkt_minus_random": {
+          "mean": 2.91,
+          "ci95": [
+            2.73,
+            3.09
+          ],
+          "bkt_better_learners": 438,
+          "worse": 26
+        },
+        "bkt_minus_fixed": {
+          "mean": 3.0,
+          "ci95": [
+            2.83,
+            3.18
+          ],
+          "bkt_better_learners": 453,
+          "worse": 29
+        }
+      }
+    },
+    "shared_graph:sciences-experimentales": {
+      "n_skills": 14,
+      "world": "shared_graph",
+      "T20": {
+        "bkt": {
+          "mean_mastered": 6.55,
+          "sd": 1.69
+        },
+        "random": {
+          "mean_mastered": 5.38,
+          "sd": 1.92
+        },
+        "fixed": {
+          "mean_mastered": 4.88,
+          "sd": 1.49
+        },
+        "bkt_minus_random": {
+          "mean": 1.17,
+          "ci95": [
+            1.05,
+            1.29
+          ],
+          "bkt_better_learners": 347,
+          "worse": 51
+        },
+        "bkt_minus_fixed": {
+          "mean": 1.67,
+          "ci95": [
+            1.57,
+            1.77
+          ],
+          "bkt_better_learners": 434,
+          "worse": 11
+        }
+      },
+      "T40": {
+        "bkt": {
+          "mean_mastered": 9.82,
+          "sd": 1.89
+        },
+        "random": {
+          "mean_mastered": 7.85,
+          "sd": 2.09
+        },
+        "fixed": {
+          "mean_mastered": 7.63,
+          "sd": 1.56
+        },
+        "bkt_minus_random": {
+          "mean": 1.97,
+          "ci95": [
+            1.81,
+            2.13
+          ],
+          "bkt_better_learners": 398,
+          "worse": 40
+        },
+        "bkt_minus_fixed": {
+          "mean": 2.2,
+          "ci95": [
+            2.06,
+            2.33
+          ],
+          "bkt_better_learners": 440,
+          "worse": 23
+        }
+      },
+      "T60": {
+        "bkt": {
+          "mean_mastered": 12.41,
+          "sd": 1.64
+        },
+        "random": {
+          "mean_mastered": 9.58,
+          "sd": 1.97
+        },
+        "fixed": {
+          "mean_mastered": 9.83,
+          "sd": 1.68
+        },
+        "bkt_minus_random": {
+          "mean": 2.84,
+          "ci95": [
+            2.66,
+            3.01
+          ],
+          "bkt_better_learners": 448,
+          "worse": 18
+        },
+        "bkt_minus_fixed": {
+          "mean": 2.58,
+          "ci95": [
+            2.43,
+            2.74
+          ],
+          "bkt_better_learners": 447,
+          "worse": 24
+        }
+      }
+    },
+    "no_graph:mathematiques": {
+      "n_skills": 18,
+      "world": "no_graph",
+      "T20": {
+        "bkt": {
+          "mean_mastered": 7.56,
+          "sd": 2.04
+        },
+        "random": {
+          "mean_mastered": 7.11,
+          "sd": 1.99
+        },
+        "fixed": {
+          "mean_mastered": 5.95,
+          "sd": 1.66
+        },
+        "bkt_minus_random": {
+          "mean": 0.45,
+          "ci95": [
+            0.34,
+            0.56
+          ],
+          "bkt_better_learners": 234,
+          "worse": 107
+        },
+        "bkt_minus_fixed": {
+          "mean": 1.61,
+          "ci95": [
+            1.49,
+            1.73
+          ],
+          "bkt_better_learners": 399,
+          "worse": 25
+        }
+      },
+      "T40": {
+        "bkt": {
+          "mean_mastered": 11.21,
+          "sd": 1.98
+        },
+        "random": {
+          "mean_mastered": 10.24,
+          "sd": 2.05
+        },
+        "fixed": {
+          "mean_mastered": 9.21,
+          "sd": 1.66
+        },
+        "bkt_minus_random": {
+          "mean": 0.97,
+          "ci95": [
+            0.83,
+            1.1
+          ],
+          "bkt_better_learners": 326,
+          "worse": 86
+        },
+        "bkt_minus_fixed": {
+          "mean": 2.0,
+          "ci95": [
+            1.87,
+            2.13
+          ],
+          "bkt_better_learners": 428,
+          "worse": 21
+        }
+      },
+      "T60": {
+        "bkt": {
+          "mean_mastered": 14.26,
+          "sd": 1.91
+        },
+        "random": {
+          "mean_mastered": 12.48,
+          "sd": 1.96
+        },
+        "fixed": {
+          "mean_mastered": 12.45,
+          "sd": 1.7
+        },
+        "bkt_minus_random": {
+          "mean": 1.78,
+          "ci95": [
+            1.63,
+            1.94
+          ],
+          "bkt_better_learners": 387,
+          "worse": 44
+        },
+        "bkt_minus_fixed": {
+          "mean": 1.81,
+          "ci95": [
+            1.67,
+            1.95
+          ],
+          "bkt_better_learners": 394,
+          "worse": 39
+        }
+      }
+    },
+    "no_graph:economie-et-gestion": {
+      "n_skills": 14,
+      "world": "no_graph",
+      "T20": {
+        "bkt": {
+          "mean_mastered": 6.48,
+          "sd": 1.74
+        },
+        "random": {
+          "mean_mastered": 6.32,
+          "sd": 1.77
+        },
+        "fixed": {
+          "mean_mastered": 5.29,
+          "sd": 1.48
+        },
+        "bkt_minus_random": {
+          "mean": 0.16,
+          "ci95": [
+            0.06,
+            0.27
+          ],
+          "bkt_better_learners": 187,
+          "worse": 137
+        },
+        "bkt_minus_fixed": {
+          "mean": 1.19,
+          "ci95": [
+            1.09,
+            1.3
+          ],
+          "bkt_better_learners": 362,
+          "worse": 34
+        }
+      },
+      "T40": {
+        "bkt": {
+          "mean_mastered": 9.95,
+          "sd": 1.76
+        },
+        "random": {
+          "mean_mastered": 9.11,
+          "sd": 1.73
+        },
+        "fixed": {
+          "mean_mastered": 8.5,
+          "sd": 1.46
+        },
+        "bkt_minus_random": {
+          "mean": 0.85,
+          "ci95": [
+            0.71,
+            0.98
+          ],
+          "bkt_better_learners": 285,
+          "worse": 89
+        },
+        "bkt_minus_fixed": {
+          "mean": 1.46,
+          "ci95": [
+            1.34,
+            1.58
+          ],
+          "bkt_better_learners": 374,
+          "worse": 34
+        }
+      },
+      "T60": {
+        "bkt": {
+          "mean_mastered": 12.68,
+          "sd": 1.33
+        },
+        "random": {
+          "mean_mastered": 10.83,
+          "sd": 1.5
+        },
+        "fixed": {
+          "mean_mastered": 11.26,
+          "sd": 1.48
+        },
+        "bkt_minus_random": {
+          "mean": 1.85,
+          "ci95": [
+            1.72,
+            1.97
+          ],
+          "bkt_better_learners": 420,
+          "worse": 18
+        },
+        "bkt_minus_fixed": {
+          "mean": 1.42,
+          "ci95": [
+            1.3,
+            1.53
+          ],
+          "bkt_better_learners": 372,
+          "worse": 34
+        }
+      }
+    },
+    "no_graph:sciences-experimentales": {
+      "n_skills": 14,
+      "world": "no_graph",
+      "T20": {
+        "bkt": {
+          "mean_mastered": 6.55,
+          "sd": 1.69
+        },
+        "random": {
+          "mean_mastered": 6.32,
+          "sd": 1.77
+        },
+        "fixed": {
+          "mean_mastered": 5.29,
+          "sd": 1.48
+        },
+        "bkt_minus_random": {
+          "mean": 0.24,
+          "ci95": [
+            0.13,
+            0.34
+          ],
+          "bkt_better_learners": 202,
+          "worse": 128
+        },
+        "bkt_minus_fixed": {
+          "mean": 1.27,
+          "ci95": [
+            1.17,
+            1.37
+          ],
+          "bkt_better_learners": 382,
+          "worse": 23
+        }
+      },
+      "T40": {
+        "bkt": {
+          "mean_mastered": 9.96,
+          "sd": 1.8
+        },
+        "random": {
+          "mean_mastered": 9.11,
+          "sd": 1.73
+        },
+        "fixed": {
+          "mean_mastered": 8.5,
+          "sd": 1.46
+        },
+        "bkt_minus_random": {
+          "mean": 0.85,
+          "ci95": [
+            0.72,
+            0.97
+          ],
+          "bkt_better_learners": 299,
+          "worse": 86
+        },
+        "bkt_minus_fixed": {
+          "mean": 1.46,
+          "ci95": [
+            1.34,
+            1.58
+          ],
+          "bkt_better_learners": 386,
+          "worse": 37
+        }
+      },
+      "T60": {
+        "bkt": {
+          "mean_mastered": 12.63,
+          "sd": 1.37
+        },
+        "random": {
+          "mean_mastered": 10.83,
+          "sd": 1.5
+        },
+        "fixed": {
+          "mean_mastered": 11.26,
+          "sd": 1.48
+        },
+        "bkt_minus_random": {
+          "mean": 1.8,
+          "ci95": [
+            1.67,
+            1.92
+          ],
+          "bkt_better_learners": 408,
+          "worse": 21
+        },
+        "bkt_minus_fixed": {
+          "mean": 1.37,
+          "ci95": [
+            1.25,
+            1.48
+          ],
+          "bkt_better_learners": 381,
+          "worse": 34
+        }
+      }
+    }
+  }
+}

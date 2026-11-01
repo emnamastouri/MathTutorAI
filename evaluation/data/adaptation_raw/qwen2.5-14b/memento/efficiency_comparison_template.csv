@@ -1,0 +1,3 @@
+method,training_time_minutes,generation_time_minutes,gpu,trainable_parameters,requires_finetuning,adapter_size_mb
+Memento,0.0,79.89,2 x Tesla T4,0,False,0.0
+Fine-tuning LoRA/QLoRA,184.23,89.0,2 x Tesla T4,68812800,True,262.59

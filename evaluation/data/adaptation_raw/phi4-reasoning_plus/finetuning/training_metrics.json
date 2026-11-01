@@ -1,0 +1,36 @@
+{
+  "backend": "unsloth",
+  "model_id": "unsloth/Phi-4-reasoning-plus-bnb-4bit",
+  "model_name": "Phi-4-reasoning-plus",
+  "gpu": "Tesla T4",
+  "n_train_examples": 532,
+  "n_eval_examples": 69,
+  "n_truncated_examples": 0,
+  "max_seq_length": 2624,
+  "num_train_epochs": 2,
+  "global_steps": 68,
+  "effective_batch_size": 16,
+  "learning_rate": 0.0001,
+  "lora": {
+    "r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "target_modules": [
+      "down_proj",
+      "gate_up_proj",
+      "o_proj",
+      "qkv_proj"
+    ]
+  },
+  "trainable_parameters": 55705600,
+  "total_parameters": 7899468800,
+  "training_time_minutes": 290.72,
+  "train_loss": 0.7148469835519791,
+  "final_eval_loss": 0.6312487721443176,
+  "adapter_size_mb": 212.54,
+  "versions": {
+    "torch": "2.11.0+cu128",
+    "transformers": "5.16.1",
+    "unsloth": "2026.10.9"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "run_id": "study_base",
+  "steps": {
+    "strong_s2": {
+      "exit": 0,
+      "minutes": 13.0
+    },
+    "no_claims_s2": {
+      "exit": 0,
+      "minutes": 20.6
+    },
+    "no_repair_s2": {
+      "exit": 0,
+      "minutes": 26.0
+    },
+    "strong_s3": {
+      "exit": 0,
+      "minutes": 12.8
+    },
+    "strong_s4": {
+      "exit": 0,
+      "minutes": 12.9
+    }
+  },
+  "started": "2026-11-01 13:09:14",
+  "code_commit": {
+    "commit": "c558436",
+    "dirty": false
+  },
+  "elapsed_min": 93.8,
+  "gpus": 2,
+  "tensor_parallel": 2,
+  "workers": 32,
+  "vllm_attempts": [
+    {
+      "version": "0.32.0",
+      "pip_exit": 0
+    },
+    {
+      "version": "0.32.0",
+      "mode": "default",
+      "server_ready": true
+    }
+  ],
+  "vllm_version_used": "0.32.0 (default)",
+  "server_ready": true,
+  "server_ready_min": 8.5,
+  "finished": true
+}

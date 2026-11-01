@@ -1,0 +1,31 @@
+{
+  "started": "2026-10-31 17:09:12",
+  "profile": "standard",
+  "langs": [
+    "fr"
+  ],
+  "sizes": {
+    "couples": 12,
+    "tutor": 10,
+    "gsm8k": 30,
+    "mathdial": 60
+  },
+  "seed": 42,
+  "model": "Qwen/Qwen2.5-14B-Instruct",
+  "device_map": "auto",
+  "python": "3.13.15",
+  "provider": "local",
+  "demo_provider": false,
+  "load_s": 256.1,
+  "finished": "2026-10-31 20:13:35",
+  "status": {
+    "A. component benchmark": "skipped",
+    "B. generation fr": "completed",
+    "C. tutor": "skipped",
+    "D. GSM8K tutoring": "skipped",
+    "E. MathDial": "skipped",
+    "F. solver": "skipped (GSM8K 96.4%, MATH-500 78.0%, AIME ~10-12% already measured)",
+    "G. MathTutorBench": "skipped",
+    "MMTutorBench": "not applicable (text-only)"
+  }
+}

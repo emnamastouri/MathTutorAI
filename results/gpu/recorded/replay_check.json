@@ -1,0 +1,16 @@
+{
+  "tutoring_fr": {
+    "answer_checks": 14,
+    "answer_check_same_verdict": 14,
+    "replies": 28,
+    "replies_untouched_by_guard": 28,
+    "differences": []
+  },
+  "english": {
+    "answer_checks": 60,
+    "answer_check_same_verdict": 60,
+    "replies": 120,
+    "replies_untouched_by_guard": 120,
+    "differences": []
+  }
+}
