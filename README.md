@@ -5,7 +5,7 @@ exercise is fixed and checked by computer algebra before a language model writes
 
 Dataset: [emna04/MASTOURI-TUN-BAC-MATH](https://huggingface.co/datasets/emna04/MASTOURI-TUN-BAC-MATH) (620 exercises, gated, CC BY-NC 4.0).
 
-![Architecture](docs/architecture-g)
+![Architecture](docs/architecture-g.png)
 
 ## What it does
 
